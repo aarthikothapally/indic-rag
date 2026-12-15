@@ -1,0 +1,39 @@
+[project]
+name = "indic-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aarthikothapally", email = "aarthi.kothapally20@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=5.2.0",
+    "langdetect>=1.0.9",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.5",
+    "seaborn>=0.13.2",
+    "tiktoken>=0.14.0",
+    "tqdm>=4.70.1",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+indic-rag = "indic_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]

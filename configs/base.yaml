@@ -1,0 +1,7 @@
+seed: 42
+languages: [en, hi, te]
+paths:
+  raw: data/raw
+  processed: data/processed
+  eval: data/eval
+  results: results

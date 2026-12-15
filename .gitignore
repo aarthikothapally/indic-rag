@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+data/raw/
+data/processed/
+qdrant_storage/
+*.pt
+*.safetensors
+*.bin
+.ipynb_checkpoints/
+Thumbs.db
