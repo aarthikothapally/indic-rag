@@ -1,0 +1,118 @@
+{
+    "items": [
+      {
+        "topic_id": "t0006",
+        "type": "factoid",
+        "q": {
+          "en": "Which major city is Golconda located near?",
+          "hi": "गोलकोंडा किस प्रमुख शहर के पास स्थित है?",
+          "te": "గోల్కొండ ఏ ప్రధాన నగరానికి సమీపంలో ఉంది?"
+        },
+        "a": {
+          "en": "Hyderabad",
+          "hi": "हैदराबाद",
+          "te": "హైదరాబాద్"
+        },
+        "evidence": {
+          "en": "Golconda (IPA: [ɡoːlkoɳɖɐ]) or Muhammadnagar is a fortified citadel and ruined city located on the western outskirts of Hyderabad, Telangana, India.",
+          "hi": "गोलकोंडा किला या गोलकोण्डा दक्षिणी भारत में, हैदराबाद नगर से पाँच मील पश्चिम स्थित एक दुर्ग तथा ध्वस्त नगर है।",
+          "te": "తెలంగాణ రాష్ట్రం రాజధాని హైదరాబాదుకు 16 కి.మీ. దూరములో ఉంది."
+        }
+      },
+      {
+        "topic_id": "t0006",
+        "type": "descriptive",
+        "q": {
+          "en": "How was the original Golconda Fort constructed?",
+          "hi": "गोलकोंडा किले का मूल निर्माण कैसे किया गया था?",
+          "te": "గోల్కొండ కోటను మొదట ఎలా నిర్మించారు?"
+        },
+        "a": {
+          "en": "It was originally built as a small mud fort.",
+          "hi": "इसे शुरू में मिट्टी के किले के रूप में बनाया गया था।",
+          "te": "దీనిని మొదట మట్టి కట్టడంగా నిర్మించారు."
+        },
+        "evidence": {
+          "en": "It was originally a small mud fort built by Pratāparudra of the Kakatiya dynasty.",
+          "hi": "इस पवित्र स्थान के चारों ओर मिट्टी के किले का निर्माण करने वाले शासक काकतीय राजा को जानकारी दी गई।",
+          "te": "వెంటనే ఆ పవిత్ర స్థలములో రాజుగారు ఒక మట్టి కట్టడమును నిర్మించారు."
+        }
+      },
+      {
+        "topic_id": "t0046",
+        "type": "factoid",
+        "q": {
+          "en": "Which spice is commonly used in Indian cuisine?",
+          "hi": "भारतीय भोजन में किस सुगंधित मसाले का उपयोग किया जाता है?",
+          "te": "భారతీయ వంటకాలలో ఉపయోగించే ముఖ్యమైన సుగంధ ద్రవ్యం ఏది?"
+        },
+        "a": {
+          "en": "Cardamom",
+          "hi": "इलायची",
+          "te": "యాలుకలు"
+        },
+        "evidence": {
+          "en": "By 3000 BCE, turmeric, cardamom, black pepper and mustard were harvested in India.",
+          "hi": "भारतीय भोजन में बहुत सारे सामग्रीयों का उपयोग होता है, जैसे की दालचीनी, काली मिर्च, लौंग, इलायची का प्रयोग होता है।",
+          "te": "ముఖ్యమైన సుంధ ద్రవ్యాలు పసుపు, లవంగము, యాలుకలు, శొంఠి, దాల్చిన చెక్క, గులాబి రేకులు, నల్ల మిరియాలు, తెల్ల నువ్వులు, గసగసాలు, పలావు ఆకు, కంకుమ పూవ్వు, జల్-జీరా, యెండు కొబ్బరి, కర్పూరం మొదలైనవి."
+        }
+      },
+      {
+        "topic_id": "t0046",
+        "type": "descriptive",
+        "q": {
+          "en": "How is Indian cuisine organized across the country?",
+          "hi": "भारतीय भोजन देश के विभिन्न क्षेत्रों में किस प्रकार विभाजित है?",
+          "te": "భారతదేశంలో ప్రాంతాలవారీగా భారతీయ వంటకాలు ఎలా విభజించబడ్డాయి?"
+        },
+        "a": {
+          "en": "It consists of diverse regional cuisines.",
+          "hi": "इसमें विभिन्न क्षेत्रों के विविध प्रकार के व्यंजन शामिल हैं।",
+          "te": "ఇది వివిధ ప్రాంతీయ వంటకాలుగా విభజించబడింది."
+        },
+        "evidence": {
+          "en": "Indian cuisine is not a single homogeneous entity, but consists of the regional cuisines native to the Indian subcontinent.",
+          "hi": "जैसे भारत में विभिन्न प्रकार की विविधता है, वैैसे ही भारतीय भोजन में भी अत्यन्त विविधता है।",
+          "te": "భారతీయ వంటలను ఈ కింది ప్రాంతీయ రకములుగా విభజించవచ్చును."
+        }
+      },
+      {
+        "topic_id": "t0061",
+        "type": "factoid",
+        "q": {
+          "en": "What is the capital of Tamil Nadu?",
+          "hi": "तमिलनाडु की राजधानी क्या है?",
+          "te": "తమిళనాడు రాజధాని ఏది?"
+        },
+        "a": {
+          "en": "Chennai",
+          "hi": "चेन्नई",
+          "te": "చెన్నై"
+        },
+        "evidence": {
+          "en": "Chennai is the state's largest city and capital.",
+          "hi": "इसकी राजधानी चेन्नई है।",
+          "te": "దీని రాజధాని, అతిపెద్ద నగరం చెన్నై."
+        }
+      },
+      {
+        "topic_id": "t0061",
+        "type": "descriptive",
+        "q": {
+          "en": "How is Tamil Nadu geographically situated within India?",
+          "hi": "भारत में तमिलनाडु भौगोलिक रूप से कहाँ स्थित है?",
+          "te": "భారతదేశంలో తమిళనాడు భౌగోళికంగా ఎక్కడ ఉంది?"
+        },
+        "a": {
+          "en": "It is located in the southernmost part of India.",
+          "hi": "यह भारत के सबसे दक्षिणी भाग में स्थित है।",
+          "te": "ఇది భారతదేశంలోని దక్షిణ ప్రాంతంలో ఉంది."
+        },
+        "evidence": {
+          "en": "Tamil Nadu is the southernmost state of India.",
+          "hi": "तमिल नाडु (तमिल: தமிழ்நாடு, अंग्रेज़ी: Tamil Nadu) भारत का सबसे दक्षिणी राज्य है।",
+          "te": "తమిళనాడు దక్షిణ భారతదేశంలో ఒక రాష్ట్రం."
+        }
+      }
+    ]
+  }

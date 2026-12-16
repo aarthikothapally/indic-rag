@@ -1,0 +1,196 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0030 #####
+
+=== English excerpt (title: Himalayas) ===
+The Himalayas, or Himalaya, is a mountain range in Asia separating the plains of the Indian subcontinent from the Tibetan Plateau. The range has some of the highest peaks on Earth, including the highest, Mount Everest. More than 100 peaks exceeding elevations of 7,200 metres (23,600 feet) above sea level lie in the Himalayas.
+The Himalayas span five countries: Nepal, India, China, Bhutan, and Pakistan. The sovereignty of the range in the Kashmir region is disputed among India, Pakistan, and China. The Himalayan range is bordered on the northwest by the Karakoram and Hindu Kush ranges, on the north by the Tibetan Plateau, and on the south by the Indo-Gangetic Plain. Some of the world's major rivers, the Indus, the Ganges, and the Tsangpo–Brahmaputra, rise in the vicinity of the Himalayas, and their combined drainage basin is home to some 600 million people; 53 million people live in the Himalayas. The Himalayas have profoundly shaped the cultures of South Asia and Tibet. Many Himalayan peaks are sacred in Hinduism and Buddhism. The summits of several are off-limits to climbers. These include Kangchenjunga (from the Indian side), Gangkhar Puensum, Machapuchare, and Nanda Devi; and Kailash in the geologically distinct, but nearby Tibetan Transhimalaya.
+The Himalayas were uplifted after the collision of the Indian tectonic plate with the Eurasian plate, specifically, by the folding, or nappe-formation of the uppermost Indian crust, even as a lower layer continued to push on into Tibet and add thickness to its plateau; the still lower crust, along with the mantle, however, subducted under Eurasia. The Himalayan mountain range runs west-northwest to east-southeast in an arc 2,400 km (1,500 mi) long. Its western anchor, Nanga Parbat, lies just south of the northernmost bend of the Indus River. Its eastern anchor, Namcha Barwa, lies immediately west of the great bend of the Yarlung Tsangpo River. The Indus-Yarlung suture zone, along which the headwaters of these two rivers flow, separates the Himalayas from the Tibetan plateau; the rivers also separate the Himalayas from the Karakorams, the Hindu Kush, and the Transhimalaya. The range varies in width from 350 kilometres (220 miles) in the west to 151 km (94 mi) in the east.
+
+Etymology
+The name of the range hails from the Sanskrit Himālaya (हिमालय 'abode of snow'), from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house'). The cognates include:
+
+This name was also previously transcribed as Himmaleh, as in Emily Dickinson's poetry and Henry David Thoreau's essays.
+The name of the range is sometimes also given as "Himivan" in older writings, including the Sanskrit epic Mahabharata. Himavat (Sanskrit: हिमवत्) or Himavān (Sanskrit: हिमवान्) is a Hindu deity who is the personification of the Himalayan Mountain Range. Other epithets include Sanskrit: हिमराज Himaraja (lit. 'king of snow'), Tibetan: གངས་ཅན་ལྗོངས་ (lit. 'land of snow'), or Sanskrit: पर्वतेश्वर Parvateshwara (lit. 'lord of mountains').
+
+Geograp
+
+=== Hindi excerpt (title: हिमालय) ===
+हिमालय एशिया में स्थित एक प्राचीन पर्वत-शृंखला है। हिमालय को 'पर्वतराज' भी कहते हैं जिसका अर्थ है पर्वतों का राजा । कालिदास तो हिमालय को पृथ्वी का मानदंड मानते हैं। हिमालय की पर्वतश्रंखलाएँ शिवालिक कहलाती हैं। सदियों से हिमालय की कन्दराओं (गुफाओं) में ऋषि-मुनियों का वास रहा है और वे यहाँ समाधिस्थ होकर तपस्या करते हैं ।
+हिमालय आध्यात्म चेतना का ध्रुव केंद्र है। 
+हिमालय एक पर्वत तन्त्र है जो भारतीय उपमहाद्वीप को मध्य एशिया और तिब्बत से अलग करता है। यह पर्वत तन्त्र मुख्य रूप से तीन समानांतर श्रेणियां- महान हिमालय, मध्य हिमालय और शिवालिक से मिलकर बना है जो पश्चिम से पूर्व की ओर एक चाप की आकृति में लगभग 2500 कि॰मी॰ की लम्बाई में फैली हैं। इस चाप का उभार दक्षिण की ओर अर्थात उत्तरी भारत के मैदान की ओर है और केन्द्र तिब्बत के पठार की ओर है। इन तीन मुख्य श्रेणियों के आलावा चौथी और सबसे उत्तरी श्रेणी को परा हिमालय या ट्रांस हिमालय कहा जाता है जिसमें कराकोरम तथा कैलाश श्रेणियाँ शामिल है। हिमालय पर्वत 7 देशों की सीमाओं में फैला हैं। ये देश हैं- पाकिस्तान, अफगानिस्तान, भारत, नेपाल, भूटान, चीन और म्यांमार।
+
+संसार की अधिकांश ऊँची पर्वत चोटियाँ हिमालय में ही स्थित हैं। विश्व के 100 सर्वोच्च शिखरों में हिमालय की अनेक चोटियाँ हैं। विश्व का सर्वोच्च शिखर माउंट एवरेस्ट हिमालय का ही एक शिखर है। हिमालय में 100 से ज्यादा पर्वत शिखर हैं जो 8848.86 मीटर से ऊँचे हैं। हिमालय के कुछ प्रमुख शिखरों में सबसे महत्वपूर्ण सागरमाथा हिमाल, अन्नपूर्णा, शिवशंकर, गणेय, लांगतंग, मानसलू, रॊलवालिंग, जुगल, गौरीशंकर, कुंभू, धौलागिरी और कंचनजंघा है। हिमालय श्रेणी में 15 हजार से ज्यादा हिमनद हैं जो 12 हजार वर्ग किलॊमीटर में फैले हुए हैं। 72 किलोमीटर लंबा सियाचिन हिमनद विश्व का दूसरा सबसे लंबा हिमनद है। हिमालय की कुछ प्रमुख नदियों में शामिल हैं - सिंधु, गंगा, ब्रह्मपुत्र और यांगतेज।
+हिमालय में कुछ महत्त्वपूर्ण धार्मिक स्थल भी हैं। इनमें हरिद्वार, बद्रीनाथ, केदारनाथ, गोमुख, देव प्रयाग, ऋषिकेश, कैलाश, मानसरोवर तथा अमरनाथ,शाकम्भरी प्रमुख हैं। भारतीय ग्रंथ गीता में भी इसका उल्लेख मिलता है (गीता:10.25)।
+
+लघु हिमालय
+हिमालय पर्वत का वह भाग जो महान हिमालय के दक्षिण सामानान्तर तक फैला हुआ है, लघु हिमालय कहलाता है। यह अंचल मध्य हिमालय या हिमाचल हिमालय के नाम से भी जाना जाता है। लेकिन वास्तव में यह मध्य हिमालय ही है। लघु हिमालय 80 से 100 किलोमीटर चौड़ाई में फैला हुआ है। इसकी औसत ऊँचाई 1628 मीटर से लेकर 3000 मीटर है। इसकी अधिकतम ऊँचाई 4500 मीटर है।
+
+नामकरण
+हिमालय संस्कृत के दो शब्दों - 'हिम' तथा 'आलय' से मिल कर बना है, जिसका शब्दार्थ 'बर्फ का घर' होता है। यह ध्रुवीय क्षेत्रों के बाद पृथ्वी पर सबसे बड़ा हिम आवरण वाला क्षेत्र है। हिमालय और विश्व की सबसे ऊंची चोटी माउंट एवरेस्ट को भी कई नामों से जाना जाता है। नेपाल में इसे सगरमाथा (आकाश या स्वर्ग का भाल), संस्कृत में देवगिरी और तिब्बती में चोमोलुंगमा (पर्वतों की रानी) कहते हैं। हिमालय पर्वत की एक चोटी का नाम 'बन्दरपुंछ' है। यह चोटी उत्तराखंड के उत्तरकाशी ज़िले में स्थित है। इसकी ऊँचाई 13,731 फुट है। इसे सुमेरु भी कहते हैं।
+
+हिमालय की प्रकृति
+उत्तरी भारत के मैदानी गंगा - ब्रह्मपुत्र के मैदान हिमालय से लाई गई नदियों के मैदान है। हिमालय की श्रेणियां मानसूनी हवा के मार्ग में अवरोध उत्पन्न करके भारत के राज्यों में वर्षा करवाती है। प्रातः काल जब सूर्य उदय होता है
+
+=== Telugu excerpt (title: హిమాలయాలు) ===
+హిమాలయాలు లేదా హిమాలయా పర్వతాలు (ఆంగ్లం : Himalaya Range) (సంస్కృతం : हिमालय,), లేదా ఆసియా లోని హిమాలయ పర్వతా పంక్తులు. ఈ పర్వత పంక్తులు భారత ఉపఖండాన్ని టిబెట్ పీఠభూమిని వేరుచేస్తున్నాయి. ఈ పర్వత పంక్తులలో కారాకోరం, హిందూకుష్, తోబా కాకర్, చిన్న పర్వతశ్రేణులైన పామిర్ కోట్ వరకూ వ్యాపించి ఉన్నాయి. హిమాలయాలు అనగా సంస్కృతంలో "తత్పురుష" లేదా మంచుకు నెలవు.
+ఈ పర్వత పంక్తులు, ప్రపంచంలోనే ఎత్తైనవి. వీటిలో ఎవరెస్టు పర్వతం, కాంచనగంగ మొదలగు శిఖరాలున్నాయి. సుమారు నూరు శిఖరాలు 7,200 మీటర్ల ఎత్తుకు మించివున్నవి.
+ఈ హిమాలయాలు, ఆసియా లోని ఐదు దేశాలలో వ్యాపించి వున్నవి : భూటాన్, చైనా, భారతదేశం, నేపాల్, పాకిస్తాన్. ఇవి ప్రపంచంలోని అతి పెద్దనదులలో మూడు అయిన సింధు, గంగ-బ్రహ్మపుత్ర, యాంగ్‌ట్‌జీ నదులకు వనరులు. వీటి పరీవాహక ప్రాంతాలలో 1.3 బిలియన్ల జనాభా ఉంది. ఇవి చంద్రవంక ఆకారంలో 2,400 కి.మీ.ల పొడవూ, 400 కి.మీ. వెడల్పు ప్రాంతంలో వ్యాపించి ఉన్నాయి.
+
+హిమాలయాలలో కొన్ని ముఖ్యమైన శిఖరాలు
+ధార్మిక స్థానాలు
+హిమాలయాలలో హిందూ, బౌద్ధ ధర్మాలకు చెందిన అనేక ధార్మిక ప్రదేశాలు గలవు. హిందూ ధర్మంలో హిమవత్ శివుని భార్యయైన పార్వతి యొక్క తండ్రి.
+
+హరిద్వార్, గంగానది, మైదానంలో ప్రవేశించే ప్రాంతం.
+బద్రీనాథ్, వైష్ణవాలయం.
+కేదార్‌నాథ్, 12 జ్యోతిర్లింగాలు గల ప్రదేశం.
+గోముఖ్, భాగీరథి జన్మస్థానం.
+దేవ్‌ప్రయాగ్, ఇచట అలక్‌నంద, భాగీరథి నదులు కలసి గంగా నదిగా ఏర్పడుచున్నవి.
+రిషీకేష్,లో లక్ష్మణ దేవాలయం ఉంది.
+కైలాస పర్వతం, 6,638 మీటర్ల ఎత్తులో గల శిఖరం, ఇది శివపార్వతుల నివాస స్థలి. ఈ పర్వత అడుగుభాగానే మానస సరోవరం ఉంది. ఇది బ్రహ్మపుత్ర జన్మస్థానం.
+అమరనాథ్, ఇక్కడ శివలింగం ఉంది.
+వైష్ణోదేవి, ఈ దేవాలయం, దుర్గాదేవి భక్తులకు కేంద్రబిందువు.
+హిమాలయాలలో టిబెట్ కు చెందిన ఎన్నో ధార్మిక ప్రదేశాలు గలవు. దలైలామా నివాస స్థలం కూడా ఈ హిమాలయాలలోనే గలదు.
+యతి అనే ప్రసిద్ధ జీవి, జీవించినట్లు ప్రజల విశ్వాసం.
+శంభాల బౌద్ధ ధర్మంలో ప్రముఖ నగరం. భౌతికంగా ఈ నగరం లేకపోయినప్పటికీ ఆధ్యాత్మికంగా బౌద్ధులు చేరే నగరం.
+హేమ్‌కుండ్ సాహెబ్ - గురు గోబింద్ సింగ్ తపస్సు చేసిన స్థలంలో గల గురుద్వార్
+
+ఇవీ చూడండి
+శంభల - శంభల అనునది హిందూ పురాణాలలో పేర్కొనబడిన ఒక ఆధ్యాత్మిక నగరం. బౌద్ధ పురాణాలలో కూడా దీని గురించిన ప్రస్తావన ఉంది.
+భారతదేశం
+కారాకోరం (పర్వత పంక్తి)
+లడఖ్
+భూమిపై ఎత్తైన పర్వతాల జాబితా - 7,200 మీటర్ల ఎత్తుకు మించినవి.
+భారతదేశ పర్వతాల జాబితా
+ఆరావళి పర్వతాల టెక్టోనిక్ పరిణామం
+
+మూలాలు
+ఇతర పఠనాలు
+Michael Palin, Himalaya, Weidenfeld Nicolson Illustrated (2004) ISBN 0-297-84371-0
+John Hunt, Ascent of Everest, Hodder & Stoughton (1956) ISBN 0-89886-361-9
+Everest, the IMAX movie (1998), ISBN 0-7888-1493-1
+The Himalayan Journal published by Himalayan Club
+
+బయటి లింకులు
+A German language page with comprehensive information about the mountains of the Himalaya. Has links to good images.
+Maps, pictures and travelogues from various regions of the Himalayas
+The making of the Himalaya and major tectonic subdivisions
+Geology of the Himalayan mountains Archived 2010-06-16 at the Wayback Machine
+Birth of the Himalaya
+Some notes on the formation of the Himalaya Archived 2010-06-12 at the Wayback Machine
+Guide to the 8000 m peaks
+Pictures from a trek in Annapurna (film by Ori Liber)
+
+చిత్రమాలిక
+
+##### TOPIC t0092 #####
+
+=== English excerpt (title: Sarojini Naidu) ===
+Sarojini Naidu (née Chattopadhyay; Bengali pronunciation: [ʃɔrod͡ʒini]; 13 February 1879 – 2 March 1949) was an Indian political activist and poet who served as the first Governor of United Provinces, after India's independence. She played an important role in the Indian independence movement against the British Raj. She was the first Indian woman to be president of the Indian National Congress and appointed governor of a state.
+Born in a Bengali family in Hyderabad, Naidu was educated in Madras, London and Cambridge. Following her time in Britain, where she worked as a suffragist, she was drawn to the Congress party's struggle for India's independence. She became a part of the national movement and became a follower of Mahatma Gandhi and the idea of swaraj (self-rule). She was appointed Congress president in 1925 and, when India achieved its independence, became  the Governor of the United Provinces in 1947.
+Naidu's literary work as a poet earned her the nickname the "Nightingale of India" by Gandhi because of the colour, imagery, and lyrical quality of her poetry. Her oeuvre includes both children's poems and others written on more serious themes including patriotism and tragedy. Published in 1912, "In the Bazaars of Hyderabad" remains one of her most popular poems.
+
+Personal life
+Sarojini Naidu was born in Hyderabad on 13 February 1879 to Aghorenath Chattopadhyay. Her father was from Brahmangaon, Bikrampur, Bengal (now in Munshiganj, Bangladesh). Her father was a Bengali Brahmin and the principal of Nizam College. He held a doctorate of Science from Edinburgh University. Her mother, Barada Sundari Devi, wrote poetry in Bengali.
+
+She was the eldest of the eight siblings. Her brother Virendranath Chattopadhyay was a revolutionary, and another brother Harindranath was a poet, a dramatist, and an actor. Her sisters, Sunalini and Mrinalini, were actresses in silent films. Another sister, Suhasini, was an Indian communist leader. Their family was well-regarded in Hyderabad.
+
+Education
+Sarojini Naidu passed her matriculation examination to qualify for university study, earning the highest rank, in 1891, when she was twelve. From 1895 to 1898 she studied in England, at King's College, London and then Girton College, Cambridge, with a scholarship from the Nizam of Hyderabad. In England, she met artists from the Aesthetic and Decadent movements.
+
+Marriage
+Chattopadhyay returned to Hyderabad in 1898. That same year, she married Govindaraju Naidu (who hailed from Machilipatnam, Andhra Pradesh), a doctor whom she met during her stay in England, in an inter-caste marriage which has been called "groundbreaking and scandalous". Both their families approved their marriage, which was long and harmonious. They had five children. Their daughter Padmaja also joined the Quit India Movement, and she held several governmental positions in independent India.
+
+Political career
+Early oratory
+Beginning in 1904, Naidu became an increasingly popular orator, promoting India
+
+=== Hindi excerpt (title: सरोजिनी नायडू) ===
+सरोजिनी नायडू (१३ फरवरी १८७९ - २ मार्च १९४९) का जन्म भारत के हैदराबाद नगर में हुआ था। स्वतंत्र भारत की पहली महिला उत्तर प्रदेश राज्यपाल थी इनके पिता अघोरनाथ चट्टोपाध्याय एक नामी विद्वान तथा माँ कवयित्री थीं और बांग्ला में लिखती थीं। बचपन से ही कुशाग्र-बुद्धि होने के कारण उन्होंने १२ वर्ष की अल्पायु में ही १२हवीं की परीक्षा अच्छे अंकों के साथ उत्तीर्ण की और १३ वर्ष की आयु में लेडी ऑफ दी लेक नामक कविता रची। सर्जरी में क्लोरोफॉर्म की प्रभावकारिता साबित करने के लिए हैदराबाद के निज़ाम द्वारा प्रदान किए गए दान से "सरोजिनी नायडू" को इंग्लैंड भेजा गया था सरोजिनी नायडू को पहले लंदन के किंग्स कॉलेज और बाद में कैम्ब्रिज के गिरटन कॉलेज में अध्ययन करने का मौका मिला।
+
+भारत के स्वतंत्रता संग्राम में उनकी भूमिका
+वे १८९५ में उच्च शिक्षा प्राप्त करने के लिए इंग्लैंड गईं और पढ़ाई के साथ-साथ कविताएँ भी लिखती रहीं। गोल्डन थ्रैशोल्ड उनका पहला कविता संग्रह था। उनके दूसरे तथा तीसरे कविता संग्रह बर्ड ऑफ टाइम तथा ब्रोकन विंग ने उन्हें एक सुप्रसिद्ध कवयित्री बना दिया।१८९८ में सरोजिनी नायडू, डॉ॰ गोविंदराजुलू नायडू की जीवन-संगिनी बनीं। 
+१९१४ में इंग्लैंड में वे पहली बार गाँधीजी से मिलीं और उनके विचारों से प्रभावित होकर देश के लिए समर्पित हो गयीं। एक कुशल सेनापति की भाँति उन्होंने अपनी प्रतिभा का परिचय हर क्षेत्र (सत्याग्रह हो या संगठन की बात) में दिया। उन्होंने अनेक राष्ट्रीय आंदोलनों का नेतृत्व किया और जेल भी गयीं। संकटों से न घबराते हुए वे एक धीर वीरांगना की भाँति गाँव-गाँव घूमकर ये देश-प्रेम का अलख जगाती रहीं और देशवासियों को उनके कर्तव्य की याद दिलाती रहीं। उनके वक्तव्य जनता के हृदय को झकझोर देते थे और देश के लिए अपना सर्वस्व न्योछावर करने के लिए प्रेरित कर देते थे। वे बहुभाषाविद थी और क्षेत्रानुसार अपना भाषण अंग्रेजी, हिंदी, बंगला या गुजराती में देती थीं। लंदन की सभा में अंग्रेजी में बोलकर इन्होंने वहाँ उपस्थित सभी श्रोताओं को मंत्रमुग्ध कर दिया था।
+अपनी लोकप्रियता और प्रतिभा के कारण १९२५ में कानपुर में हुए कांग्रेस अधिवेशन की वे अध्यक्षा बनीं और १९३२ में भारत की प्रतिनिधि बनकर दक्षिण अफ्रीका भी गईं। भारत की स्वतंत्रता-प्राप्ति के बाद वे उत्तरप्रदेश की पहली राज्यपाल बनीं। श्रीमती एनी बेसेन्ट की प्रिय मित्र और गाँधीजी की इस प्रिय शिष्या ने अपना सारा जीवन देश के लिए अर्पण कर दिया। २ मार्च १९४९ को उनका देहांत हुआ। १३ फरवरी १९६४ को भारत सरकार ने उनकी जयंती के अवसर पर उनके सम्मान में १५ नए पैसे का एक डाकटिकट भी जारी किया।
+
+राज्यपाल
+स्वाधीनता की प्राप्ति के बाद, देश को उस लक्ष्य तक पहुँचाने वाले नेताओं के सामने अब दूसरा ही कार्य था। आज तक उन्होंने संघर्ष किया था। किन्तु अब राष्ट्र निर्माण का उत्तरदायित्व उनके कंधों पर आ गया। कुछ नेताओं को सरकारी तंत्र और प्रशासन में नौकरी दे दी गई थी। उनमें सरोजिनी नायडू भी एक थीं। उन्हें उत्तर प्रदेश का राज्यपाल नियुक्त कर दिया गया। वह विस्तार और जनसंख्या की दृष्टि से देश का सबसे बड़ा प्रांत था। उस पद को स्वीकार करते हुए उन्होंने कहा, 'मैं अपने को 'क़ैद कर दिये गये जंगल के पक्षी' की तरह अनुभव कर रही हूँ।' लेकिन वह प्रधानमंत्री जवाहर लाल नेहरू की इच्छा को टाल न सकीं जिनके प्रति उनके मन में गहन प्रेम व स्नेह था। इसलिए वह लखनऊ में जाकर बस गईं और वहाँ सौजन्य और गौरवपूर्ण व्यवहार के द्वारा अपने राजनीतिक कर्तव्यों को निभाया।
+
+सन्दर्भ
+
+=== Telugu excerpt (title: సరోజినీ నాయుడు) ===
+సరోజినీ నాయుడు (ఫిబ్రవరి 13, 1879 - మార్చి 2, 1949) భారత కోకిల (నైటింగేల్ ఆఫ్ ఇండియా) గా ప్రసిద్ధి చెందిన ఈమె స్వాతంత్ర్య సమరయోధురాలు, కవయిత్రి. సరోజినీ దేవి 1925 డిసెంబరులో కాన్పూరులో జరిగిన అఖిల భారత జాతీయ కాంగ్రెస్ మహాసభలకి తొలి మహిళా అధ్యక్షురాలు, స్వతంత్ర భారతదేశపు తొలి మహిళా గవర్నరు కూడా.
+
+బాల్యము
+ఈమె సా.శ. 1879 వ సంవత్సరం ఫీబ్రవరి నెల 13 వ తేదీన హైదరాబాద్లో జన్మించారు. తండ్రి డా. అఘోరనాథ్ చటోపాద్యాయా, తల్లి శ్రీమతి వరద సుందరి. అఘోరనాథ్ చటోపాధ్యాయగారు హైదరాబాదు కళాశాలకి, (అనగా నేటి నిజాం కళాశాల) మొట్టమొదటి ప్రధానోపాధ్యాయుడిగా పనిచేసారు. తల్లి వరదాదేవి చక్కని రచయిత్రి. చిన్నతనం నుంచీ ఆమె బెంగాలీ భాషలో చక్కని కావ్యాలు, కథలు వ్రాయడం జరిగింది.
+తండ్రి గారైన అఘోరనాథ్ చటోపాధ్యాయ ఎనిమిది భాషలలో పండితుడు. సంస్కృతం, బెంగాలీ, ఉర్దూ, గ్రీకు, జర్మనీ, హిబ్రూ, ఫ్రెంచ్, ఆంగ్లం మొదలైన భాషలు ఆయనకు అనర్గళంగా వచ్చు. వీరు ఎడిన్బరో విశ్వవిద్యాలయంలో డాక్టర్ పట్టాను పొందటం జరిగింది.
+శ్రీమతి సరోజినీ నాయుడు సద్ వంశంలో జన్మించటం వలనా, తల్లి దండ్రులు విద్యాధికులవటం వలన, ఆమెలో చిన్నతనం నుంచే కార్యదీక్షా, పట్టుదలా, విద్యపై తిరుగులేని సదభిప్రాయాలు ఏర్పడటం జరిగింది. ఏది చూసినా, ఎవరి మాటలు విన్నా పట్టించుకోకుండా తమ ఆలోచనల్లో తాముంటారు చాలా మంది. కొందరు ఆ విధంగా కాక బాల్యం నుంచి ప్రతి విషయంలోనూ కుతూహలం కనబరచి ఏది, ఏమిటో తెలుసుకొనే వరకూ విశ్రమించరు. రెండవ కోవకు చెందిన మేధావి శ్రీమతి సరోజినీ నాయుడు.
+చిన్నతనం నుంచీ ఆమెకు ఇంగ్లీషు భాషమీద చాలా మక్కువ ఉండేది. ఇంగ్లీషు మాట్లాడాలని ఆమె ఎంతగానో ప్రయత్నిస్తూండేది. ఆ పట్టుదలా, ధ్యేయాలతోనే ఇంగ్లీషు భాషను ఎంతో శ్రద్ధగా అభ్యసించింది. సెయింట్ జార్జ్ గ్రామర్ స్కూల్ లో చదువుకుంది. పదకొండో సంవత్సరం వచ్చేసరికి ఆమె అనర్గళంగా ఇంగ్లీషు మాట్లాడి అందరినీ ఆశ్చర్యచకితుల్ని చేసింది. ఆ వయసులోనే ఇంగ్లీషులో రచనలు ఆరంభించింది కూడా!
+ఆమె పన్నెండవ ఏట మద్రాసు విశ్వవిద్యాలయంలో మెట్రిక్యులేషన్ పూర్తి చేయగలిగిందంటే ఆమె చురుకైన తెలివితేటలూ, విద్య యందు ఆమెకు గల అంకిత భావం మనం అర్థం చేసుకోవచ్చు. చాలా మంది విద్యార్థులు నిత్యం పాఠశాలలకు వెళుతూ, విద్య యందు దృష్టి నుంచక, గురువులు చెప్పే పాఠాలు కాలక్షేపానికి భావిస్తూ, గురువులను, సాటి విద్యార్థులనూ ఆవహేళన చేస్తూ కాలం విలువ తెలియక ప్రవర్తించి, జీవితంలో అడుగు పెట్టి సాధక, బాధకాలు ఎదురయ్యాక వృథా చేసిన కాలం గురించి బాధపడుతుంటారు. అటువంటి వారందరికీ శ్రీమతి సరోజినీ నాయుడు నిజంగా ఆదర్శమూర్తి.భారత దేశ మొదటి మహిళా గవర్నరుగా సరోజిని నాయుడు చరిత్రకెక్కారు.
+
+గోల్డెన్ త్రెషోల్డ్
+ఇది శ్రీమతి సరోజినీ నాయుడు హైదరాబాదు నివాస గృహం. హైదరాబాదులోని నాంపల్లి రైల్వే స్టేషనుకు సమీపంలో వున్న ఈ చారిత్రాత్మక బంగళాలో సరోజిని తండ్రి అఘోరనాథ్ చటోపాధ్యాయ నివాసముండేవాడు. సరోజినీ నాయుడు తదనంతరం దీనిని ప్రసిద్ధ కవితా సంకలనమైన గోల్డెన్ త్రెషోల్డ్గా పేరు మార్చి గుర్తించసాగారు.
+1974లో పద్మజా నాయుడు దానిని విద్యా ప్రయోజనాల కోసం ప్రభుత్వానికి విరాళంగా ఇచ్చారు. 1975లో, ప్రధాన మంత్రి ఇందిరా గాంధీ గోల్డెన్ త్రెషోల్డ్ ను హైదరాబాద్ విశ్వవిద్యాలయానికి అంకితం చేశారు. సాంఘిక శాస్త్రాలు, మానవీయ శాస్త్ర కార్యక్రమాలు గోల్డెన్ థ్రెషోల్డ్‌లో నిర్వహించబడ్డాయి. ఇవి 1988లో ప్రధాన క్యాంపస్‌కు మార్చబడ్డాయి. సరోజినీ నాయుడు స్కూల్ ఆఫ్ ఆర్ట్స్ అండ్ కమ్యూనికేషన్ 2003 వరకు ప్రాంగణంలో నడిచింది.
+
+ఉన్నత చదువుకు విదేశ యానం
+సరోజినీ పదమూడవ యేట చాలా పెద్ద రచన రచించింది. దానిపేరు సరోవరరాణ
+
+##### TOPIC t0079 #####
+
+=== English excerpt (title: Electricity) ===
+Electricity is physical phenomena associated with the presence and motion of electrically charged matter. Electricity is related to magnetism, both being part of the phenomenon of electromagnetism, as described by Maxwell's equations. Some common phenomena related to electricity include lightning, static electricity, electric heating, and electric discharges.
+The presence of either a positive or negative electric charge produces an electric field. The motion of electric charge carriers is an electric current and produces a magnetic field. In most applications the force acting on an electrically charged particle follows Coulomb's law. Electric potential is the work done to move an electric charge from one position to another within an electric field, typically measured in volts.
+Electricity is central in many modern technologies, serving in electric power where electric current is used to energise equipment, and in electronics dealing with electrical circuits involving active components such as vacuum tubes, transistors, diodes and integrated circuits, and associated passive interconnection technologies.
+The study of electrical phenomena dates back to antiquity, with theoretical understanding progressing slowly until the 17th and 18th centuries. The development of the theory of electromagnetism in the 19th century marked significant progress, leading to electricity's industrial and residential application by electrical engineers by the century's end. This rapid expansion in electrical technology was the driving force behind the Second Industrial Revolution, with electricity's versatility transforming industry and society. Electricity is integral to applications spanning transport, heating/cooling, lighting, communications, and computation, making it the foundation of modern industrial society.
+
+Etymology
+In 1600, William Gilbert coined the Neo-Latin word electricus ("of amber" or "like amber", from ἤλεκτρον, elektron, the Greek word for "amber") to refer to the property of attracting small objects after being rubbed. This association gave rise to the English words "electric" and "electricity", which made their first appearance in print in Thomas Browne's Pseudodoxia Epidemica of 1646.
+
+History
+Long before any knowledge of electricity, people were aware of shocks from electric fish. Ancient Egyptian texts dating from 2750 BCE described them as the "protectors" of all other fish. Electric fish were again reported millennia later by ancient Greek, Roman and Arab naturalists and physicians. Several ancient writers, such as Pliny the Elder and Scribonius Largus, attested to the numbing effect of electric shocks delivered by electric catfish and electric rays, and knew that such shocks could travel along conducting objects. Patients with ailments such as gout or headache were directed to touch electric fish in the hope that the powerful jolt might cure them.
+Ancient cultures around the Mediterranean knew that certain objects, such as rods of amber, coul
+
+=== Hindi excerpt (title: विद्युत) ===
+विद्युत आवेशों के मौजूदगी और बहाव से जुड़े भौतिक परिघटनाओं के समुच्चय को विद्युत्, विद्युत, बिजली, अथवा बर्क़ (अंग्रेज़ी: Electricity) कहा जाता है। अर्थात् इसे न तो देखा जा सकता है व न ही छुआ जा सकता है केवल इसके प्रभाव के माध्यम से महसुस किया  जा सकता है| विद्युत से जानी-मानी घटनाएं जुड़ी है जैसे कि तडित, स्थैतिक विद्युत, (गतिक वैद्दुतिक),विद्युतचुम्बकीय प्रेरण, तथा विद्युत धारा। इसके अतिरिक्त, विद्युत के द्वारा ही वैद्युतचुम्बकीय तरंगो (जैसे रेडियो तरंग) का सृजन एवं प्राप्ति सम्भव होता है?
+विद्युत के साथ चुम्बकत्व जुड़ी हुई घटना है। विद्युत आवेश वैद्युतचुम्बकीय क्षेत्र पैदा करते हैं। विद्युत क्षेत्र में रखे विद्युत आवेशों पर बल लगता है। 
+समस्त विद्युत का आधार इलेक्ट्रॉन हैं। क्योंकि इलेक्ट्रॉन हल्के होने के कारण ही आसानी से स्थानांतरित हो पाते हैं। इलेक्ट्रानों के हस्तानान्तरण के कारण ही कोई वस्तु आवेशित होती है। आवेश की गति की दर विद्युत धारा है। विद्युत के अनेक प्रभाव हैं जैसे चुम्बकीय क्षेत्र, ऊष्मा, रासायनिक प्रभाव आदि।
+जब विद्युत और चुम्बकत्व का एक साथ अध्ययन किया जाता है तो इसे विद्युत चुम्बकत्व कहते हैं। मात्र जिसके अनुप्रयोगों पर दुनिया की इकोनामी टिकी हुई है।विद्युत को अनेकों प्रकार से परिभाषित किया जा सकता है किन्तु सरल शब्दों में कहा जाये तो विद्युत आवेश की उपस्थिति तथा बहाव के परिणामस्वरूप उत्पन्न उस सामान्य अवस्था को विद्युत कहते हैं जिसमें अनेकों कार्यों को सम्पन्न करने की क्षमता होती है। विद्युत चल अथवा अचल इलेक्ट्रान या प्रोटान से सम्बद्ध एक भौतिक घटना है। किसी चालक में विद्युत आवेशों के बहाव से उत्पन्न उर्जा को विद्युत कहते हैं।
+विद्युत-आवेश के प्रवाह अर्थात विद्युत-आवेशित कणों  के किसी निश्चित दिशा मे गति करने को 'विद्युत-धारा' कहते हैं ।
+
+इतिहास
+ईसा से लगभग ६०० वर्ष पूर्व यूनान निवासी थेलीज़ इस बात से परिचित थे कि कुछ वस्तुएँ रगड़ने के पश्चात हलकी वस्तुओं को आकर्षित करती हैं। इसका उल्लेख थीआफ्रैस्टस (Theophrastus) ने ३२१ ई.पू. में तथा प्लिनि (Pliny) ने सन् ७० में किया था। इस आकर्षण शक्ति का अध्ययन १६ वीं शताब्दी में विलियम गिलबर्ट (१५४०-१६०३ ई.) द्वारा हुआ तथा उन्होंने इसे 'इलेक्ट्रिक' कहा। आधुनिक शब्द 'इलेक्ट्रॉन' का उपयोग यूनानी भाषा में अंबर के लिए किया जाता है। 'इलेक्ट्रिसिटी' शब्द का उपयोग सन् १६५० में वाल्टर शार्ल्टन (Walter Charlton) ने किया। इसी समय राबर्ट बायल (१६२७-१६९१ ई.) ने पता लगाया कि आवेशित वस्तुएँ हल्की वस्तुओं को शून्य में भी आकर्षित करती हैं, अर्थांत् विद्युत के प्रभाव के लिए हवा का माध्यम होना आवश्यक नहीं है। सन् १७२९ में स्टीफ़न ग्रे (Stephen Gray, सन् १६९६-१७३६) ने अपने प्रयोगों के आधार पर कहा कि यह आकर्षण शक्ति किसी वस्तु के एक भाग से दूसरे भाग को संचारित की जा सकती है। ऐसी वस्तुओं को देसाग्युलियर्स (Desaguliers, १६८३-१७४४) ने 'चालक' (Conductor) कहा। सभी प्रकार की धातुएँ इस श्रेणी में आती हैं। वे वस्तुएँ जिनमें इस शक्ति को संचारित नहीं किया जा सकता, विद्युतरोधी (Insulator) कहलाती हैं। इस श्रेणी में अंबर, मोम, सूखी हवा, सूखा काँच, रबर, लाख इत्यादि हैं।
+वस्तुओं की रगड़ के कारण विद्युत दो प्रकार की होती है, घनात्मक एवं ऋणात्मक। पहले इनके क्रमश: काचाभ (vitreous) तथा रेजिनी (resionous) नाम प्रचलित थे। सन् १७३७ में डूफे (Du Fay, १६९९-१७३९) ने बताया कि सजातीय आवेश एक दूसरे को प्रतिकर्षित करते हैं तथा विजातीय आ
+
+=== Telugu excerpt (title: విద్యుత్తు) ===
+విద్యుత్తు లేదా విద్యుచ్ఛక్తి (ఆంగ్లం: Electricity) అనేది ఒక వాహక మధ్యఛ్చేదం గుండా ప్రమాణ కాలంలో ప్రవహించే ఎలక్ట్రాన్ ల ప్రవాహం. దీనిని ఆంపియర్ అనే యూనిట్స్‌లలో కొలుస్తారు. ఒక కులుంబ్ ఆవేశం ఒక సెకను కాలంలో ఒక వాహక మధ్యఛ్చేదం దాటితే ఒక ఆంపియర్ విద్యుత్ ప్రవహిస్తుంది అని అంటాం. విద్యుత్ప్రవాహం ప్రమాణం ఆంపియర్ లేదా కులుంబ్/సెకను.
+
+చరిత్ర
+క్రీ.పూ 600 సం.లో గ్రీసు దేశంలో థేల్స్ అనేశాస్త్ర వేత్త మొదట విద్యుచ్చక్తి ఉనికిని గుర్తించాడు. ఆ దేశంలో amber (సీమ గుగ్గిలం) ను చెట్ల యొక్క రెసిన్ నుండి తయారుచేసేవారు. ఆ గుగ్గిలాన్ని పిల్లి చర్మంలో రుద్దినపుడు ఆ పదార్థం చిన్న చిన్న తేలికైన వస్తువులను ఆకర్షించుటను గమనించాడు. గ్రీకు భాషలో ఏంబర్ కు మరియొక పేరు "electron" అందువల్ల ఆ ఆకర్షించే ధర్మమును ఎలక్ట్రిసిటి అని పిలిచారు. ఒక వస్తువును వేరొక వస్తువుతో రాపిడి చేసినపుడు ఒక పదార్థం యొక్క ఉపరితలంలో గల ఎలక్ట్రాన్లు (పరమాణువులోని ప్రాథమిక కణం) ఒక తలం నుండి వేరొక తలానికి బదిలీ అవుతాయి. అపుడు ఎలక్ట్రాన్లు కోల్పోయే వస్తువు తల ధనాత్మకం గాను, ఎలక్ట్రాన్లు గ్రహించిన తలం ఋణాత్మకం గాను యేర్పడుతుంది. ఈ రకమైన విద్యుచ్ఛక్తిని స్థిర విద్యుత్ అంటారు. సా.శ. 1600 సం.లో గిల్ బర్ట్ అనే శాస్త్రవేత్త రెండు రకాల ఆవేశాలుంటాయని ప్రతిపాదించాడు. గాజు కడ్డీపై సిల్కు గుడ్డతో రుద్దినపుడు గాజు కడ్డీ ధనాత్మకంగాను సిల్కు గుడ్డ ఋణాత్మకంగాను యేర్పడటాన్ని, అదేవిధంగా ఎబొనైట్ కడ్దీని ఉన్ని గుడ్డతో రుద్దినపుడు ఎబొనైట్ కడ్డీ ఋణావేశాన్ని, ఉన్ని గుడ్డ ధనావేశాన్ని పొందడాన్ని గమనించాడు. ఆ రెండు కడ్డీలు పరస్పరం ఆకర్షించుకొనుటను గమనించారు. ఈ స్థిర విద్యుత్ యొక్క ఉనికిని బెండుబంతి విధ్యుద్దర్శిని లేదా స్వర్ణపత్ర విధుద్దర్శిని ద్వారా తెలుసుకోవచ్చు. తర్వాత కాలంలో బెంజమిన్ ఫ్రాంక్లిన్ మెఘాలలో గల మెరుపులలో విద్యుత్ శక్తి ఉన్నదని లోహపు గాలిపటాలను ఎగురవేసి దానికి లోహపు తీగలు కట్టి నిర్థారించాడు. ఆయన లైట్నింగ్ కండక్టర్ను కనుగొన్నారు. ఇది పెద్ద భవనాలపై పిడుగులు (విద్యుచ్ఛక్తి) పడకుండా అరికడుతుంది.
+
+విద్యుత్ - రకాలు
+స్థిర విద్యుత్ - నిశ్చల స్థితిలో గల ఆవేశాలు
+ప్రవాహ విద్యుత్ - వాహకం గుండా ప్రవహించే ఆవేశాలు.
+
+ఆవేశాల చలనం
+విద్యుత్ ఆవేశాలు అధిక పొటెన్షియల్ గల బిందువు నుండి అల్ప పొటెన్షియల్ గల బిందువుకు ప్రయాణం చేస్తాయి.
+
+విద్యుత్ పొటెన్షియల్
+ఏకైక ధనాత్మక ఆవేశాన్ని అనంత దూరం నుండి అంతరాళంలో ఒక బిందువు వద్దకు త్వరణం లేకుండా విద్యుత్ క్షేత్రమునకు వ్యతిరేకంగా తీసుకొని రావడానికి వినియోగించే పని ఆ బిందువు వద్ద పొటెన్షియల్ అవుతుంది. దీనిని వోల్టు లలో కొలుస్తారు. రెండు బిందువుల మధ్య పొటెన్షియల్ భేదం కనుగొనుటకు వాడే పరికరం "వోల్టు మీటరు" 
+
+వివరణ
+అంతరాళంలో A,B అనే రెండు బిందువులు వరుసగా VA,VB అనే పొటెన్షియల్ లను కలిగి ఉన్నాయనుకొందాం. ఇందులో ఒకటి ధనాత్మకమైనది వేరొకటి ఋణాత్మకమైనది కావచ్చు. దీనివలన A,B ల మధ్య పొటెన్షియల్ భేదం ఉన్నదని తెలియుచున్నది. వాహకంలో A చివర ధనాత్మకమైనది, B చివర ఋణాత్మకమైనది అయినపుడు అనంత దూరం నుండి ఏకైన ధనావేశాన్ని A బిందువు వద్దకు తీసుకు రావడానికి అచ్చట ధనావేశం ఉన్నందువల్ల వికర్షణకు వ్యతిరేకంగా తీసుకు రావడానికి ఎక్కు వ పని చేయాలి. అందువల్ల A బిందువు వద్ద ఎక్కువ పొటెన్షియల్ ఉంటుంది. B అనే బిందువు ఋణాత్మకమైనది కావున ఏకైన ధనావేశాన్ని ఆ బిందువు వద్దకు తీసుకు రావడానికి ఆకర్షణ కారణంగా పని తక్కువ అవుతుంది. అందువలన B బిందువు వద్ద తక్కువ పొటెన్షియల్ ఉంటుంది. అందువలన విద్యుత్ ప్రవాహం A బిందువు నుండి B బిందువుకు ప్రవహిస్తుంద

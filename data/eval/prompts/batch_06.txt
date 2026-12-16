@@ -1,0 +1,159 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0082 #####
+
+=== English excerpt (title: Mathematics) ===
+Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities. It uses logical reasoning and proof to study and establish their properties, often expressed as theorems, formulas, and equations. Mathematics is widely used to model and solve problems in science, engineering, technology, economics, and everyday life.
+There are many areas of mathematics, including number theory (the study of integers and their properties), algebra (the study of operations and the structures they form), geometry (the study of shapes and spaces that contain them), analysis (the quantitative study of approximation and convergence), and set theory (presently used as a foundation for all mathematics).
+Mathematics involves the description and manipulation of abstract objects that are either abstractions from nature or purely abstract entities that are stipulated to have certain properties, called axioms. Mathematics uses pure reason to prove the properties of objects through proofs, which consist of a succession of applications of deductive rules to already established results. These results, called theorems, include previously proved theorems, axioms, and—in case of abstraction from nature—some basic properties that are considered true starting points of the theory under consideration.
+Mathematics is essential in science and engineering; it is widely used in every field of knowledge and in everyday life, whenever data is manipulated, shapes, patterns, and structures are studied, and logical reasoning is needed. Although mathematics is widely used to model empirical phenomena, its results are established by deductive proof rather than by experiment. The relationship between mathematical truth, logic, and reality is a subject of philosophical debate. Some areas of mathematics, such as game theory, are developed in close correlation with their applications and are often grouped under applied mathematics. Other areas are developed independently from any application but often find practical applications later.
+Mathematical written records first appeared in Ancient Egypt and Mesopotamia, but the concept of proof and its associated mathematical rigor began in ancient Greek mathematics, exemplified in Euclid's Elements. Mathematics was primarily divided into geometry and arithmetic until the 16th and 17th centuries, when algebra and infinitesimal calculus evolved into new fields. Since then, the interaction between mathematical innovations and scientific discoveries has led to a correlated increase in the development of both. At the end of the 19th century, the foundational crisis of mathematics led to the systematic use of the axiomatic method, which heralded a dramatic increase in the number of mathematical areas and their fields of application. The contemporary Mathematics Subject Classification lists more than 60 first-level areas of mathematics.
+
+Areas of mathematics
+Before the Renaissance, mathemat
+
+=== Hindi excerpt (title: गणित) ===
+गणित ऐसी विद्याओं का समूह है जो संख्याओं, मात्राओं, परिमाणों, रूपों और उन के परस्पर संबंधों, गुण, स्वभाव इत्यादि का अध्ययन करता हैं। गणित एक अमूर्त या निराकार (abstract) और निगमनात्मक प्रणाली है। गणित की कई शाखाएँ हैं : अंकगणित, रेखागणित, त्रिकोणमिति, सांख्यिकी, बीजगणित, कलन, इत्यादि। गणित में अभ्यस्त व्यक्ति या खोज करने वाले को गणितज्ञ कहते हैं। गणितज्ञ गणित में विशेष ज्ञान रखता है। 
+बीसवीं शताब्दी के प्रख्यात गणितज्ञ और दार्शनिक बर्टेंड रसैल के अनुसार ‘‘गणित को एक ऐसे विषय के रूप में परिभाषित किया जा सकता है जिसमें हम जानते ही नहीं कि हम क्या कह रहे हैं, न ही हमें यह पता होता है कि जो हम कह रहे हैं वह सत्य भी है या नहीं।’’ 
+गणित कुछ अमूर्त धारणाओं एवं नियमों का संकलन मात्र ही नहीं है, बल्कि दैनन्दिन जीवन का मूलाधार है।
+
+गणित का महत्व
+पुरातन काल से ही सभी प्रकार के ज्ञान विज्ञान में गणित का स्थान सर्वोपरि रहा है -
+
+यथा शिखा मयूराणां नागानां मणयो यथा। 
+तथा वेदांगशास्त्राणां गणितं मूर्ध्नि स्थितम्॥  (वेदांग ज्योतिष) 
+(जिस प्रकार मोरों में शिखा और नागों में मणि का स्थान सबसे उपर है, उसी प्रकार सभी वेदांग और शास्त्रों मे गणित का स्थान सबसे ऊपर है।)
+गणित, विज्ञान और प्रौद्योगिकी का एक महत्वपूर्ण उपकरण है। भौतिकी, रसायन विज्ञान, खगोल विज्ञान आदि गणित के बिना नहीं समझे जा सकते। ऐतिहासिक रूप से देखा जाये तो वास्तव में गणित की अनेक शाखाओं का विकास ही इसलिये किया गया कि प्राकृतिक विज्ञान में इस की आवश्यकता आ पड़ी थी। 
+कुछ सीमा तक हम सब के सब गणितज्ञ हैं। अपने दैनिक जीवन में रोजाना ही हम गणित का इस्तेमाल करते हैं - उस वक्त जब समय जानने के लिए हम घड़ी देखते हैं, अपने खरीदे गए सामान या खरीदारी के बाद बचने वाली का हिसाब जोड़ते हैं या फिर फुटबाल टैनिस या क्रिकेट खेलते समय बनने वाले स्कोर का लेखा जोखा रखते हैं।
+व्यवसाय और उद्योगों से जुड़ी लेखा संबंधी संक्रियाएं गणित पर ही आधारित हैं। बीमा (इंश्योरेंस) संबंधी गणनाएं तो अधिकांशतया ब्याज की चक्रवृद्धि दर पर ही निर्भर है। जलयान या विमान का चालक मार्ग के दिशा निर्धारण के लिए ज्यामिति का प्रयोग करता है। भौगोलिक सर्वेक्षण का तो अधिकांश कार्य ही त्रिकोणमिति पर आधारित होता है। यहां तक कि किसी चित्रकार के आरेखण कार्य में भी गणित मददगार होता है, जैसे कि संदर्भ (पर्सपैक्टिव) में जिस में कि चित्रकार को त्रिविमीय दुनिया में जिस तरह से मानव और वस्तुएं असल में दिखाई पड़ते हैं, उन्हीं का तदनुरूप चित्रण वह समतल धरातल पर करता है।
+संगीत में स्वरग्राम तथा संनादी और प्रतिबिंदु के सिद्धांत गणित पर ही आश्रित होते हैं। गणित का विज्ञान में इतना महत्व है तथा विज्ञान की इतनी शाखाओं में इसकी उपयोगिता है कि गणितज्ञ एरिक टेम्पल बेल ने इसे ‘विज्ञान की साम्राज्ञी और सेविका’ की संज्ञा दी है। किसी भौतिकविज्ञानी के लिए अनुमापन तथा गणित का विभिन्न तरीकों का बड़ा महत्व होता है। रसायनविज्ञानी किसी वस्तु की अम्लीयता को सूचित करने वाले पी एच (pH) मान के आकलन के लिए लघुगणक का इस्तेमाल करते हैं। कोणों और क्षेत्रफलों के अनुमापन द्वारा ही खगोलविज्ञानी सूर्य, तारों, चंद्र और ग्रहों आदि की गति की गणना करते हैं। प्राणी विज्ञान में कुछ जीव जन्तुओं के वृद्धि पैटर्नों के विश्लेषण के लिए विमीय विश्लेषण की सहायता ली जाती है।
+उच्च गति वाले संगणकों द्वारा गणनाओं को दूसरी विधियों द्वारा की गई गणनाओं की अपेक्षा एक अंश मात्र समय के अंदर ही सम्पन्न किया जा सकता है। इस
+
+=== Telugu excerpt (title: గణితం) ===
+గణిత శాస్త్రం (గ్రీకు: μάθημα máthēma, "జ్ఞానం, అధ్యయనం, నేర్చుకోవడం") - దీన్ని గణితం అని కూడా వ్యవహరిస్తారు. అనగా పరిమాణాలు, సంఖ్యలు, నిర్మాణాలు, స్థలాలు, మార్పుల యొక్క నైరూప్య అధ్యయనం. దీనికి సాధారణంగా అంగీకరించబడిన నిర్వచనం లేదు.
+గణిత శాస్త్రవేత్తలు క్రమాలను అన్వేషించి, వాటితో కొత్త ప్రతిపాదనలను రూపొందిస్తారు. వారు ఆ ప్రతిపాదన సత్యాన్ని, అసత్యాన్ని గణిత శాస్త్ర ఆధారాలతో నిర్ధారిస్తారు. ఎప్పుడైతే గణిత నిర్మాణాలు వాస్తవానికి మంచి నమూనాలు అవుతాయో, అప్పుడు గణిత తార్కికం ప్రకృతి అంతర్దృష్టిని, అంచనాలను అందించగలుగుతుంది. నైరూప్యత, తర్కం వాడుకతో గణిత శాస్త్రం లెక్కించడం, గణనం, కొలత, భౌతిక వస్తువుల ఆకార కదలికల క్రమబద్ధమైన అధ్యయనం నుంచి అభివృద్ధి చెందింది. ఆచరణాత్మక గణితం లిఖిత రుజువులు ఉన్నప్పటి నుంచి మానవ కార్యకలాపంగా ఉనికిలో ఉంది. కొన్ని కఠినమైన గణిత సమస్యలను పరిష్కరించడానికి కావాల్సిన పరిశోధన కోసం కొన్ని సంవత్సరాలే కాదు, శతాబ్దాలు కూడా పట్టువదలని విచారణ అవసరమవుతుంది.
+గ్రీకు గణిత శాస్త్రాలలో మొట్టమొదటిగా కఠినమైన వాదోపవాదాలు కనిపిస్తాయి, ముఖ్యంగా యూక్లిడ్ ఎలిమెంట్స్లో. జుసెప్పే పెయానో (క్రీ.శ. 1858 - క్రీ.శ. 1932), డేవిడ్ హిల్బెర్ట్ (క్రీ.శ. 1862 - క్రీ.శ. 1943) గత 19వ శతాబ్దంలో సిద్ధాంతాలతో కూడిన వ్యవస్థలపై మార్గదర్శకత్వం వహించినప్పటి కాలం నుంచి, తగినట్టుగా ఎంచుకున్న సిద్ధాంతాలు, నిర్వచనాల నుంచి కఠినమైన మినహాయింపులతో [డిడక్షన్స్] స్థాపించిన సత్యాలుగా గణిత పరిశోధనని చూడడం ఆచారమైంది. పునరుజ్జీవన కాలం వరకు గణిత శాస్త్ర అభివృద్ధి సాపేక్షంగా నెమ్మదిగా సాగినా, సరికొత్త శాస్త్రీయ ఆవిష్కరణలతో సంకర్షణ వలన గణిత ఆవిష్కరణలు వేగంగా పెరగడానికి దారి తీశాయి. అది ప్రస్తుత కాలం వరకు కూడా సాగుతోంది.
+గెలీలియో గెలీలి (క్రీ.శ. 1564 - క్రీ.శ. 1642) - "ఈ విశ్వం భాషని నేర్చుకొని అందులోని గుణాలతో పరిచయాన్ని పెంచుకోలేమో, అప్పటి వరకు మనం దాన్ని చదవలేము. ఈ విశ్వం గణిత భాషలో రచించబడింది, దాని అక్షరాలు త్రిభుజాలు, వృత్తాలు, ఇతర రేఖాగణిత రూపాలు. గణితం లేనియెడల ఈ విశ్వాన్ని అర్థం చేసుకోవడం మానవసాధ్యం కాదు. ఇవి లేకుంటే, ఒక చీకటి చిక్కుల దారిలో తిరుగుతున్నట్టే.." అని అన్నారు. కార్ల్ ఫ్రెడ్రిక్ గాస్ (క్రీ.శ. 1777 - క్రీ.శ. 1855) గణిత శాస్త్రాన్ని "విజ్ఞానాలలో కెల్లా రాణి" అన్నారు. బెంజమిన్ పెయర్స్ (క్రీ.శ. 1809 - క్రీ.శ. 1880) గణిత శాస్త్రం గూర్చి "అవసరమైన పరిష్కారాలకి అవసరమైన విజ్ఞానం" అని అన్నారు. డేవిడ్ హిల్బెర్ట్ గణిత శాస్త్రం గురించి "మనం యాదృచ్ఛికాల గురించి కాదు మాట్లాడేది. గణితం అసలు యాదృచ్ఛికంగా నిర్దేశించుకున్న నియమాలతో నిర్ణయించబడేది కాదు. అది, ఒక అంతర్గత అవసరాన్ని కలిగియున్న సంభావిత వ్యవస్థే తప్ప ఇంకో రకంగా చూడలేము" అని అన్నారు. ఆల్బర్ట్ ఐన్‌స్టీన్ (క్రీ.శ. 1879 - క్రీ.శ. 1955) "గణిత నియమాల వాస్తవికత వరకు వస్తే, అవి కచ్చితం కావు; వాటి కచ్చితత్వానికి వస్తే, అవీ వాస్తవాన్ని పరిగణనలోకి తీసుకోవు" అని వ్యాఖ్యానించారు.
+గణిత శాస్త్రం అనేక రంగాలలో ముఖ్యమైనది. అందులో ప్రకృతి శాస్త్రాలు, ఇంజనీరింగ్, వైద్యం, ఆర్థిక, ద్రవ్య, సామాజిక.. మొదలైన శాస్త్రాలు మిళితమై ఉంటాయి. అనువర్తిత గణిత శాస్త్రం సరికొత్త గణిత విభాగాలకు దారి తీసింది, అందులో గణాంకాలు [స్టాటిస్టిక్స్], ఆట సిద్ధాంతం [గేమ్ థియరీ] లాంటివి ఉన్నాయి. గణిత శాస్త్రవేత్తలు స్వచ్ఛమైన గణితంలో [ప్యూర్ మ్యాథమెటిక్స్] కూడా పరిశోధన చేస్తారు. అందులో గణితాన్ని దాని కోసం చేయడం తప్ప వేరే అనువర్తిత ఆలోచన ఉండదు. అనువర్తిత గణితానికి, స్వచ్ఛమైన గణి
+
+##### TOPIC t0050 #####
+
+=== English excerpt (title: Hindi) ===
+Modern Standard Hindi (Hindi: आधुनिक मानक हिन्दी, romanised: Ādhunik Mānak Hindī), commonly referred to as Hindi, is an Indo-Aryan language of the Indo-European language family, written in the Devanagari script. It is an official language of India and, alongside English, serves as a lingua franca across much of North, Central, East, Western, and Northeast India, with South India being the main exception.
+Hindi is an official language in ten states (Bihar, Chhattisgarh, Gujarat, Haryana, Himachal Pradesh, Jharkhand, Madhya Pradesh, Rajasthan, Uttar Pradesh, and  Uttarakhand), and six union territories (Andaman and Nicobar Islands, Delhi, Chandigarh, Dadra and Nagar Haveli and Daman and Diu, Ladakh, and Jammu and Kashmir) and an additional official language in the state of West Bengal. Hindi is also one of the 22 scheduled languages of the Republic of India.
+Apart from the script and formal vocabulary, Modern Standard Hindi is mutually intelligible with standard Urdu. The common base or language of the two registers is referred to as Hindi–Urdu or Hindustani, with Hindi being considered the more Sanskritised register. Hindustani may also occur in simplified forms, sometimes referred to as Bazaar Hindustani; pidginised varieties include Haflong Hindi. Outside India, several other languages are recognised officially as "Hindi" but do not refer to the Standard Hindi language and instead descend from other nearby languages, such as Awadhi and Bhojpuri. Examples of this are Bhojpuri-Hindustani spoken in South Africa and Mauritius; Fiji Hindi spoken in Fiji; and Caribbean Hindustani spoken in Suriname, Trinidad and Tobago, and Guyana.
+Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English. When grouped with the mutually intelligible Urdu, it is the third-most-spoken language in the world, after Mandarin and English. According to reports of Ethnologue (2025), Hindi is the third most-spoken language in the world when including first and second language speakers.
+Hindi is the fastest-growing language of India, followed by Kashmiri, Meitei, Gujarati and Bengali, according to the 2011 census of India.
+
+Terminology
+The term Hindī was originally used to refer to inhabitants of the Indo-Gangetic Plain. It was borrowed from Classical Persian هندی Hindī (Iranian Persian pronunciation: Hendi), meaning 'of or belonging to Hind (India)' (hence, 'Indian').
+Another name Hindavī (ہندوی/हिन्दवी) (from Persian  هندوی 'of or belonging to the Indian people') was often used in the past, for example, by Amir Khusrau in his poetry.
+The terms Hindi and Hindu trace back to Old Persian, which derived these names from the Sanskrit name Sindhu (सिन्धु), referring to the Indus River. The Greek cognates of the same terms are Indus (for the river) and India (for the land of the river).
+The term Modern Standard Hindi is commonly used to specifically refer to the modern literary Hindi language, as opposed to colloquial and regional varieties th
+
+=== Hindi excerpt (title: हिन्दी) ===
+आधुनिक मानक हिन्दी, जिसे सामान्यतः हिन्दी या हिंदी कहा जाता है, विश्व की एक प्रमुख भाषा और भारत की राजभाषा है। केन्द्रीय स्तर पर अंग्रेज़ी सह-आधिकारिक भाषा है। आधुनिक मानक हिन्दी में संस्कृत के तत्सम और तद्भव शब्दों का प्रयोग अधिक होता है, जबकि अरबी–फ़ारसी शब्द अपेक्षाकृत कम हैं। भारत का संविधान हिन्दी को राजभाषा के रूप में मान्यता देता है और यह भारत में सबसे अधिक बोली और समझी जाने वाली भाषा है। संविधान में 'राष्ट्रभाषा' शब्द का उल्लेख नहीं है, इसलिए हिन्दी भारत की राष्ट्रभाषा नहीं बल्कि राजभाषा है। ऍथनोलॉग के अनुसार, हिन्दी विश्व की तीसरी सबसे अधिक बोली जाने वाली भाषा है। विश्व आर्थिक मंच की गणना के अनुसार यह विश्व की दस शक्तिशाली भाषाओं में से एक है।
+२०११ में ५७.१% भारतीय जनसंख्या हिन्दी जानती है, जिसमें से ४३.६३% भारतीय लोगों ने हिन्दी को अपनी मूल भाषा या मातृभाषा घोषित किया था। इसके अतिरिक्त भारत, पाकिस्तान और अन्य देशों में १४.१ करोड़ लोगों द्वारा बोली जाने वाली उर्दू, व्याकरण के आधार पर हिन्दी के समान है, एवं दोनों ही हिन्दुस्तानी भाषा की परस्पर सुबोध रूप हैं। एक विशाल संख्या में लोग हिन्दी और उर्दू दोनों को ही समझ सकते थे। भारत में हिन्दी, विभिन्न भारतीय राज्यों की १४ आधिकारिक भाषाओं और क्षेत्र की बोलियों का उपयोग करने वाले लगभग १ अरब लोगों में से अधिकांश की दूसरी भाषा है। हिन्दी भारत में संपर्क भाषा का कार्य करती है  और कुछ हद तक पूरे भारत में सामान्यतः एक सरल रूप में समझी जाने वाली भाषा है। कभी कभी 'हिन्दी' शब्द का प्रयोग नौ भारतीय प्रदेशों के संदर्भ में भी उपयोग किया जाता है, जिन की आधिकारिक भाषा हिन्दी है और हिन्दी भाषी बहुमत है, अर्थात् बिहार, छत्तीसगढ़, हरियाणा, हिमाचल प्रदेश, झारखंड, मध्य प्रदेश, राजस्थान, उत्तराखंड, जम्मू और कश्मीर (२०२० से) उत्तर प्रदेश और राष्ट्रीय राजधानी क्षेत्र दिल्ली का।
+हिन्दी और इस बोलियाँ संपूर्ण भारत के विविध राज्यों में बोली जाती हैं। भारत और अन्य देशों में भी लोग हिन्दी बोलते, पढ़ते और लिखते हैं। फिजी, मॉरिशस, गयाना, सूरीनाम, नेपाल और संयुक्त अरब अमीरात में भी हिन्दी या इस की मान्य बोलियों का उपयोग करने वाले लोगों की बड़ी संख्या मौजूद  है। फरवरी २०१९ में अबू धाबी में हिन्दी को न्यायालय की तीसरी भाषा के रूप में मान्यता मिली।
+'देशी', 'भाखा' (भाषा), 'देशना वचन' (विद्यापति), 'हिन्दवी', 'दक्खिनी', 'रेख्ता' (रेख़ता), 'आर्यभाषा' (दयानंद सरस्वती), 'हिन्दुस्तानी', 'खड़ी बोली', 'भारती' आदि हिन्दी के अन्य नाम हैं, जो विभिन्न ऐतिहासिक कालखंडों में एवं विभिन्न संदर्भों में प्रयुक्त हुए हैं। हिन्दी, यूरोपीय भाषा-परिवार के अंदर आती है। ये हिन्द ईरानी शाखा की हिन्द आर्य उपशाखा के अंतर्गत वर्गीकृत है।
+एथ्नोलॉग (२०२२, २५वाँ संस्करण) की प्रतिवेदन के अनुसार विश्वभर में हिन्दी को प्रथम और द्वितीय भाषा के रूप में बोलने वाले लोगों की संख्या के आधार पर हिन्दी विश्व की तीसरी सबसे अधिक बोली जाने वाली भाषा है। हिन्दी को संयुक्त राष्ट्र संघ की गैर आधिकारिक भाषाओं की सूची में सम्मिलित किया गया है।
+
+नामोत्पत्ति
+हिंदी के नाम की उत्पत्ति,हिन्दी शब्द का संबंध संस्कृत शब्द 'सिन्धु' (मानक हिन्दी : सिंधु) से माना जाता है। 'सिंधु', सिंधु नदी को कहते थे और उसी आधार पर उसके आस पास की भूमि को सिंधु कहने लगे। यह सिंधु शब्द ईरानी में जाकर ‘हिन्दू’, हिन्दी और फिर ‘हिन्द’ हो गया। बाद में ईरानी धीरे धीरे भारत के अधिक भागों से परिचित होते गए और इस 
+
+=== Telugu excerpt (title: హిందీ) ===
+హిందీ భాష (దేవనాగరి: हिन्दी) ఉత్తర, మధ్య భారతదేశములో మాట్లాడే ఒక భాష. అనేక మంది హిందీయేతర భారతీయులు కూడా భ్రమ పడుతున్నట్లుగా హిందీ భారతదేశ జాతీయ భాష (దేశ భాష) కానే కాదు. దేశ భాష అనే హోదాను రాజ్యాంగం ఏ భాషకూ ఇవ్వలేదు. ఎందుకంటే ఈ దేశం వివిధ సంస్కృతులు, భాషలు కలిగిన అనేక రాజ్యాల కలయిక. ఇండో-ఆర్యన్ ఉప కుటుంబానికి చెందిన ఇండో-యూరోపియన్ భాష. మధ్యయుగమునకు చెందిన ప్రాకృత మధ్య యుగపు ఇండో-ఆర్యన్ భాషల నుండి, పరోక్షంగా సంస్కృతము నుండి ఉద్బవించింది. హిందీ సాంకేతిక, పుస్తక యొగ్యమైన పదజాలమంతా చాలా మటుకు సంస్కృతము నుండి పొందింది. ప్రామాణిక ("శుద్ధ") హిందీ ప్రసంగాలలో, రేడియో, టి.వి. వార్తలలో వాడబడుతుంది. రోజువారీ భాష మటుకు చాలా రకాలుగా ఉండే హిందుస్తానీ భాష రకము. బాలీవుడ్ సినిమాలలో ఈ విషయము కనిపెట్టవచ్చును.
+కేంద్ర ప్రభుత్వ రెండు అధికార భాషల్లో హిందీ ఒకటి. కేంద్ర ప్రభుత్వంలో ఆంగ్లాన్ని కూడా తొలగించి హిందీని మాత్రమే దేశమంతటా ఉపయోగించేలా చేయాలని తొలుత రాజ్యాంగంలోనే రాసినా, ఇందుకు హిందీయేతర భారతీయులు ఒప్పుకోకపోతుండటంతో ఆ లక్ష్యం ఇప్పటికైతే నేరవేరలేదు. అయితే అఖిల భారత స్థాయిలో ఎంపికలు జరిగే కేంద్ర ప్రభుత్వ ఉద్యోగాల్లో హిందీ వాళ్ళకు ఉద్యోగం రావడానికి అవకాశాలు ఎక్కువ ఉన్నాయనీ, దీనికి కారణం అనేక రకాల పరీక్షలను కేవలం ఇంగ్లీషు, హిందీల్లో మాత్రమే పెడుతుండటమేననే ఆరోపణ ఎప్పటినుంచో ఉంది. కొన్ని కేంద్ర ప్రభుత్వ సంస్థలు దేశవ్యాప్తంగా ఉన్నవైనప్పటికీ వాటిలో ఉద్యోగాలకైతే ఆంగ్లంతోపాటు హిందీ కూడా రావడం తప్పనిసరి చేశారు. దీంతో అలాంటి సంస్థల్లోనైతే అత్యధిక శాతం ఉద్యోగాలు కేవలం హిందీ వాళ్ళకే దక్కుతున్నాయని హిందీయేతర భారతీయులు ఆవేదన వ్యక్తం చేస్తుంటారు. ఈ పద్ధతి మారాలని సామాజిక మాధ్యమాల్లో యువత పోస్టులు పెట్టడం ఈమధ్య సాధారణమైపోతోంది.
+
+హిందీ సాహిత్యం
+హిందీ సాహిత్య చరిత్రలో సా.శ. 1318 నుండి 1643 వరకు భక్తి యుగంగా ఆచార్య రామచంద్ర శుక్లా భావించారు. వీరిలో రామ భక్తులు కొందరు కాగా మరికొందరు కృష్ణ భక్తులు.
+
+రామభక్తులు
+
+తులసీదాసు నొ మమెస్ ఉఎ పెదొ చొన్ ఎస్త ఎస్చ్రితుర మనీచ
+అగ్రదాసు
+నాబాధాసు
+సేనాపతి
+కేశవదాసు
+కృష్ణభక్తులు
+
+సూరదాసు
+
+తెలుగు భాషలో ఉన్న హిందీ పదములు
+నాజూకు - హి.నాజూక్ (సన్నగా, వయ్యారంగా)
+బే, భయ్యా, భాయ్, భాయి, భే - హి.బే, భయ్యా, భాయ్, భాయి, భే (అన్న, అన్నయ్య, తమ్ముడు)
+
+ఇవీ చూడండి
+ఆంధ్ర ప్రదేశ్ హిందీ అకాడమీ
+హిందీ వికీపీడియా
+అంధ యుగ్ (పద్య నాటకం)
+
+##### TOPIC t0078 #####
+
+=== English excerpt (title: Water cycle) ===
+The water cycle (or hydrologic cycle or hydrological cycle) is a biogeochemical cycle that involves the continuous change in form of water on, above and below the surface of the Earth across different reservoirs. The mass of water on Earth remains fairly constant over time. However, the partitioning of the water into the major reservoirs of ice, fresh water, salt water and atmospheric water is variable and depends on climatic variables. The water moves from one reservoir to another, such as from river to ocean, or from the ocean to the atmosphere due to a variety of physical and chemical processes. The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow. In doing so, the water goes through different phases: liquid, solid (ice) and vapor. The ocean plays a key role in the water cycle as it is the source of 86% of global evaporation.
+The water cycle is driven by energy exchanges in the form of heat transfers between different phases. The energy released or absorbed during a phase change can result in temperature changes. Heat is absorbed as water transitions from the liquid to the vapor phase through evaporation. This heat is also known as the latent heat of vaporization. Conversely, when water condenses or melts from solid ice it releases energy and heat. On a global scale, water plays a critical role in transferring heat from the tropics to the poles via ocean circulation.
+The evaporative phase of the cycle also acts as a purification process by separating water molecules from salts and other particles that are present in its liquid phase. The condensation phase in the atmosphere replenishes the land with freshwater. The flow of liquid water transports minerals across the globe. It also reshapes the geological features of the Earth, through processes of weathering, erosion, and deposition. The water cycle is also essential for the maintenance of most life and ecosystems on the planet.
+Human actions are greatly affecting the water cycle. Activities such as deforestation, urbanization, and the extraction of groundwater are altering natural landscapes (land use changes) all have an effect on the water cycle. On top of this, climate change is leading to an intensification of the water cycle. Research has shown that global warming is causing shifts in precipitation patterns, increased frequency of extreme weather events, and changes in the timing and intensity of rainfall. These water cycle changes affect ecosystems, water availability, agriculture, and human societies.
+
+Description
+Overall process
+The water cycle is powered by the energy emitted from the sun. There are several ways in which this is accomplished, one of the first ways is through evaporation where the energy from the sun heats the water in oceans, lakes, streams, rivers, seas, ponds, etc. and that water goes through a phase change to become a gas (water vapor) that g
+
+=== Hindi excerpt (title: जल चक्र) ===
+जल चक्र (Water cycle) पृथ्वी पर उपलब्ध जल के एक रूप से दूसरे में परिवर्तित होने और एक भण्डार से दूसरे भण्डार या एक स्थान से दूसरे स्थान को गति करने की चक्रीय प्रक्रिया है जिसमें कुल जल की मात्रा का क्षय नहीं होता बस रूप परिवर्तन और स्थान परिवर्तन होता है।  
+इसके मुख्य चक्र में सर्वाधिक उपयोग में लाए जाने वाला जल रूप - पानी (द्रव) है जो वाष्प बनकर वायुमण्डल में जाता है फिर संघनित होकर बादल बनता है और फिर बादल बनकर ठोस (हिमपात) या द्रव रूप में वर्षा के रूप में बरसता है। हिम पिघलकर पुनः द्रव में परिवर्तित हो जाता है। इस तरह जल की कुल मात्रा स्थिर रहती है।
+यह पृथ्वी के सम्पूर्ण पर्यावरण रुपी पारिस्थितिक तंत्र में एक भूजैवरसायन चक्र का उदाहरण है। उन सभी घटनाओं का एक पूर्ण चक्र जिसमें होकर पानी, वायुमंडलीय जलवाष्प के रूप में आरंभ होकर द्रव्य या ठोस रूप में बरसता है और उसके पश्चात्त् वह भू-पृष्ठ के ऊपर या उसके भीतर बहने लगता है एवं अन्ततः वाष्पन तथा वाष्पोत्सर्जन द्वारा पुनः वायुमंडलीय जल-वाष्प के रूप में बदल जाता है।
+जल के समुद्र से वायुमण्डल में तथा फिर भूमि पर बहुत सी अवस्थाओं जैसे अवक्षेपण अंतरोधन अपवाह, अन्त: स्यन्दन अन्त: स्त्रवण भौमजल संचयन वाष्पन तथा वाष्पोत्सर्जन इत्यादि प्रक्रियाओं के बाद पुन: समुद्र में वापिस जाने का घटना चक्र। 
+जलीय परिसंचरण (अंग्रेज़ी: circulation) द्वारा निर्मित एक चक्र जिसके अंतर्गत जल महासागर से वायुमंडल में, वायुमंडल से भूमि (भूतल) पर और भूमि से पुनः महासागर में पहुँच जाता है। महासागर से वाष्पीकरण द्वारा जलवाष्प के रूप में जल वायुमंडल में ऊपर उठता है जहाँ जलवाष्प के संघनन से बादल बनते हैं तथा वर्षण (अंग्रेज़ी: precipitation) द्वारा जलवर्षा अथवा हिमवर्षा के रूप में जल नीचे भूतल पर आता है और नदियों से होता हुआ पुनः महासागर में पहुँच जाता है। इस प्रकार एक जल-चक्र पूरा हो जाता है।
+सागर से वायुमंडल तथा थल पर से होता हुआ वापस सागर तक जाने वाला जल का परिसंचरण चक्र। जल वापस सागर तक थल पर से बहता हुआ अथवा भूमिगत मार्गों से पहुंचता है। इस निरंतर चलते रहने वाले चक्र में जल अस्थायी रूप से जीवों में तथा ताजे पानी बर्फिली जमावटों अथवा भूमिगत भंडारों के रूप में जमा होता रहता है।
+
+पृथ्वी पर जल का वितरण
+धरातलीय
+वायुमण्डलीय
+समुद्री
+भूगर्भिक
+
+जल की अवस्थाएँ
+हिम (ठोस)
+द्रव (पानी)
+वाष्प (गैस)
+अतिशीतित जल (सुपरकुल्ड वाटर)
+
+इन्हें भी देखें
+नाइट्रोजन चक्र
+कार्बन चक्र
+
+=== Telugu excerpt (title: జలచక్రం) ===
+జలచక్రం ను నీటి చక్రం, హైడ్రాలిక్ చక్రం, H2O చక్రం అని కూడా అంటారు, ఈ నీటి చక్రం భూమిపై వాతావరణంలో, భూగర్భంలో, భూ ఉపరితలంపై నీరు యొక్క నిరంతర కదలికల గురించి వివరిస్తుంది. నీరు బాష్పీభవనం చెంది నీటి ఆవిరిగా మారటం, నీటి ఆవిరి మేఘాలుగా రూపొందటం, మేఘాలు తిరిగి సాంద్రీకరణం ద్వారా వర్షంగా కురవటం ఒకదాని వెంట ఒకటి జరుగుతూ ఉంటాయి. ఈ ప్రక్రియ లన్నింటినికలిపి జలచక్రం అంటారు.
+భూమిపై నీటి లభ్యతను కొనసాగించడంలో జలచక్రం కీలక పాత్ర పోషిస్తుంది. ఈ ప్రక్రియ ద్వారా నీరు వివిధ ప్రాంతాలకు చేరుతుంది. వర్షపాతం భూమిలోని నీటి వనరులను పెంచడానికి, మొక్కల పెరుగుదలకు, జీవుల జీవనానికి సహాయపడుతుంది. భూమి ఉపరితలంపై మరియు వాతావరణంలో నీటి నిరంతర కదలిక పర్యావరణ సమతుల్యతను కాపాడటానికి తోడ్పడుతుంది.
+
+జలచక్రం యేర్పడు విధానం
+వర్షం కురిసినప్పుడు చెరువులు, కుంటలు నిండుతాయి. నీరు చిన్న చిన్న కాలువలుగా ప్రవహిస్తుంది. ఇలాంటివే చాలా కలిసిపోయి పెద్దపెద్ద ప్రవాహాలుగా మారుతాయి. ఈ పెద్దపెద్ద ప్రవాహాలు నదులలో కలుస్తాయి. నదులు సముద్రాలలోకి, మహా సముద్రాలలోకి ప్రవహిస్తాయి. కొంత వర్షపునీరు భూమిలోకి ఇంకి భూగర్భ జలాలుగా మారుతుంది. వేసవి కాలంలోని అధిక వేడిమివల్ల ఎక్కువ మొత్తంలో నీరు సముద్రాలు, సరస్సులు, నదులు మొదలైన చోట్ల నుండి బాష్పీభవనం చెంది నీటి ఆవిరిగా మారుతుంది. ఇది గాలిలోకి చేరి మేఘాలుగా రూపొందుతుంది. ఈ మేఘాలు చల్లబడినప్పుడు వర్షం కురుస్తుంది.
+
+భూమిపై నీటి రూపాలు
+భూమిపై నీరు మూడు రూపాలలోకి మారుతుంది. మంచు (ఘనరూపం), నీరు (ద్రవరూపం), నీటిఆవిరి (వాయురూపం). నీరు నీటి ఆవిరిగా మారే ప్రక్రియను బాష్పీభవనమంటారు. నీటి ఆవిరి నీరుగా మారే ప్రక్రియనే సాంద్రీకరణమంటారు. నీరు మంచుగా మారటాన్ని నీటి ఘనీభవనం అంటారు.
+
+నివాస కాలాలు
+ప్రక్రియలు
+ఇవి కూడా చూడండి
+వర్షం
+నీరు
+
+మూలాలు
+బయటి లింకులు

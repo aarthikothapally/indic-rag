@@ -1,0 +1,118 @@
+{
+    "items": [
+      {
+        "topic_id": "t0055",
+        "type": "factoid",
+        "q": {
+          "en": "Which Indian state has Chennai as its capital?",
+          "hi": "चेन्नै किस भारतीय राज्य की राजधानी है?",
+          "te": "చెన్నై ఏ భారతీయ రాష్ట్రానికి రాజధానిగా ఉంది?"
+        },
+        "a": {
+          "en": "Tamil Nadu",
+          "hi": "तमिलनाडु",
+          "te": "తమిళనాడు"
+        },
+        "evidence": {
+          "en": "Chennai, also known as Madras, is the capital and largest city of Tamil Nadu, the southernmost state of India.",
+          "hi": "चेन्नै भारतीय राज्य तमिलनाडु की राजधानी है।",
+          "te": "చెన్నై (తమిళం: சென்னை, English: Chennai;), తెలుగులో చెన్నపట్నం, చెన్నపట్నము, చెన్నపట్టణము పేరులు కూడా, భారత దేశములోని తమిళనాడు రాష్ట్ర రాజధాని."
+        }
+      },
+      {
+        "topic_id": "t0055",
+        "type": "descriptive",
+        "q": {
+          "en": "How is Chennai geographically situated?",
+          "hi": "चेन्नै भौगोलिक रूप से कहाँ स्थित है?",
+          "te": "చెన్నై భౌగోళికంగా ఎక్కడ ఉంది?"
+        },
+        "a": {
+          "en": "It is located on the Coromandel Coast of the Bay of Bengal.",
+          "hi": "यह बंगाल की खाड़ी के कोरोमंडल तट पर स्थित है।",
+          "te": "ఇది బంగాళాఖాతం కోరమాండల్ దక్షిణ తీరంలో ఉంది."
+        },
+        "evidence": {
+          "en": "It is located on the Coromandel Coast of the Bay of Bengal.",
+          "hi": "चेन्नै (तमिल: சென்னை, romanized: Ceṉṉai; चेऩ्ऩै, अंग्रेज़ी: Chennai), जिसे १९९६ तक मद्रास के नाम से जाना जाता था, बंगाल की खाड़ी के कोरोमंडल तट पर स्थित यह दक्षिण भारत के सबसे बड़े सांस्कृतिक, आर्थिक और शैक्षिक केंद्रों में से सबसे प्रमुख है।",
+          "te": "ఈ మహానగరం బంగాళాఖాతం కోరమాండల్ దక్షిణ తీరములో ఉంది."
+        }
+      },
+      {
+        "topic_id": "t0072",
+        "type": "factoid",
+        "q": {
+          "en": "Which genus of parasites causes malaria?",
+          "hi": "मलेरिया किस परजीवी गण के कारण होता है?",
+          "te": "మలేరియా వ్యాధికి కారణమయ్యే పరాన్నజీవి ప్రజాతి ఏది?"
+        },
+        "a": {
+          "en": "Plasmodium",
+          "hi": "प्लास्मोडियम",
+          "te": "ప్లాస్మోడియం"
+        },
+        "evidence": {
+          "en": "Malaria is caused by single-celled parasites of the genus Plasmodium, generally spread through the bites of an infected female Anopheles mosquito.",
+          "hi": "यह रोग प्लास्मोडियम गण के प्रोटोज़ोआ परजीवी के माध्यम से फैलता है।",
+          "te": "\"ప్లాస్మోడియం\" (Plasmodium) అనే ప్రొటోజోవా పరాన్నజీవి మలేరియా వ్యాధి కారకము."
+        }
+      },
+      {
+        "topic_id": "t0072",
+        "type": "descriptive",
+        "q": {
+          "en": "How is malaria commonly transmitted to humans?",
+          "hi": "मलेरिया आमतौर पर मनुष्यों में कैसे फैलता है?",
+          "te": "మలేరియా సాధారణంగా మనుషులకు ఎలా వ్యాపిస్తుంది?"
+        },
+        "a": {
+          "en": "It spreads through the bite of an infected female Anopheles mosquito.",
+          "hi": "यह संक्रमित मादा एनोफ़िलेज़ मच्छर के काटने से फैलता है।",
+          "te": "అనోఫిలస్ జాతికి చెందిన ఆడ దోమ కుట్టడం ద్వారా మలేరియా వ్యాపిస్తుంది."
+        },
+        "evidence": {
+          "en": "Malaria is caused by single-celled parasites of the genus Plasmodium, generally spread through the bites of an infected female Anopheles mosquito.",
+          "hi": "मलेरिया के परजीवी का वाहक मादा एनोफ़िलेज़ (Anopheles) मच्छर है।",
+          "te": "కేవలం అనోఫిలస్ (anopheles)  అనే జాతిలోని ఆడ దోమల వల్ల మాత్రమే మనుషులకు వ్యాధి సోకుతుంది."
+        }
+      },
+      {
+        "topic_id": "t0022",
+        "type": "numeric",
+        "q": {
+          "en": "In which year was A. P. J. Abdul Kalam elected President of India?",
+          "hi": "ए॰ पी॰ जे॰ अब्दुल कलाम किस वर्ष भारत के राष्ट्रपति चुने गए थे?",
+          "te": "ఏ.పి.జె. అబ్దుల్ కలామ్ ఏ సంవత్సరంలో భారత రాష్ట్రపతిగా ఎన్నికయ్యాడు?"
+        },
+        "a": {
+          "en": "2002",
+          "hi": "2002",
+          "te": "2002"
+        },
+        "evidence": {
+          "en": "Kalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress.",
+          "hi": "कलाम सत्तारूढ़ भारतीय जनता पार्टी एवं विपक्षी भारतीय राष्ट्रीय कांग्रेस दोनों के समर्थन सहित 2002 में भारत के राष्ट्रपति चुने गए।",
+          "te": "2002 రాష్ట్రపతి ఎన్నికలలో భారతీయ జనతా పార్టీ అతన్ని అభ్యర్థిగా ప్రతిపాదించగా, ప్రతిపక్ష కాంగ్రెస్ పార్టీ మద్ధతు తెలిపింది."
+        }
+      },
+      {
+        "topic_id": "t0022",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Abdul Kalam contribute to the Pokhran-II nuclear tests?",
+          "hi": "पोखरण-द्वितीय परमाणु परीक्षणों में अब्दुल कलाम ने किस प्रकार योगदान दिया?",
+          "te": "పోఖ్రాన్-II అణు పరీక్షలలో అబ్దుల్ కలామ్ ఎలా సహకరించాడు?"
+        },
+        "a": {
+          "en": "He played a pivotal organisational, technical, and political role.",
+          "hi": "उन्होंने निर्णायक संगठनात्मक, तकनीकी और राजनीतिक भूमिका निभाई।",
+          "te": "అతను కీలకమైన సంస్థాగత, సాంకేతిక మరియు రాజకీయ పాత్ర పోషించాడు."
+        },
+        "evidence": {
+          "en": "He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.",
+          "hi": "इन्होंने 1974 में भारत द्वारा प्रथम मूल परमाणु परीक्षण के बाद से द्वितीय बार 1998 में भारत के पोखरान-द्वितीय परमाणु परीक्षण में एक निर्णायक, सङ्गठनात्मक, तकनीकी और राजनैतिक भूमिका निभाई।",
+          "te": "1998లో భారతదేశ పోఖ్రాన్-II అణు పరీక్షలలో కీలకమైన, సంస్థాగత, సాంకేతిక, రాజకీయ పాత్ర పోషించాడు."
+        }
+      }
+    ]
+  }

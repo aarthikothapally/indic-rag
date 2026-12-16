@@ -1,0 +1,118 @@
+{
+    "items": [
+      {
+        "topic_id": "t0070",
+        "type": "factoid",
+        "q": {
+          "en": "What does artificial intelligence imitate?",
+          "hi": "कृत्रिम बुद्धिमत्ता किसकी नकल करती है?",
+          "te": "కృత్రిమ మేధస్సు దేనిని అనుకరిస్తుంది?"
+        },
+        "a": {
+          "en": "Human intelligence.",
+          "hi": "मानव बुद्धिमत्ता।",
+          "te": "మానవ మేధస్సు."
+        },
+        "evidence": {
+          "en": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+          "hi": "कृत्रिम बुद्धिमत्ता का प्रयोग करते हुए एक मशीन इंसानों के \"सोचने-समझने\" वाले कामों की नकल करती है।",
+          "te": "సాధారణంగా, \"కృత్రిమ మేధస్సు\"ని మానవులను అనుకరిచే యంత్రాలకు (లేదా కంప్యూటర్లు కు) అనుబంధిస్తారు."
+        }
+      },
+      {
+        "topic_id": "t0070",
+        "type": "descriptive",
+        "q": {
+          "en": "How does an intelligent agent achieve its goals?",
+          "hi": "एक इंटेलिजेंट एजेंट अपने लक्ष्य को कैसे प्राप्त करता है?",
+          "te": "ఇంటెలిజెంట్ ఏజెంట్ తన లక్ష్యాలను ఎలా సాధిస్తుంది?"
+        },
+        "a": {
+          "en": "By perceiving its environment and taking appropriate actions.",
+          "hi": "अपने आसपास के माहौल को देखकर और उचित कार्य करके।",
+          "te": "తన పరిసరాలను గ్రహించి తగిన చర్యలు తీసుకోవడం ద్వారా."
+        },
+        "evidence": {
+          "en": "It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+          "hi": "इंटेलिजेंट एजेंट एक ऐसा सयंत्र है जो अपने आस-पास के माहौल को देखकर, अपने लक्ष्य को हासिल करने की कोशिश करता है।",
+          "te": "ఈ నిర్వచనం ప్రకారం, ఇంటెలిజెంట్ ఏజెంటు అంటే ఏదైనా యంత్రం లేదా పరికరం, అది వున్న వాతావరణాన్ని గ్రహించి, తన లక్ష్యాలను విజయవంతంగా సాధించే అవకాశాన్ని పెంచే చర్యలను తీసుకోగల సామర్ధ్యం కలది."
+        }
+      },
+      {
+        "topic_id": "t0080",
+        "type": "factoid",
+        "q": {
+          "en": "Who formulated the law of universal gravitation?",
+          "hi": "सार्वत्रिक गुरुत्वाकर्षण का नियम किसने दिया?",
+          "te": "సార్వత్రిక గురుత్వాకర్షణ సూత్రాన్ని రూపొందించినది ఎవరు?"
+        },
+        "a": {
+          "en": "Isaac Newton.",
+          "hi": "आइज़क न्यूटन।",
+          "te": "ఐజాక్ న్యూటన్."
+        },
+        "evidence": {
+          "en": "However, for most applications, gravity is sufficiently well approximated by Newton's law of universal gravitation, which describes gravity as an attractive force between any two bodies that is proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+          "hi": "गुरुत्वाकर्षण के बारे में पहली बार कोई गणितीय सूत्र देने की कोशिश आइज़क न्यूटन द्वारा की गयी जो आश्चर्यजनक रूप से सही था।",
+          "te": "గురుత్వాకర్షణ అనేది ఒక బలం (ఫోర్స్) గాను, అది కేవలం భూమికే పరిమితం కాదనీ, అది విశ్వవ్యాప్తమనీ మొట్టమొదటి సారిగా గుర్తించి, గణితపరంగా సూత్రీకరించినది ఐజాక్ న్యూటన్."
+        }
+      },
+      {
+        "topic_id": "t0080",
+        "type": "descriptive",
+        "q": {
+          "en": "How does gravity affect objects on Earth's surface?",
+          "hi": "पृथ्वी की सतह पर गुरुत्वाकर्षण वस्तुओं को कैसे प्रभावित करता है?",
+          "te": "భూమి ఉపరితలంపై గురుత్వాకర్షణ వస్తువులను ఎలా ప్రభావితం చేస్తుంది?"
+        },
+        "a": {
+          "en": "It gives physical objects weight.",
+          "hi": "यह वस्तुओं को वजन प्रदान करता है।",
+          "te": "ఇది వస్తువులకు బరువును కలిగిస్తుంది."
+        },
+        "evidence": {
+          "en": "In this context, gravity gives weight to physical objects and is essential to understanding the mechanisms that are responsible for surface water waves, lunar tides and substantially contributes to weather patterns.",
+          "hi": "गुरुत्वाकर्षण के कारण त्वरण किसी वस्तु के वजन के लिए भी जिम्मेदार होता है, जो गुरुत्वाकर्षण के कारण वस्तु पर लगाया गया बल है।",
+          "te": "భూమి గురుత్వాకర్షణ వలనే వస్తువులకు (ద్రవ్యరాశికి) \"బరువు\" అనే లక్షణం సంతరిస్తోంది."
+        }
+      },
+      {
+        "topic_id": "t0034",
+        "type": "factoid",
+        "q": {
+          "en": "To which city did Lord Rama return after defeating Ravana?",
+          "hi": "रावण को हराने के बाद भगवान राम किस नगर लौटे थे?",
+          "te": "రావణుడిని సంహరించిన తర్వాత శ్రీరాముడు ఏ నగరానికి తిరిగి వచ్చాడు?"
+        },
+        "a": {
+          "en": "Ayodhya.",
+          "hi": "अयोध्या।",
+          "te": "అయోధ్య."
+        },
+        "evidence": {
+          "en": "Diwali is connected to various religious events, deities, and personalities, such as being the day Rama returned to his kingdom in Ayodhya with his wife Sita and his brother Lakshmana after defeating the demon king Ravana.",
+          "hi": "दिपावली का इतिहास रामायण से भी जुड़ा हुआ है, ऐसा माना जाता है कि श्री राम चन्द्र जी ने माता सीता को रावण की कैद से छुड़ाया तथा उनकी अग्नि परीक्षा के उपरान्त, १४ वर्ष का वनवास व्यतीत कर अयोध्या वापस लोटे थे।",
+          "te": "అలాగే లంకలోని రావణుడిని సంహరించి శ్రీరాముడు సతీసమేతంగా అయోధ్యకు తిరిగి వచ్చినపుడు కూడా ప్రజలు ఆనందోత్సవాల మధ్య దీపావళిని జరుపుకున్నారని రామాయణం చెపుతోంది."
+        }
+      },
+      {
+        "topic_id": "t0034",
+        "type": "descriptive",
+        "q": {
+          "en": "What does Diwali symbolize?",
+          "hi": "दीपावली किसका प्रतीक है?",
+          "te": "దీపావళి దేనికి ప్రతీకగా జరుపుకుంటారు?"
+        },
+        "a": {
+          "en": "The victory of light over darkness and good over evil.",
+          "hi": "अंधकार पर प्रकाश और बुराई पर अच्छाई की विजय।",
+          "te": "చీకటిపై వెలుగు మరియు చెడుపై మంచి సాధించిన విజయం."
+        },
+        "evidence": {
+          "en": "It is associated with the spiritual victory or triumph of Dharma over Adharma, light over darkness, good over evil, and knowledge over ignorance.",
+          "hi": "आध्यात्मिक रूप से यह 'अन्धकार पर प्रकाश की विजय' को दर्शाता है।",
+          "te": "చీకటిని పారద్రోలుతూ వెలుగులు తెచ్చే పండుగగా, విజయానికి ప్రతీకగా దీపావళి పండుగను జరుపుకుంటారు."
+        }
+      }
+    ]
+  }

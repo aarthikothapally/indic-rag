@@ -1,0 +1,178 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0070 #####
+
+=== English excerpt (title: Artificial intelligence) ===
+Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.
+Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).
+The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human.
+Artificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architecture. The 2020s AI boom was spurred on largely by advances in generative AI, which can create and modify media. In addition to AI safety and unintended consequences and harms from the use of AI, ethical concerns, AI's long-term effects, environmental effects, and potential existential risks have prompted discussions of AI regulation.
+
+Goals
+The general problem of simulating (or creating) intelligence has been broken down into subproblems. These consist of specific traits or capabilities that researchers expect an intelligent system to display. The traits described below have received the most attention and cover the scope of AI research.
+
+Reasoning and problem-solving
+Early researchers developed algorithms that imitated step-by-step reasoning that humans use when solving puzzles or making logical deductions. By the late 1980s and 1990s, methods were developed for dealing with uncertain or incomplete information, employing concepts from probability and economics.
+Many of these algorithms were insufficient for solving large reasoning problems because they experienced a
+
+=== Hindi excerpt (title: कृत्रिम बुद्धि) ===
+कृत्रिम बुद्धिमत्ता अथवा कृत्रिम बुद्धि (अंग्रेज़ी: artificial intelligence; संक्षेप में: AI, एआई, कृ॰बु॰) मानव और अन्य जन्तुओं द्वारा प्रदर्शित प्राकृतिक बुद्धि के विपरीत मशीनों द्वारा प्रदर्शित बुद्धि  है। कंप्यूटर विज्ञान में कृत्रिम बुद्धि के शोध को "इंटेलिजेंट एजेंट" का अध्ययन माना जाता है। इंटेलिजेंट एजेंट एक ऐसा सयंत्र है जो अपने आस-पास के माहौल को देखकर, अपने लक्ष्य को हासिल करने की कोशिश करता है। इसके लिए आम बोलचाल की भाषा में, "कृत्रिम बुद्धि" शब्द का प्रयोग होता है। कृत्रिम बुद्धिमत्ता का प्रयोग करते हुए एक मशीन इंसानों के "सोचने-समझने" वाले कामों की नकल करती है। एंड्रियास कपलान और माइकल हाएनलेन कृत्रिम बुद्धिमत्ता को “किसी प्रणाली के द्वारा बाहरी जानकारी को सही ढंग से समझने, ऐसे जानकारी से खुद सीखने और आसान बदलाव के माध्यम से खास लक्ष्यों और कामों को पूरा करने में उन सीखी हुई चीजों का उपयोग करने की क्षमता” के रूप में परिभाषित करते हैं। यह कार्य  "सीखने" और "समस्या हल करने" को एक साथ जोड़ती है।  कृत्रिम बुद्धि (प्रज्ञाकल्प, कृत्रिमप्रज्ञा, कृतकधी)  संगणक में दी गई बुद्धि है। मानव सोचने, जाँच करने व याद रखने का काम भी अपने दिमाग के स्थान पर कम्प्यूटर से कराना चाहता है।
+
+AI यानी Artificial Intelligence (कृत्रिम बुद्धिमत्ता) एक ऐसी तकनीक है जिसमें मशीनों और कंप्यूटर सिस्टम्स को मानव की तरह सोचने, समझने और निर्णय लेने की क्षमता दी जाती है। इसे सरल शब्दों में कहें तो, AI मशीनों को “स्मार्ट” बनाने की कला है ताकि वे इंसानों की तरह काम कर सकें।
+
+कृत्रिम बुद्धि Archived 2025-11-18 at the वेबैक मशीन, कंप्यूटर विज्ञान की एक शाखा है जो मशीनों और सॉफ्टवेयर को बुद्धि के साथ विकसित करता है। 1955 में जॉन मैकार्थी ने इसको कृत्रिम बुद्धि का नाम दिया और इसे "विज्ञान और इंजीनियरिंग के द्वारा बुद्धिमान मशीनों को बनाने" के रूप परिभाषित किया। कृत्रिम बुद्धि अनुसंधान के लक्ष्यों में तर्क, ज्ञान की योजना बनाना, सीखना, धारण करना और वस्तुओं में हेरफेर करने की क्षमता, आदि शामिल हैं। वर्तमान में, इस लक्ष्य तक पहुंचने के लिए सांख्यिकीय विधियों, कम्प्यूटेशनल बुद्धि और पारंपरिक खुफिया तकनीकी शामिल हैं। कृत्रिम बुद्धि को लेकर दावा किया जाता है कि यह मानव की बुद्धि का एक केंद्रीय संपत्ति के रूप में मशीन द्वारा अनुकरण कर सकता है। वहाँ दार्शनिक मुद्दों के प्राणी बनाने की नैतिकता के बारे में प्रश्न् उठाए गए थे। लेकिन आज, यह प्रौद्योगिकी उद्योग का सबसे महत्वपूर्ण और अनिवार्य हिस्सा बन गया है।
+कृत्रिम बुद्धि (एआई) का दायरा विवादित है: क्योंकि मशीनें तेजी से सक्षम हो रहीं हैं, जिन कार्यों के लिए पहले मानव की बुद्धिमत्ता चाहिए थी, अब वह कार्य "कृत्रिम बुद्धिमत्ता" के दायरे में आते हैं। उद्धाहरण के लिए, लिखे हुए शब्दों को पहचानने में अब मशीन इतनी सक्षम हो चुकी हैं कि इसे अब होशियारी नहीं माना जाता है। आज कल, एआई के दायरे में आने वाले कार्य हैं, इंसानी वाणी को समझना , शतरंज या "गो" के खेल में माहिर इंसानों से भी जीतना, बिना इंसानी सहारे के गाड़ी खुद चलाना। 
+कृत्रिम बुद्धि का वैज्ञानिकों ने सन १९५६ में अध्ययन करना चालू किया। इसके इतिहास में कई आशावादी लहरें आती रही, फिर असफलता से निराशा, और फिर नए तरीके जो फिर आशा जगाते थे। अपने अधिकांश इतिहास के लिए, एआई अनुसंधान को उप-क्षेत्रों में विभाजित किया गया है जो अक्सर एक-दूसरे के साथ संवाद करने में विफल रहते हैं।  ये उप-क्षेत्र तकनीकी
+
+=== Telugu excerpt (title: కృత్రిమ మేధస్సు) ===
+కంప్యూటర్ సైన్స్ లో, కృత్రిమ మేధ (ఆర్టిఫిషియల్ ఇంటెలిజెన్స్  లేదా యంత్ర మేధస్సు - AI), అనేది యంత్రాలచేత ప్రదర్శించబడే మేధస్సు.  ఇది మానవులు లేదా జంతువులలో కనిపించే మేధస్సు (సహజ మేధస్సు) కు విరుద్ధమైంది. ఇది ఒక్కొసారి సహజ మేధస్సుని పోలి వుండవచ్చు, లేదా ఉండకపోవచ్చు. రస్సెల్, నొర్విగ్ రాసిన పాఠ్యపుస్తకం ప్రకారం  దీనిని "ఇంటెలిజెంట్ ఏజెంట్ల " అధ్యయనం అని నిర్వచించింది. ఈ నిర్వచనం ప్రకారం, ఇంటెలిజెంట్ ఏజెంటు అంటే ఏదైనా యంత్రం లేదా పరికరం, అది వున్న వాతావరణాన్ని గ్రహించి, తన లక్ష్యాలను విజయవంతంగా సాధించే అవకాశాన్ని పెంచే చర్యలను తీసుకోగల సామర్ధ్యం కలది. సాధారణంగా, "కృత్రిమ మేధస్సు"ని మానవులను అనుకరిచే యంత్రాలకు (లేదా కంప్యూటర్లు కు) అనుబంధిస్తారు.విషయాలను నేర్చుకోగలటం, సమస్యలకు పరిష్కారం కనుక్కొవటం లాంటివి మానవ లక్షణాలు. ఈ నేర్చుకునే సామర్థ్యం న్యూరల్ నెట్‌వర్క్ వంటి సాంకేతికతల ద్వారా సాధ్యమవుతుంది. ఇటువంటి లక్షణాలను యంత్రాలు ప్రదర్సించకలిగితే వాటికి కృత్రిమ మేధస్సును కలిగినట్లుగా చెప్పుకోవచ్చును. ఆధునిక ఉదాహరణలలో చాట్ జిపిటి, గూగుల్ జెమిని, గూగుల్ నోట్ బుక్ ఎల్.యం., బృహ, క్లాడ్ మొదలైనవి ఉన్నాయి.
+యంత్రాల సామర్థ్యం పెరిగిపోతూ వుండటంతో, ఏది కృత్రిమ మేధ, ఏది కాదు అని చెప్పడం కష్టం. కొన్ని సంవత్సరాల క్రితం ఆప్టికల్ క్యారెక్టర్ రికగ్నిషన్ (ఓసిఆర్) తరచూ కృత్రిమ మేధ గా పరిగణించబడేది. ఇప్పుడు అనేక పరికరాలలో చాల మామూలుగా లభ్యం అవ్వడం వల్ల ఇప్పుడు ఓసిఆర్ "కృత్రిమ మేధస్సు" నిర్వచనం నుండి తొలగించబడింది. మానవ ప్రసంగాన్ని విజయవంతంగా అర్థం చేసుకోవడం, వ్యూహాత్మక ఆటలలో (చెస్, గో వంటివి) అత్యధిక స్థాయిలో పోటీపడటం, స్వయంప్రతిపత్తితో పనిచేసే కార్లు, యంత్రానువాదలు మొదలైనవి కృత్రిమ మేధస్సుగా వర్గీకరించదగిన ఆధునిక యంత్ర సామర్థ్యాలు . 
+1955 లో కృత్రిమ మేధస్సు ఒక విద్యా విభాగంగా స్థాపించబడింది, తరువాత సంవత్సరాలలో ఇది అనేక ఆశలను రేపింది. అత్యంత తెలివి, విజ్ఞానం, సామర్ధ్యం కల యంత్రాలు అందుబాటులోకి వస్తాయి అనే ఆశాభావాలను రేపెత్తింది. అప్పడికి అందుబాట్లో ఉన్న వనరులు ఈ ఆశలను, అంచనాలను అందుకోవడానికి సరిపోలేదు. చాల నిధుల నష్టం తర్వాత కృత్రిమ మేధ తాత్కాలికంగా ఆగిపొయింది. ఈ కాల వ్యవధిని "AI వింటర్ " [ AI WINTER ] అని పిలుస్తారు. 
+
+తరువాత కొత్త విధానాలు, విజయాలు, నిధులు కృత్రిమ మేధకు సంబంధించిన పరిశోధనలను పునరుద్ధరించాయి.ఇరవై ఒకటవ శతాబ్దంలో, కంప్యూటర్ శక్తి, పెద్ద మొత్తంలో డేటా లభ్యం కావడం, సైద్ధాంతిక అవగాహనలో పురోగతి తరువాత కృత్రిమ మేధ పరిశోధనలు తిరిగి పుంజుకున్నాయి. కృత్రిమ మేధ టెక్నాలజీ పరిశ్రమలో ఒక ముఖ్యమైన భాగంగా మారింది, కంప్యూటర్ సైన్స్, సాఫ్ట్‌వేర్ ఇంజనీరింగ్, కార్యకలాపాల పరిశోధనలలో అనేక సవాలు సమస్యలను పరిష్కరించడంలో సహాయపడింది.
+
+ఆందోళనలు
+ఏ ఐ వంటి ఆధునిక సాంకేతిక పరిజ్ఞానం ప్రపంచ శాంతికి ముప్పు తెస్తాయని ప్రచ్ఛన్న ప్రత్యక్ష యుద్దాలు తెచ్చిపెడుతాయనే ఆందోళనలు ఎక్కువవుతున్నాయి. ఐటి సంస్థలలో ఈ నైపుణ్యాలు అందుకోలేనివారికి ఉద్యోగం పోగొట్టుకొనుటే కాకుండా అవకాశాల లోను, ఆదాయం లోను కూడా భారీగా అసమానతలు, ఆర్ధిక అస్థిరత చోటు చేసుకుంటున్నాయి. కృత్రిమ మేధ వలన అసలుకు నకిలీకి మధ్య తేడా ఏమాత్రము గుర్తించలేని డీప్ ఫేక్ లు పుట్టుకొస్తున్నాయి. క్రిప్టోగ్రఫీ అనూహ్యంగా అభివృద్ధి చెందుతూ దొంగ సంతకాలు వంటి వాటివలన వ్యక్తి/వ్యవస్థ భద్రతకు ముప్పు వాటిల్లి  డిజిటల్ కమ్యూనికేషన్ మీద నమ్మకము వమ్ము అయే స్థితికి వస్తోంది.  
+
+ప్రయోజనాలు
+అయితే అసమానతలకు దారి తీయని విధంగా ఈ కొత్త సాంకేతికతో ఆర్ధిక ప్రగతి సాధించా
+
+##### TOPIC t0080 #####
+
+=== English excerpt (title: Gravity) ===
+In physics, gravity (from Latin  gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.
+The gravitational attraction between clouds of primordial hydrogen and clumps of dark matter in the early universe caused the hydrogen gas to coalesce, eventually condensing and fusing to form stars. At larger scales this resulted in galaxies and galaxy clusters; gravity, therefore, is a primary driver for the large-scale structures in the universe. Gravity's range is infinite, but the gravitational effects of a body become increasingly weaker at greater distances.
+Gravity is described by the general theory of relativity, proposed by Albert Einstein in 1915, which describes gravity in terms of the curvature of spacetime, caused by the uneven distribution of mass. The most extreme example of this curvature is a black hole, from which nothing—not even light—can escape once past the black hole's event horizon. However, for most applications, gravity is sufficiently well approximated by Newton's law of universal gravitation, which describes gravity as an attractive force between any two bodies that is proportional to the product of their masses and inversely proportional to the square of the distance between them.
+Scientists are looking for a theory that describes gravity in the framework of quantum mechanics (quantum gravity), which would unify gravity and the other known fundamental interactions of physics in a single mathematical framework (a theory of everything).
+On the surface of a planetary body such as on Earth, the force of gravity operates towards the center of the body and is modified by the centrifugal effects arising from the rotation of the body. In this context, gravity gives weight to physical objects and is essential to understanding the mechanisms that are responsible for surface water waves, lunar tides and substantially contributes to weather patterns. Gravitational weight also has many important biological functions, helping to guide the growth of plants through the process of gravitropism and influencing the circulation of fluids in multicellular organisms.
+
+Characterization
+Gravity is the word used to describe a physical law, a fundamental physical interaction that derives primarily from mass, and the observed consequences of that interaction on objects. Gravity is the law that every object with mass attracts every other object in the universe in proportion to each mass and inversely proportional to the square of the distance between them. The force of gravity, F is written using the gravitational constant, G, as 
+F=Gmm′r2
+for two masses, m, and m′ separated by a distance r.
+Gravity is considered to be one of four fundamental interactions. The electromagnetic force law is similar to the force law for gravity: both depend upon the square of the inverse distance between objects in typical interactions. The ra
+
+=== Hindi excerpt (title: गुरुत्वाकर्षण) ===
+गुरुत्वाकर्षण (gravitation) पदार्थो द्वारा एक दूसरे की ओर आकर्षित होने की प्रवृति है। गुरुत्वाकर्षण के बारे में पहली बार कोई गणितीय सूत्र देने की कोशिश आइज़क न्यूटन द्वारा की गयी जो आश्चर्यजनक रूप से सही था। उन्होंने गुरुत्वाकर्षण सिद्धांत का प्रतिपादन किया 
+गुरुत्वीय त्वरण:-
+गुरुत्वाकर्षण के कारण त्वरण, जिसे अक्सर "जी" के रूप में दर्शाया जाता है, एक वस्तु द्वारा अनुभव किया जाने वाला त्वरण है क्योंकि यह पृथ्वी के केंद्र की ओर गिरता है। पृथ्वी की सतह पर g का मान लगभग 9.8 m/s^2 या 1 g (जहाँ 1 g = 9.8 m/s^2) होता है। यह ऊंचाई और पृथ्वीहै।गुरुत्वाकर्षण के कारण त्वरण भौतिकी में एक मौलिक अवधारणा है और किसी वस्तु पर गुरुत्वाकर्षण बल के कार्य से संबंधित है। गुरुत्वाकर्षण बल वह है जो वस्तुओं को पृथ्वी के केंद्र की ओर गिरने का कारण बनता है, और गुरुत्वाकर्षण के कारण त्वरण वह दर है जिस पर इस बल के परिणामस्वरूप वस्तु का वेग बदल जाता है। गुरुत्वाकर्षण के कारण त्वरण किसी वस्तु के वजन के लिए भी जिम्मेदार होता है, जो गुरुत्वाकर्षण के कारण वस्तु पर लगाया गया बल है। किसी वस्तु का वजन उसके द्रव्यमान के गुरुत्वाकर्षण के कारण त्वरण के गुणनफल के बराबर होता है।
+सतह पर स्थान के आधार पर थोड़ा भिन्न हो सकता ह  
+गुरुत्वाकर्षण के कारण त्वरण भौतिकी में एक मौलिक अवधारणा है और किसी वस्तु पर गुरुत्वाकर्षण बल के कार्य से संबंधित है। गुरुत्वाकर्षण बल वह है जो वस्तुओं को पृथ्वी के केंद्र की ओर गिरने का कारण बनता है, और गुरुत्वाकर्षण के कारण त्वरण वह दर है जिस पर इस बल के परिणामस्वरूप वस्तु का वेग बदल जाता है। गुरुत्वाकर्षण के कारण त्वरण किसी वस्तु के वजन के लिए भी जिम्मेदार होता है, जो गुरुत्वाकर्षण के कारण वस्तु पर लगाया गया बल है। किसी वस्तु का वजन उसके द्रव्यमान के गुरुत्वाकर्षण के कारण त्वरण के गुणनफल के बराबर होता है।
+
+गुरुत्वाकर्षण सिद्धांत का इतिहास
+प्राचीन काल
+चौथी शताब्दी ईसा पूर्व में ग्रीक दार्शनिक अरस्तू ने गुरुत्वाकर्षण को एक भारी वस्तु की गति के रूप में वर्णित किया जो पृथ्वी के केंद्र की ओर बढ़ती है।ग्रीक दार्शनिक, प्लूटार्क ने सुझाव दिया कि गुरुत्वाकर्षण का आकर्षण पृथ्वी के लिए अद्वितीय नहीं था|रोमन इंजीनियर और वास्तुकार विटरुवियस ने अपने डी आर्किटेक्चर में तर्क दिया कि गुरुत्वाकर्षण किसी पदार्थ के वजन पर निर्भर नहीं है बल्कि इसकी 'प्रकृति' पर निर्भर करता है।
+
+यदि क्विकसिल्वर को एक बर्तन में डाला जाता है, और उस पर एक सौ पाउंड वजन का पत्थर रखा जाता है, तो पत्थर सतह पर तैरता है, और तरल को दबा नहीं सकता है, न ही तोड़ सकता है, न ही इसे अलग कर सकता है . यदि हम सौ पाउंड का वजन हटा दें और उस पर सोने का ढेर लगा दें, तो वह तैर नहीं पाएगा, बल्कि अपने आप ही नीचे तक डूब जाएगा। अत: यह निर्विवाद है कि किसी पदार्थ का गुरुत्वाकर्षण उसके भार की मात्रा पर नहीं, बल्कि उसकी प्रकृति पर निर्भर करता है।
+भारतीय गणितज्ञ/खगोलविद ब्रह्मगुप्त (  598 - सी।  668 CE) ने "गुरुत्वाकर्षणम् (गुरुत्वाकर्षणम्)" शब्द का उपयोग करते हुए गुरुत्वाकर्षण को एक आकर्षक बल के रूप में वर्णित किया। भारतीय गणितज्ञ और खगोलशास्त्री भास्कराचार्य द्वितीय (c. 1114 - c. 1185) अपने ग्रंथ सिद्धांत शिरोमणि के गोलाध्याय (गोलाकार पर) खंड में गुरुत्वाकर्षण को पृथ्वी की एक अंतर्निहित आकर्षक संपत्ति के रूप में वर्णित करते हैं||
+
+पृथ्वी में आकर्षण का गुण निहित है। इस गुण के कारण पृथ्वी किसी भी असमर्थित भारी वस्तु को अपनी ओर आकर्षि
+
+=== Telugu excerpt (title: గురుత్వాకర్షణ) ===
+గురుత్వాకర్షణ అనగా ద్రవ్యరాశి, శక్తి కలిగిన వస్తువులు ఒకదానినొకటి ఆకర్షించుకునే శక్తి. ఇది విశ్వవ్యాప్తంగా విస్తరించి ఉన్న శక్తి. గ్రహాలు, నక్షత్రాలు, గాలక్సీలు అన్నిటికీ, కాంతికి కూడా గురుత్వ శక్తి ఉంది.
+భూమి మీద జీవులు, నిర్జీవ వస్తువులూ నిలబడి ఉన్నాయంటే దానికి కారణం భూమి యొక్క గురుత్వాకర్షణే. భూమి గురుత్వాకర్షణ వలనే వస్తువులకు (ద్రవ్యరాశికి) "బరువు" అనే లక్షణం సంతరిస్తోంది. భూమి మీద ఉన్న ఒక వస్తువు యొక్క బరువు భూమి ఆకర్షణ పైన ఆధార పడి ఉంటుంది. అదే వస్తువు చంద్రుడి మీద ఉంటే దాని ద్రవ్యరాశిలో మార్పు ఉండదు కాని బరువు తక్కువ ఉంటుంది. కారణం చంద్రుడి గురుత్వాకర్షణ శక్తి భూమి కంటే తక్కువ కాబట్టి.
+గురుత్వాకర్షణ అనేది ఒక బలం (ఫోర్స్) గాను, అది కేవలం భూమికే పరిమితం కాదనీ, అది విశ్వవ్యాప్తమనీ మొట్టమొదటి సారిగా గుర్తించి, గణితపరంగా సూత్రీకరించినది ఐజాక్ న్యూటన్. న్యూటన్ సార్వత్రిక గురుత్వ సూత్రం ప్రకారం రెండు వస్తువుల మధ్య ఉండే గురుత్వ బలం వాటి ద్రవ్యరాశుల లబ్ధానికి అనులోమానుపాతం లోను, వాటి మధ్య దూరపు వర్గానికి విలోమానుపాతం లోనూ ఉంటుంది. అయితే అసలు ద్రవ్యానికి గురుత్వ శక్తి ఎందుకు కలుగుతుందో న్యూటన్ సూత్రం చెప్పదు. ఐన్‌స్టీన్ సామాన్య సాపేక్ష సిద్ధాంతం ఈ విషయాన్ని వివరిస్తుంది. ఐన్‌స్టీన్ సామాన్య సాపేక్ష సిద్ధాంతం గురుత్వ శక్తిని బలం (ఫోర్స్) గా కాక, ద్రవ్యరాశి కారణంగా స్పేస్‌టైమ్ వంగడమే గురుత్వం అని చెబుతుంది. స్పేస్‌టైమ్ వంపు తిరగడానికి ఒక ఉదాహరణ బ్లాక్‌హోల్. అపారమైన ద్రవ్యరాశి అతి తక్కువ స్థలం వద్ద కేంద్రీకరించబడి ఉండే బ్లాక్‌హోల్‌ లోకి వెళ్ళిన ఏ వస్తువూ - కాంతితో సహా - తప్పించుకోజాలదు.
+నాలుగు ప్రాథమిక బలాలైన స్ట్రాంగ్ న్యూక్లియర్ ఫోర్స్, ఎలెక్ట్రో మ్యాగ్నెటిక్ ఫోర్స్, వీక్ న్యూక్లియర్ ఫోర్స్, గురుత్వం లలో గురుత్వం అత్యంత బలహీనమైనది. గురుత్వం స్ట్రాంగ్ న్యూక్లియర్ ఫోర్సులో 1038 వ వంతు, ఎలెక్ట్రో మ్యాగ్నెటిక్ ఫోర్సులో 1036 వ వంతు, వీక్ న్యూక్లియర్ ఫోర్సులో 1029 వ వంతూ ఉంటుంది. ఈ కారణంగా పరమాణువు కంటే చిన్నవైన పదార్థాల స్థాయిలో దీని ప్రభావం గణనీయంగా ఉండదు. దీనికి విరుద్ధంగా, ఖగోళ వస్తువుల స్థాయిలో గురుత్వం అత్యంత ప్రభావశీలమైనది. దీని కారణంగానే ఖగోళ వస్తువులు ఏర్పడుతాయి, వాటి ఆకారాన్ని పొందుతాయి, వాటి కక్ష్యలు ఏర్పడుతాయి. గురుత్వ శక్తి కారణంగానే గాలక్సీలు, నక్షత్రాలూ ఏర్పడ్డాయి, సౌర వ్యవస్థ ఏర్పడింది, భూమి తదితర గ్రహాలు సూర్యుడి చుట్టూ పరిభ్రమిస్తున్నాయి. చంద్రుడు భూమి చుట్టూ పరిభ్రమిస్తోంది. సముద్రాల్లో కెరటాలు ఏర్పడుతున్నాయి.
+
+గురుత్వాకర్షణ సిద్ధాంతపు చరిత్ర
+ప్రాచీనకాలం
+4వ శతాబ్దం BCలో, గ్రీకు తత్వవేత్త అరిస్టాటిల్ గురుత్వాకర్షణ అనేది భూమి మధ్యలో ఉండే ఒక భారీ వస్తువు యొక్క కదలికగా వర్ణించాడు, బరువు మీద ఆధారపడి ఉండదు కానీ దాని 'స్వభావం'. భారతీయ గణిత శాస్త్రజ్ఞుడు/ఖగోళ శాస్త్రవేత్త బ్రహ్మగుప్తా ( 598 – c. 668 CE) "గురుత్వాకర్షణ శక్తి" అనే పదాన్ని ఉపయోగించి గురుత్వాకర్షణను ఆకర్షణీయమైన శక్తిగా వర్ణించారు భారతీయ గణిత శాస్త్రజ్ఞుడు, ఖగోళ శాస్త్రజ్ఞుడు భాస్కరాచార్య II (c. 1114 – c. 1185) తన సిద్ధాంత శిరోమణి గ్రంథంలోని గోలాధ్యాయ (గోళాకారంపై) విభాగంలో గురుత్వాకర్షణను భూమికి స్వాభావికమైన ఆకర్షణీయమైన ఆస్తిగా వర్ణించాడు
+
+శాస్త్రీయ విప్లవం
+గురుత్వాకర్షణపై ఆధునిక కాలంలో పరిశోధన 16, 17 శతాబ్దాల్లో గెలీలియో గెలీలీతో మొదలైంది. పీసా టవరుపైనుండి బంతులను జారవిడిచి చేసిన ప్రసిద్ధ పరిశోధన ద్వారా వస్తువులన్నింటికీ గురుత్వ త్వరణం సమానంగా ఉంటుందని అతడు చూపించాడు. బరువైన వస్తువుల
+
+##### TOPIC t0034 #####
+
+=== English excerpt (title: Diwali) ===
+Dipavali (IAST: Dīpāvalī), commonly known as Diwali (, Hindi: [d̪ɪʋaːliː, d̪iːpaːʋəliː]), is the Hindu festival of lights, with variations celebrated in other Indian religions such as Jainism and Sikhism. It is associated with the spiritual victory or triumph of Dharma over Adharma, light over darkness, good over evil, and knowledge over ignorance. Diwali is celebrated during the Hindu lunisolar months of Ashvin (according to the amanta tradition) and Kārtika – between around mid-October and mid-November. The celebrations generally last five or six days.
+Diwali is connected to various religious events, deities, and personalities, such as being the day Rama returned to his kingdom in Ayodhya with his wife Sita and his brother Lakshmana after defeating the demon king Ravana. It is also widely associated with Lakshmi, the goddess of prosperity, and Ganesha, the god of wisdom and the remover of obstacles. Other regional traditions connect the holiday to Vishnu, Krishna, Durga, Shiva, Kali, Hanuman, Kubera, Yama, Yami, Dhanvantari, or Vishvakarman.
+Primarily a Hindu festival, variations of Diwali are also celebrated by adherents of other faiths. The Jains observe their own Diwali which marks the final liberation of Mahavira. The Sikhs celebrate Bandi Chhor Divas to mark the release of Guru Hargobind from a Mughal prison. Newar Buddhists, unlike other Buddhists, celebrate Diwali by worshipping Lakshmi, while the Hindus of Eastern India and Bangladesh generally, celebrate Diwali by worshipping the goddess Kali.
+During the festival, celebrants illuminate their homes, temples and workspaces with diyas (oil lamps), candles, and lanterns. Hindus, in particular, have a ritual oil bath at dawn on each day of the festival. Diwali is also marked with fireworks as well as the decoration of floors with rangoli designs and other parts of the house with jhalars. Food is a major focus, with families partaking in feasts and sharing mithai. The festival is an annual homecoming and bonding period not only for families but also for communities and associations, particularly those in urban areas, which organise activities, events, and gatherings. Many towns organise community parades and fairs, as well as music and dance performances in parks. Some Hindus, Jains, and Sikhs send Diwali greeting cards to family members near and far during the festive season, occasionally with boxes of Indian confectionery. Another aspect of the festival is remembering the ancestors.
+Diwali is also a major cultural event for the Hindu, Sikh, and Jain diaspora. The main day of the festival of Diwali (the day of Lakshmi Puja) is an official holiday in Fiji, Guyana, India, Malaysia, Mauritius, Myanmar, Nepal, Pakistan, Singapore, Sri Lanka, Suriname, and Trinidad and Tobago, and symbolically in the US states of Connecticut, Pennsylvania, and California.
+
+Etymology
+Diwali comes from Dipavali (Sanskrit: दीपावली, romanized: Dīpāvalī), meaning 'a row or series of lights'. The term is a compound of
+
+=== Hindi excerpt (title: दीपावली) ===
+दीपावली अथवा दीवाली (संस्कृत: दीपावलिः, उत्तरी गोलार्ध की शरद् ऋतु में प्रतिवर्ष मनाया जाने वाला एक पौराणिक उत्सव है। यह कार्तिक मास की अमावस्या को मनाया जाता है और भारत के सबसे बड़े और सर्वाधिक महत्वपूर्ण त्योहारों में से एक है। आध्यात्मिक रूप से यह 'अन्धकार पर प्रकाश की विजय' को दर्शाता है।
+दिसम्बर २०२५ में यूनेस्को ने दीपावली को अपनी अमूर्त सांस्कृतिक विरासत सूची में शामिल कर लिया है।
+
+शब्द उत्पत्ति
+दीपावली शब्द की उत्पत्ति संस्कृत के दो शब्दों 'दीप' अर्थात 'दिया' व 'आवली' अर्थात 'लाइन' या 'श्रृंखला' के मिश्रण से हुई है। इस उत्सव में घरों के द्वारों, घरों व मंदिरों पर लाखों प्रकाशकों को प्रज्वलित किया जाता है। 
+
+अन्य नाम
+दीपावली, जिसे दिवाली भी कहा जाता है, विभिन्न भाषाओं में भिन्न-भिन्न नामों से जानी जाती है, जैसे:  
+
+दीवाली, दीपावली
+'ଦୀପାବଳୀ' (Dīpābaḷī) — उड़िया भाषा
+'দীপাবলি' (Dīpāboli) — बंगाली भाषा
+'দীপাৱলী' (Dīpāwoli) — असमीया भाषा
+'ದೀಪಾವಳಿ' (Dīpāvalli) — कन्नड़ भाषा
+'ദീപാവലി' (Dīpāvali) — मलयालम भाषा
+'தீபாவளி' (Tīpāvaḷi) — तमिल भाषा
+'దీపావళి' (Dīpāvaḷi) — तेलुगू भाषा
+'દિવાળી' (Divāḷī) — गुजराती भाषा
+'दिवाळी' (Divāḷī) — मराठी भाषा
+'दिवाळी' (Divāḷī) — कोंकणी भाषा
+'ਦਿਵਾਲੀ' (Divālī) — पंजाबी भाषा
+'دِياڙي‎' (Diyāṛī) — सिन्धी भाषा
+'دیوالی' (Dīwālī) — उर्दू भाषा
+'तिहार' (Tihār) — नेपाली भाषा
+'दियाळी' (Diyāḷī) — मारवाड़ी भाषा
+'ديوالي' (Dīwālī) — अरबी भाषा
+'排灯节' (Páidēngjié) — चीनी (सरल लिपि)
+'排燈節' (Páidēngjié) — चीनी (पारंपरिक लिपि)
+'ディーワーリー' (Diwārī) — जापानी भाषा
+'디왈리' (Diwalli) — कोरियाई भाषा
+'เทศกาลแห่งแสงสว่าง' (Thētsakān haeng sāengsawāng) — थाई भाषा
+'Lichterfest' — जर्मन भाषा
+'ဒီယို' (Diyo) — बर्मी भाषा
+'Diwari' — थारू भाषा
+'Sohrai' — संथाली भाषा
+'Perayaan Cahaya' — मलय भाषा
+'Lhochhar' — तामाङ भाषा
+
+इतिहास
+भारत में प्राचीन काल से दीपावली को विक्रम संवत् के कार्तिक माह में ग्रीष्म की फ़सल के बाद के एक त्योहार के रूप में दर्शाया गया। 
+
+पुराण
+पद्म पुराण और स्कन्द पुराण में दीपावली का उल्लेख मिलता है। माना जाता है कि ये ग्रन्थ पहली सहस्त्राब्दी के दूसरे भाग में किन्हीं केंद्रीय पाठ को विस्तृत कर लिखे गए थे। दीये (दीपक) को स्कन्द पुराण में सूर्य के हिस्सों का प्रतिनिधित्व करने वाला माना गया है, सूर्य जो जीवन के लिए प्रकाश और ऊर्जा का लौकिक दाता है और जो हिन्दू कैलंडर अनुसार कार्तिक माह में अपनी स्तिथि बदलता है। 
+
+उपनिषद्
+कुछ क्षेत्रों में हिन्दू दीपावली को यम और नचिकेता की कथा के साथ भी जोड़ते हैं। नचिकेता की कथा जो सही बनाम गलत, ज्ञान बनाम अज्ञान, सच्चा धन बनाम क्षणिक धन आदि के बारे में बताती है; पहली सहस्त्राब्दी ईसा पूर्व उपनिषद में लिखित है।
+
+रामायण
+दिपावली का इतिहास रामायण से भी जुड़ा हुआ है, ऐसा माना जाता है कि श्री राम चन्द्र जी ने माता सीता को रावण की कैद से छुड़ाया तथा उनकी अग्नि परीक्षा के उपरान्त, १४ वर्ष का वनवास व्यतीत कर अयोध्या वापस लोटे थे। अयोध्या वासियों ने श्री राम चन्द्र जी, माता सीता, तथा अनुज लक्षमण के स्वागत हेतु सम्पूर्ण अयोध्या को दीप जलाकर रोशन किया था, तभी से दीपावली अर्थात दीपों का त्यौहार मनाया जाता है।
+
+७वीं शताब्दी
+७वीं शताब्दी के संस्कृत नाटक नागनंद में राजा हर्ष ने इसे दीपप्रतिपादुत्सवः कहा है जिसमें दीये जलाये जाते थे और नव वर-बधू को उपहार दिए जाते थे। 
+
+९वीं शताब्दी
+९ वीं शताब्दी में राजशेखर ने काव्यमीमांसा 
+
+=== Telugu excerpt (title: దీపావళి) ===
+భారతీయ సంస్కృతికి ప్రతిబింబంగా వెలుగొందేవి భారతీయ పండుగలు. వాటిలో ఆనంద ఉత్సాహాలతో జాతి, కుల, మత, వర్గ విభేదాలను విస్మరించి సమైక్యంగా జరుపుకునే పండుగే దివ్య దీప్తుల దీపావళి. జగతిని జాగృతం చేసే చైతన్య దీప్తుల శోభావళి. నరకాసురుడనే రాక్షసుడిని సంహరించిన మరుసటి రోజు అతడి పీడ వదిలిన ఆనందంలో ప్రజలు దీపావళి చేసుకుంటారని పురాణాలు చెబుతున్నాయి. అలాగే లంకలోని రావణుడిని సంహరించి శ్రీరాముడు సతీసమేతంగా అయోధ్యకు తిరిగి వచ్చినపుడు కూడా ప్రజలు ఆనందోత్సవాల మధ్య దీపావళిని జరుపుకున్నారని రామాయణం చెపుతోంది. చీకటిని పారద్రోలుతూ వెలుగులు తెచ్చే పండుగగా, విజయానికి ప్రతీకగా దీపావళి పండుగను జరుపుకుంటారు. 
+దీప మాలికల శోభతో వెలుగొందే గృహాంగణాలు, ఆనంద కోలాహలంతో వెల్లివిరిసే ఆబాల గోపాలం, నూతన వస్త్రాల రెపరెపలు, పిండివంటల ఘుమఘుమలు, బాణసంచా చప్పుళ్ళు, ఈ దివ్య దీపావళి సోయగాలు. ఈ పండుగ ప్రతియేటా ఆశ్వయుజ అమావాస్య రోజున వస్తుంది. దీపాల పండుగకు ముందు రోజు ఆశ్వయుజ బహుళ చతుర్దశి. దీన్ని నరక చతుర్దశి జరుపుకుంటారు.
+
+దీపాలంకరణ
+దీపం జ్యోతిః పరంబ్రహ్మ దీపం సర్వతమోపహమ్ | దీపేన సాధ్యతే సర్వమ్ సంధ్యా దీప నమోஉస్తుతే ||
+దీపజ్యోతిని పరబ్రహ్మ స్వరూపంగా, మనోవికాసానికి, ఆనందానికి, నవ్వులకు, సజ్జనత్వానికి, సద్గుణ సంపత్తికి నిదర్శనంగా భావిస్తారు. మహిళామణులంతా ఆశ్వీయుజ బహుళ చతుర్దశి నుండి కార్తీక మాసమంతా సంధ్యా సమయంలో మట్టి ప్రమిదలలొ దీపాలను వెలిగిస్తారు. చివరకు ఈ దీపాలను ముత్తయిదువులు కార్తీక పౌర్ణమికి సముద్ర స్నానాలను ఆచరించి జీవనదులలో వదులుతారు. ఇవి సౌభాగ్యానికి, సౌశీల్యానికి, సౌజన్యానికి ప్రతీకలుగా భావిస్తారు. పైగా ఈ దీపావళి శరదృతువులో అరుదెంచటం విశేషం. మనోనిశ్చలతకు, సుఖశాంతులకు అనువైన కాలమిది.దీపాలపండుగ అయిన దీపావళి రోజున మహాలక్ష్మీ పూజను జరుపుకోవడానికి ఓ విశిష్టత ఉంది. పూర్వం దుర్వాస మహర్షి ఒకమారు దేవేంద్రుని ఆతిథ్యానికి సంతసించి, ఒక మహిమాన్వితమైన హారాన్ని ప్రసాదించాడు. ఇంద్రుడు దానిని తిరస్కార భావముతో తన వద్దనున్న ఐరావతం అను ఏనుగు మెడలో వెేస్తాడు అది ఆ హారాన్ని కాలితో తొక్కివేస్తుంది. అది చూచిన దుర్వాసనుడు ఆగ్రహము చెంది దేవేంద్రుని శపిస్తాడు. తత్ఫలితంగా దేవేంద్రుడు రాజ్యమును కోల్పోయి, సర్వసంపదలు పోగొట్టుకుని దిక్కుతోచక శ్రీహరిని ప్రార్థిస్తాడు. ఈ పరిస్థితిని గమనించిన శ్రీ మహావిష్ణువు దేవేంద్రుని ఒక జ్యోతిని వెలిగించి దానిని శ్రీ మహాలక్ష్మీ స్వరూపంగా తలచి పూజించమని సూచిస్తాడు. దానికి తృప్తిచెందిన లక్ష్మీదేవి అనుగ్రహంతో తిరిగి త్రిలోకాధిపత్యాన్ని, సర్వసంపదలను పొందాడని పురాణాలు చెబుతున్నాయి.
+ఆ సమయంలో శ్రీ మహావిష్ణువు చెంతనే ఉండే మహాలక్ష్మీదేవిని ఇంద్రుడు ఇలా ప్రశ్నించాడు. తల్లి నీవు కేవలం శ్రీహరి వద్దనే ఉండటం న్యాయమా? నీ భక్తులను కరుణించవా? అంటాడు. దీనికి ఆ మాత సమాధానమిస్తూ.. త్రిలోకాథిపతీ.."నన్ను త్రికరణ శుద్ధిగా ఆరాధించే భక్తులకు వారి వారి అభీష్టాలకు అనుగుణంగా మహర్షులకు మోక్షలక్ష్మీ రూపంగా, విజయాన్ని కోరేవారికి విజయలక్ష్మీగా, విద్యార్థులు నన్ను ఆరాధిస్తే విద్యాలక్ష్మీగా, ఐశ్వర్యాన్ని కోరి ఆరాధించేవారికి ధనలక్ష్మీగా, వారి సమస్త కోరికలు నెరవేర్చే వరలక్ష్మీదేవిగా ప్రసన్నురాలౌతానని" సమాధానమిచ్చింది. అందుచేత దీపావళి రోజున మహాలక్ష్మిని పూజించేవారికి సర్వసంపదలు చేకూరుతాయని విశ్వాసం.
+
+నరక చతుర్దశి
+ఆశ్వయుజ బహుళ చతుర్దశి నరక చతుర్దశిగా ప్రసిద్ధి పొందింది. నరకాసురుడు నే రాక్షసుడు చెలరేగి సాధు జనాలను పీడిస్తూ దేవ, మర్త్య లోకాలలో సంక్షోభాన్ని కలిగిస్తుంటాడు. కృతయుగంలో హిరణ్యాక్షుని వధించిన వరాహస్వామి కి, భూద

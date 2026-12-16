@@ -1,0 +1,137 @@
+{
+    "items": [
+      {
+        "topic_id": "t0016",
+        "type": "numeric",
+        "q": {
+          "en": "On what date was the Constitution of India adopted?",
+          "hi": "भारत का संविधान किस तारीख को अपनाया गया था?",
+          "te": "భారత రాజ్యాంగాన్ని ఏ తేదీన ఆమోదించారు?"
+        },
+        "a": {
+          "en": "26 November 1949.",
+          "hi": "26 नवंबर 1949 को।",
+          "te": "1949 నవంబర్ 26న."
+        },
+        "evidence": {
+          "en": "The Constituent Assembly of India adopted the constitution on 26 November 1949 and became effective on 26 January 1950.",
+          "hi": "भारत का संविधान, भारत का सर्वोच्च विधान है जो संविधान सभा द्वारा 26 नवम्बर 1949 को पारित हुआ तथा 26 जनवरी 1950 से प्रभावी हुआ।",
+          "te": "భారత రాజ్యాంగాన్ని 1949 నవంబర్ 26న సభలో ఆమోదించారు."
+        }
+      },
+      {
+        "topic_id": "t0016",
+        "type": "descriptive",
+        "q": {
+          "en": "How is 26 January celebrated in India?",
+          "hi": "भारत में 26 जनवरी को किस रूप में मनाया जाता है?",
+          "te": "భారతదేశంలో జనవరి 26వ తేదీని ఎలా జరుపుకుంటారు?"
+        },
+        "a": {
+          "en": "It is celebrated as Republic Day.",
+          "hi": "इसे गणतंत्र दिवस के रूप में मनाया जाता है।",
+          "te": "దీనిని గణతంత్ర దినోత్సవంగా జరుపుకుంటారు."
+        },
+        "evidence": {
+          "en": "India celebrates its constitution on 26 January as Republic Day.",
+          "hi": "इसी दिन की याद में भारत में हर वर्ष 26 जनवरी को गणतंत्र दिवस के रूप में मनाते हैं।",
+          "te": "ప్రతి సంవత్సరం ఆ రోజును గణతంత్ర దినంగా జరుపుకుంటారు."
+        }
+      },
+      {
+        "topic_id": "t0032",
+        "type": "factoid",
+        "q": {
+          "en": "What is another name for the Western Ghats?",
+          "hi": "पश्चिमी घाट को दूसरे किस नाम से जाना जाता है?",
+          "te": "పడమటి కనుమలను మరో ఏ పేరుతో పిలుస్తారు?"
+        },
+        "a": {
+          "en": "Sahyadri.",
+          "hi": "सह्याद्रि।",
+          "te": "సహ్యాద్రి పర్వతశ్రేణులు."
+        },
+        "evidence": {
+          "en": "The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India.",
+          "hi": "भारत के पश्चिमी तट पर स्थित पर्वत श्रृंखला को पश्चिमी घाट या सह्याद्रि कहते हैं।",
+          "te": "వీటినే సహ్యాద్రి పర్వతశ్రేణులు అని కూడా పిలుస్తారు."
+        }
+      },
+      {
+        "topic_id": "t0032",
+        "type": "numeric",
+        "q": {
+          "en": "What is the approximate length of the Western Ghats?",
+          "hi": "पश्चिमी घाट की अनुमानित लंबाई कितनी है?",
+          "te": "పడమటి కనుమల సుమారు పొడవు ఎంత?"
+        },
+        "a": {
+          "en": "1,600 kilometres.",
+          "hi": "1,600 किलोमीटर।",
+          "te": "సుమారు 1,600 కిలోమీటర్లు."
+        },
+        "evidence": {
+          "en": "The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India.",
+          "hi": "दक्‍कनी पठार के पश्चिमी किनारे के साथ-साथ यह पर्वतीय श्रृंखला उत्‍तर से दक्षिण की तरफ 1600 किलोमीटर लम्‍बी है।",
+          "te": "మహారాష్ట్ర, గోవా, కర్ణాటక, కేరళ, తమిళనాడు రాష్ట్రాల గుండా సుమారు 1,600 కి.మీ. పొడవున విస్తరించి ఉన్నాయి."
+        }
+      },
+      {
+        "topic_id": "t0032",
+        "type": "descriptive",
+        "q": {
+          "en": "How was the Western Ghats region recognized by UNESCO?",
+          "hi": "यूनेस्को ने पश्चिमी घाट क्षेत्र को किस प्रकार मान्यता दी?",
+          "te": "యునెస్కో పడమటి కనుమల ప్రాంతానికి ఏ విధమైన గుర్తింపును ఇచ్చింది?"
+        },
+        "a": {
+          "en": "It was declared a UNESCO World Heritage Site in 2012.",
+          "hi": "वर्ष 2012 में इसके 39 स्थानों को विश्व धरोहर स्थल घोषित किया गया।",
+          "te": "2012లో ఈ ప్రాంతంలోని 39 ప్రదేశాలను ప్రపంచ వారసత్వ ప్రదేశాలుగా గుర్తించారు."
+        },
+        "evidence": {
+          "en": "The region was declared a UNESCO World Heritage Site in 2012.",
+          "hi": "वर्ष 2012 में यूनेस्को ने पश्चिमी घाट क्षेत्र के 39 स्‍थानों को विश्व धरोहर स्‍थल घोषित किया है।",
+          "te": "జాతీయ ఉద్యానవనాలు, వన్యప్రాణుల అభయారణ్యాలు, రిజర్వ్ అడవులతో సహా పడమటి కనుమలలో మొత్తం ముప్పై తొమ్మిది ప్రాంతాలను 2012 లో ప్రపంచ వారసత్వ ప్రదేశాలుగా గుర్తించారు."
+        }
+      },
+      {
+        "topic_id": "t0047",
+        "type": "factoid",
+        "q": {
+          "en": "Which language does the word 'biryani' originate from?",
+          "hi": "बिरयानी शब्द की उत्पत्ति किस भाषा से हुई है?",
+          "te": "బిర్యాని అనే పదం ఏ భాష నుండి వచ్చింది?"
+        },
+        "a": {
+          "en": "Persian.",
+          "hi": "फ़ारसी।",
+          "te": "పర్షియా భాష."
+        },
+        "evidence": {
+          "en": "The word biryani (Hindi: बिरयानी, Urdu: بریانی) is derived from biryan or beriyan (Persian: بریان), which means \"to fry\" or \"to roast\", said by Merriam-Webster probably to be related to Sanskrit: भृज्जति bhṛjjati, with the same meaning.",
+          "hi": "बिरयानी शब्द मूल रूप से फ़ारसी भाषा से लिया गया है जो माध्यमिक काल मे भारत के विभिन्न भागों मे मध्य एशिया से आए हुए मुगल, अफ़ग़ान ओरब तुर्क शासकों के दरबार की अधिकारिक भाषा थी।",
+          "te": "బిర్యాని అనే పదం పర్షియా పదమైన beryā (n) (بریان) నుండి వచ్చింది."
+        }
+      },
+      {
+        "topic_id": "t0047",
+        "type": "descriptive",
+        "q": {
+          "en": "What does the Persian word from which 'biryani' originated mean?",
+          "hi": "बिरयानी शब्द जिस फ़ारसी शब्द से निकला है, उसका क्या अर्थ है?",
+          "te": "బిర్యాని పదం ఉద్భవించిన పర్షియా పదానికి అర్థం ఏమిటి?"
+        },
+        "a": {
+          "en": "It means to fry or roast.",
+          "hi": "इसका अर्थ भूनना या सेंकना है।",
+          "te": "దీని అర్థం వేయించడం లేదా వేపుడు."
+        },
+        "evidence": {
+          "en": "The word biryani (Hindi: बिरयानी, Urdu: بریانی) is derived from biryan or beriyan (Persian: بریان), which means \"to fry\" or \"to roast\", said by Merriam-Webster probably to be related to Sanskrit: भृज्जति bhṛjjati, with the same meaning.",
+          "hi": "एक दूसरे विचार के अनुसार इसका नामकरण फ़ारसी शब्द \"बिरयन\" अथवा \"बेरियँ\" से हुआ है जिसका अर्थ होता है भुनना अथवा सेकना.",
+          "te": "దీని అర్థం \"వేయించిన\" (లేదా) \"వేపుడు\"."
+        }
+      }
+    ]
+  }

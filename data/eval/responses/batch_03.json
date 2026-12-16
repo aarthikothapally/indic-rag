@@ -1,0 +1,118 @@
+{
+    "items": [
+      {
+        "topic_id": "t0041",
+        "type": "factoid",
+        "q": {
+          "en": "Who is associated with the Yoga Sutras?",
+          "hi": "योगसूत्रों के रचयिता के रूप में किसका नाम जुड़ा है?",
+          "te": "యోగసూత్రాలతో సంబంధం ఉన్న వ్యక్తి ఎవరు?"
+        },
+        "a": {
+          "en": "Patanjali",
+          "hi": "पतंजलि",
+          "te": "పతంజలి"
+        },
+        "evidence": {
+          "en": "The Yoga Sutras of Patanjali, the classical text on Hindu yoga, samkhya-based but influenced by Buddhism, dates to the early centuries of the Common Era.",
+          "hi": "पतञ्जलि का योगसूत्र योग का सबसे पूर्ण ग्रन्थ है।",
+          "te": "హిందూ ఆధ్యాత్మిక సంప్రదాయంలో భాగమైన యోగాన్ని శాస్త్రీయంగా క్రోడీకరించిన ఆద్యుడు పతంజలి."
+        }
+      },
+      {
+        "topic_id": "t0041",
+        "type": "descriptive",
+        "q": {
+          "en": "How is yoga described as a practice?",
+          "hi": "योग को किस प्रकार की प्रक्रिया के रूप में वर्णित किया गया है?",
+          "te": "యోగాన్ని ఎలాంటి సాధనగా వర్ణించారు?"
+        },
+        "a": {
+          "en": "It is a spiritual practice involving physical and mental disciplines.",
+          "hi": "यह शारीरिक और मानसिक साधनाओं से जुड़ी एक आध्यात्मिक प्रक्रिया है।",
+          "te": "ఇది శారీరక మరియు మానసిక సాధనలతో కూడిన ఆధ్యాత్మిక ప్రక్రియ."
+        },
+        "evidence": {
+          "en": "Yoga (UK: , US: ; Sanskrit: योग 'yoga' [joːɡɐ] ; lit. 'yoke' or 'union') is a group of physical, mental, and spiritual practices or disciplines that originated with its own philosophy in ancient India, aimed at controlling body and mind to attain liberation (moksha), as practiced in the Hindu, Jain, and Buddhist traditions.",
+          "hi": "योग (संस्कृत: योगः) प्राचीन भारतीय ऋषिमुनियों और तत्त्ववेत्ताओं द्वारा प्रतिपादित एक विशिष्ट आध्यात्मिक प्रक्रिया है।",
+          "te": "యోగా (సంస్కృతం: योगः) అంటే వ్యాయామ సాధనల సమాహారాల ఆధ్యాత్మిక రూపం."
+        }
+      },
+      {
+        "topic_id": "t0021",
+        "type": "numeric",
+        "q": {
+          "en": "On what date was Chandrayaan-3 launched?",
+          "hi": "चंद्रयान-3 का प्रक्षेपण किस तारीख को हुआ था?",
+          "te": "చంద్రయాన్-3 ఎప్పుడు ప్రయోగించబడింది?"
+        },
+        "a": {
+          "en": "14 July 2023",
+          "hi": "14 जुलाई 2023",
+          "te": "14 జూలై 2023"
+        },
+        "evidence": {
+          "en": "Chandrayaan-3 was launched on 14 July 2023, at 14:35 IST from Satish Dhawan Space Centre (SDSC) in Sriharikota, Andhra Pradesh.",
+          "hi": "चंद्रयान-3 का प्रक्षेपण सतीश धवन अंतरिक्ष केंद्र (शार), श्रीहरिकोटा से 14 जुलाई, 2023 शुक्रवार को भारतीय समय अनुसार दोपहर 2:35 बजे हुआ था।",
+          "te": "చంద్రయాన్ 2023 ప్రయోగం 3 జూలై 14 న మధ్యాహ్నం 2:35 గంటలకు జరిగింది."
+        }
+      },
+      {
+        "topic_id": "t0021",
+        "type": "descriptive",
+        "q": {
+          "en": "Why was Chandrayaan-3 developed after Chandrayaan-2?",
+          "hi": "चंद्रयान-2 के बाद चंद्रयान-3 को क्यों विकसित किया गया?",
+          "te": "చంద్రయాన్-2 తరువాత చంద్రయాన్-3ను ఎందుకు అభివృద్ధి చేశారు?"
+        },
+        "a": {
+          "en": "To make another attempt at achieving a successful soft landing on the Moon.",
+          "hi": "चंद्रमा पर सफल सॉफ्ट लैंडिंग का दोबारा प्रयास करने के लिए।",
+          "te": "చంద్రునిపై విజయవంతమైన సాఫ్ట్ ల్యాండింగ్‌ను మరోసారి ప్రయత్నించడానికి."
+        },
+        "evidence": {
+          "en": "The mission consists of Vikram, a lunar lander, and Pragyan, a lunar rover, as replacements for the equivalents on Chandrayaan-2, which had crashed on landing in 2019.",
+          "hi": "यह मिशन चंद्रयान-2 की अगली कड़ी है, क्योंकि पिछला मिशन सफलतापूर्वक चंद्रमा की कक्षा में प्रवेश करने के बाद अंतिम समय में मार्गदर्शक सॉफ्टवेयर में गड़बड़ी के कारण उतरने की नियंत्रित प्रकिया में विफल हो गया था, सॉफ्ट लैंडिंग का पुनः सफल प्रयास करने हेतु इस नए चंद्र परियोजना को प्रस्तावित किया गया था।",
+          "te": "చంద్రయాన్-2 ప్రయోగంలో చంద్రుని కక్ష్య లోకి విజయవంతంగా ప్రవేశించాక, ప్రయోగాంతంలో సాఫ్ట్‌వేరు లోపం కారణంగా ల్యాండరు మృదువుగా దిగక వైఫల్యం చెందింది."
+        }
+      },
+      {
+        "topic_id": "t0089",
+        "type": "numeric",
+        "q": {
+          "en": "On what date was Akbar born?",
+          "hi": "अकबर का जन्म किस तारीख को हुआ था?",
+          "te": "అక్బర్ ఏ తేదీన జన్మించాడు?"
+        },
+        "a": {
+          "en": "15 October 1542",
+          "hi": "15 अक्टूबर 1542",
+          "te": "15 అక్టోబర్ 1542"
+        },
+        "evidence": {
+          "en": "Jalal ud-din Muhammad Akbar was born to them the next year on 15 October 1542 (the fifth day of Rajab, 949 AH) at the Rajput Fortress of Amarkot in Rajputana (in modern-day Sindh), where his parents had been given refuge by the local Hindu ruler Rana Prasad.",
+          "hi": "अकबर (जलाल-उद-दीन मुहम्मद अकबर, 15 अक्टूबर 1542 – 27 अक्टूबर 1605), जिन्हें अकबर महान के नाम से भी जाना जाता है, तीसरे मुग़ल सम्राट थे, जिन्होंने 1556 से 1605 तक शासन किया।",
+          "te": "జలాలుద్దీన్ ముహమ్మద్ అక్బర్ ('అక్బర్ ద టెరరస్ట్  గా కూడా ప్రసిద్దుడు) (జననం-1542 అక్టోబరు 15:మరణం- 1605 అక్టోబర్ 27)."
+        }
+      },
+      {
+        "topic_id": "t0089",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Akbar strengthen his rule over the Mughal Empire?",
+          "hi": "अकबर ने मुग़ल साम्राज्य पर अपना शासन कैसे मजबूत किया?",
+          "te": "అక్బర్ మొఘల్ సామ్రాజ్యంలో తన పాలనను ఎలా బలోపేతం చేసుకున్నాడు?"
+        },
+        "a": {
+          "en": "Through diplomacy, marriage alliances, and cooperation with Rajput rulers.",
+          "hi": "कूटनीति, वैवाहिक गठबंधनों और राजपूत शासकों को शासन में शामिल करके।",
+          "te": "రాజపుత్రులతో దౌత్య సంబంధాలు మరియు వివాహ బంధాల ద్వారా."
+        },
+        "evidence": {
+          "en": "To unify the vast Mughal state, Akbar established a centralised system of administration and adopted a policy of conciliating conquered rulers through marriage and diplomacy.",
+          "hi": "सैन्य विस्तार के अलावा, अकबर ने राजपूत शासकों को नियुक्तियों और वैवाहिक गठबंधनों के माध्यम से मुग़ल दरबार में शामिल करके मुग़ल शासन को भी सुदृढ़ किया।",
+          "te": "శక్తివంతమైన రాజపుత్ర కులం వారితో రాయబారాలు నడపటం ద్వారా, రాజపుత్ర యువరాణులను తన సంస్థానానికి రాణులుగా తీసుకురావటం ద్వారా చక్రవర్తిగా తన పాలనను స్థిరపరుచుకున్నాడు."
+        }
+      }
+    ]
+  }

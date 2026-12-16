@@ -1,0 +1,2056 @@
+[
+  {
+    "qid": "t0070_q1",
+    "topic_id": "t0070",
+    "topic_title": "Artificial intelligence",
+    "type": "factoid",
+    "q": {
+      "en": "What does artificial intelligence imitate?",
+      "hi": "कृत्रिम बुद्धिमत्ता किसकी नकल करती है?",
+      "te": "కృత్రిమ మేధస్సు దేనిని అనుకరిస్తుంది?"
+    },
+    "a": {
+      "en": "Human intelligence.",
+      "hi": "मानव बुद्धिमत्ता।",
+      "te": "మానవ మేధస్సు."
+    },
+    "evidence": {
+      "en": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+      "hi": "कृत्रिम बुद्धिमत्ता का प्रयोग करते हुए एक मशीन इंसानों के \"सोचने-समझने\" वाले कामों की नकल करती है।",
+      "te": "సాధారణంగా, \"కృత్రిమ మేధస్సు\"ని మానవులను అనుకరిచే యంత్రాలకు (లేదా కంప్యూటర్లు కు) అనుబంధిస్తారు."
+    },
+    "gold_docs": {
+      "en": "en_0070",
+      "hi": "hi_0070",
+      "te": "te_0070"
+    }
+  },
+  {
+    "qid": "t0070_q2",
+    "topic_id": "t0070",
+    "topic_title": "Artificial intelligence",
+    "type": "descriptive",
+    "q": {
+      "en": "How does an intelligent agent achieve its goals?",
+      "hi": "एक इंटेलिजेंट एजेंट अपने लक्ष्य को कैसे प्राप्त करता है?",
+      "te": "ఇంటెలిజెంట్ ఏజెంట్ తన లక్ష్యాలను ఎలా సాధిస్తుంది?"
+    },
+    "a": {
+      "en": "By perceiving its environment and taking appropriate actions.",
+      "hi": "अपने आसपास के माहौल को देखकर और उचित कार्य करके।",
+      "te": "తన పరిసరాలను గ్రహించి తగిన చర్యలు తీసుకోవడం ద్వారా."
+    },
+    "evidence": {
+      "en": "It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+      "hi": "इंटेलिजेंट एजेंट एक ऐसा सयंत्र है जो अपने आस-पास के माहौल को देखकर, अपने लक्ष्य को हासिल करने की कोशिश करता है।",
+      "te": "ఈ నిర్వచనం ప్రకారం, ఇంటెలిజెంట్ ఏజెంటు అంటే ఏదైనా యంత్రం లేదా పరికరం, అది వున్న వాతావరణాన్ని గ్రహించి, తన లక్ష్యాలను విజయవంతంగా సాధించే అవకాశాన్ని పెంచే చర్యలను తీసుకోగల సామర్ధ్యం కలది."
+    },
+    "gold_docs": {
+      "en": "en_0070",
+      "hi": "hi_0070",
+      "te": "te_0070"
+    }
+  },
+  {
+    "qid": "t0080_q1",
+    "topic_id": "t0080",
+    "topic_title": "Gravity",
+    "type": "factoid",
+    "q": {
+      "en": "Who formulated the law of universal gravitation?",
+      "hi": "सार्वत्रिक गुरुत्वाकर्षण का नियम किसने दिया?",
+      "te": "సార్వత్రిక గురుత్వాకర్షణ సూత్రాన్ని రూపొందించినది ఎవరు?"
+    },
+    "a": {
+      "en": "Isaac Newton.",
+      "hi": "आइज़क न्यूटन।",
+      "te": "ఐజాక్ న్యూటన్."
+    },
+    "evidence": {
+      "en": "However, for most applications, gravity is sufficiently well approximated by Newton's law of universal gravitation, which describes gravity as an attractive force between any two bodies that is proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+      "hi": "गुरुत्वाकर्षण के बारे में पहली बार कोई गणितीय सूत्र देने की कोशिश आइज़क न्यूटन द्वारा की गयी जो आश्चर्यजनक रूप से सही था।",
+      "te": "గురుత్వాకర్షణ అనేది ఒక బలం (ఫోర్స్) గాను, అది కేవలం భూమికే పరిమితం కాదనీ, అది విశ్వవ్యాప్తమనీ మొట్టమొదటి సారిగా గుర్తించి, గణితపరంగా సూత్రీకరించినది ఐజాక్ న్యూటన్."
+    },
+    "gold_docs": {
+      "en": "en_0080",
+      "hi": "hi_0080",
+      "te": "te_0080"
+    }
+  },
+  {
+    "qid": "t0080_q2",
+    "topic_id": "t0080",
+    "topic_title": "Gravity",
+    "type": "descriptive",
+    "q": {
+      "en": "How does gravity affect objects on Earth's surface?",
+      "hi": "पृथ्वी की सतह पर गुरुत्वाकर्षण वस्तुओं को कैसे प्रभावित करता है?",
+      "te": "భూమి ఉపరితలంపై గురుత్వాకర్షణ వస్తువులను ఎలా ప్రభావితం చేస్తుంది?"
+    },
+    "a": {
+      "en": "It gives physical objects weight.",
+      "hi": "यह वस्तुओं को वजन प्रदान करता है।",
+      "te": "ఇది వస్తువులకు బరువును కలిగిస్తుంది."
+    },
+    "evidence": {
+      "en": "In this context, gravity gives weight to physical objects and is essential to understanding the mechanisms that are responsible for surface water waves, lunar tides and substantially contributes to weather patterns.",
+      "hi": "गुरुत्वाकर्षण के कारण त्वरण किसी वस्तु के वजन के लिए भी जिम्मेदार होता है, जो गुरुत्वाकर्षण के कारण वस्तु पर लगाया गया बल है।",
+      "te": "భూమి గురుత్వాకర్షణ వలనే వస్తువులకు (ద్రవ్యరాశికి) \"బరువు\" అనే లక్షణం సంతరిస్తోంది."
+    },
+    "gold_docs": {
+      "en": "en_0080",
+      "hi": "hi_0080",
+      "te": "te_0080"
+    }
+  },
+  {
+    "qid": "t0034_q1",
+    "topic_id": "t0034",
+    "topic_title": "Diwali",
+    "type": "factoid",
+    "q": {
+      "en": "To which city did Lord Rama return after defeating Ravana?",
+      "hi": "रावण को हराने के बाद भगवान राम किस नगर लौटे थे?",
+      "te": "రావణుడిని సంహరించిన తర్వాత శ్రీరాముడు ఏ నగరానికి తిరిగి వచ్చాడు?"
+    },
+    "a": {
+      "en": "Ayodhya.",
+      "hi": "अयोध्या।",
+      "te": "అయోధ్య."
+    },
+    "evidence": {
+      "en": "Diwali is connected to various religious events, deities, and personalities, such as being the day Rama returned to his kingdom in Ayodhya with his wife Sita and his brother Lakshmana after defeating the demon king Ravana.",
+      "hi": "दिपावली का इतिहास रामायण से भी जुड़ा हुआ है, ऐसा माना जाता है कि श्री राम चन्द्र जी ने माता सीता को रावण की कैद से छुड़ाया तथा उनकी अग्नि परीक्षा के उपरान्त, १४ वर्ष का वनवास व्यतीत कर अयोध्या वापस लोटे थे।",
+      "te": "అలాగే లంకలోని రావణుడిని సంహరించి శ్రీరాముడు సతీసమేతంగా అయోధ్యకు తిరిగి వచ్చినపుడు కూడా ప్రజలు ఆనందోత్సవాల మధ్య దీపావళిని జరుపుకున్నారని రామాయణం చెపుతోంది."
+    },
+    "gold_docs": {
+      "en": "en_0034",
+      "hi": "hi_0034",
+      "te": "te_0034"
+    }
+  },
+  {
+    "qid": "t0034_q2",
+    "topic_id": "t0034",
+    "topic_title": "Diwali",
+    "type": "descriptive",
+    "q": {
+      "en": "What does Diwali symbolize?",
+      "hi": "दीपावली किसका प्रतीक है?",
+      "te": "దీపావళి దేనికి ప్రతీకగా జరుపుకుంటారు?"
+    },
+    "a": {
+      "en": "The victory of light over darkness and good over evil.",
+      "hi": "अंधकार पर प्रकाश और बुराई पर अच्छाई की विजय।",
+      "te": "చీకటిపై వెలుగు మరియు చెడుపై మంచి సాధించిన విజయం."
+    },
+    "evidence": {
+      "en": "It is associated with the spiritual victory or triumph of Dharma over Adharma, light over darkness, good over evil, and knowledge over ignorance.",
+      "hi": "आध्यात्मिक रूप से यह 'अन्धकार पर प्रकाश की विजय' को दर्शाता है।",
+      "te": "చీకటిని పారద్రోలుతూ వెలుగులు తెచ్చే పండుగగా, విజయానికి ప్రతీకగా దీపావళి పండుగను జరుపుకుంటారు."
+    },
+    "gold_docs": {
+      "en": "en_0034",
+      "hi": "hi_0034",
+      "te": "te_0034"
+    }
+  },
+  {
+    "qid": "t0088_q1",
+    "topic_id": "t0088",
+    "topic_title": "Chandragupta Maurya",
+    "type": "factoid",
+    "q": {
+      "en": "Who founded the Maurya Empire?",
+      "hi": "मौर्य साम्राज्य की स्थापना किसने की थी?",
+      "te": "మౌర్య సామ్రాజ్యాన్ని స్థాపించినది ఎవరు?"
+    },
+    "a": {
+      "en": "Chandragupta Maurya.",
+      "hi": "चन्द्रगुप्त मौर्य।",
+      "te": "చంద్రగుప్త మౌర్యుడు."
+    },
+    "evidence": {
+      "en": "Chandragupta Maurya (reigned c. 320 BCE – c. 298 BCE) was the founder and the first emperor of the Maurya Empire, based in Magadha (present-day Bihar) in the Indian subcontinent.",
+      "hi": "इन्होंने मौर्य राजवंश की स्थापना की थी।",
+      "te": "చంద్రగుప్త మౌర్యుడు (మౌర్యుడు) (సంస్కృతం: चन्द्रगुप्त मौर्य) మౌర్య సామ్రాజ్య స్థాపకుడు."
+    },
+    "gold_docs": {
+      "en": "en_0088",
+      "hi": "hi_0088",
+      "te": "te_0088"
+    }
+  },
+  {
+    "qid": "t0088_q2",
+    "topic_id": "t0088",
+    "topic_title": "Chandragupta Maurya",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Chandragupta Maurya establish his empire?",
+      "hi": "चन्द्रगुप्त मौर्य ने अपना साम्राज्य कैसे स्थापित किया?",
+      "te": "చంద్రగుప్త మౌర్యుడు తన సామ్రాజ్యాన్ని ఎలా స్థాపించాడు?"
+    },
+    "a": {
+      "en": "With the assistance and guidance of his mentor Chanakya.",
+      "hi": "अपने गुरु चाणक्य की सहायता और मार्गदर्शन से।",
+      "te": "తన ముఖ్యమంత్రి చాణక్యుడి సలహాతో."
+    },
+    "evidence": {
+      "en": "According to the play Mudrarakshasa, Chandragupta was assisted by his mentor Chanakya, who later became his minister.",
+      "hi": "चन्द्रगुप्त ने अपने गुरु चाणक्य (जिसे कौटिल्य और विष्णु गुप्त के नाम से भी जाना जाता है,जो चन्द्र गुप्त के प्रधानमन्त्री भी थे) के साथ, एक नया साम्राज्य बनाया, राज्यचक्र के सिद्धान्तों को लागू किया, एक बड़ी सेना का निर्माण किया और अपने साम्राज्य की सीमाओं का विस्तार करना जारी रखा।",
+      "te": "వివిధ ఇతిహాసాల ఆధారంగా చంద్రగుప్తుడు తన ముఖ్యమంత్రి చాణక్య (కౌటిల్య అని కూడా పిలుస్తారు) సలహాతో ఒక కొత్తసామ్రాజ్యాన్ని సృష్టించి రాజ్యపాలనా నియమాలను సృష్టించాడు."
+    },
+    "gold_docs": {
+      "en": "en_0088",
+      "hi": "hi_0088",
+      "te": "te_0088"
+    }
+  },
+  {
+    "qid": "t0026_q1",
+    "topic_id": "t0026",
+    "topic_title": "Red Fort",
+    "type": "numeric",
+    "q": {
+      "en": "In which year was the Red Fort recognized as a UNESCO World Heritage Site?",
+      "hi": "लाल किले को यूनेस्को विश्व धरोहर स्थल कब घोषित किया गया?",
+      "te": "ఎర్ర కోటకు యునెస్కో ప్రపంచ వారసత్వ ప్రదేశంగా గుర్తింపు ఏ సంవత్సరంలో లభించింది?"
+    },
+    "a": {
+      "en": "2007.",
+      "hi": "2007 में।",
+      "te": "2007లో."
+    },
+    "evidence": {
+      "en": "The Red Fort, as part of the Red Fort Complex, was recognised as a UNESCO World Heritage Site in 2007.",
+      "hi": "2007 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+      "te": "ఎర్ర కోట, ఎర్ర కోట సముదాయంలో భాగంగా, 2007లో యునెస్కో ప్రపంచ వారసత్వ ప్రదేశంగా గుర్తింపు పొందింది."
+    },
+    "gold_docs": {
+      "en": "en_0026",
+      "hi": "hi_0026",
+      "te": "te_0026"
+    }
+  },
+  {
+    "qid": "t0026_q2",
+    "topic_id": "t0026",
+    "topic_title": "Red Fort",
+    "type": "descriptive",
+    "q": {
+      "en": "Why did Emperor Shah Jahan commission the construction of the Red Fort?",
+      "hi": "सम्राट शाहजहाँ ने लाल किले का निर्माण क्यों करवाया?",
+      "te": "చక్రవర్తి షాజహాన్ ఎర్ర కోటను ఎందుకు నిర్మించాడు?"
+    },
+    "a": {
+      "en": "To shift the Mughal capital from Agra to Delhi.",
+      "hi": "मुगल राजधानी को आगरा से दिल्ली स्थानांतरित करने के लिए।",
+      "te": "మొఘల్ రాజధానిని ఆగ్రా నుండి ఢిల్లీకి మార్చడానికి."
+    },
+    "evidence": {
+      "en": "Serving as the main residence of the Mughal emperors, it was commissioned by Emperor Shah Jahan on the 12th of May 1639; the fort was constructed following his decision to shift the Mughal capital from Agra to Delhi.",
+      "hi": "आपको बता दें कि शाहजहां, इस किले को उनके द्वारा बनवाए गए सभी किलों में बेहद आर्कषक और सुंदर बनाना चाहते थे, इसलिए उन्होंने 1638 ईसवी में ही अपनी राजधानी आगरा को दिल्ली शिफ्ट कर लिया था, और फिर तल्लीनता से इस किले के निर्माण में ध्यान देकर इसे भव्य और आर्कषक रुप दिया था।",
+      "te": "చక్రవర్తి షాజహాన్ తన రాజధానిని ఆగ్రా నుండి ఢిల్లీకి మార్చాలని నిర్ణయించుకున్న తర్వాత, 1639 మే 12న ఎర్ర కోట నిర్మాణాన్ని ప్రారంభించాడు."
+    },
+    "gold_docs": {
+      "en": "en_0026",
+      "hi": "hi_0026",
+      "te": "te_0026"
+    }
+  },
+  {
+    "qid": "t0063_q1",
+    "topic_id": "t0063",
+    "topic_title": "Goa",
+    "type": "numeric",
+    "q": {
+      "en": "For approximately how many years did Portugal rule Goa?",
+      "hi": "पुर्तगालियों ने गोवा पर लगभग कितने वर्षों तक शासन किया?",
+      "te": "పోర్చుగీసువారు గోవాను సుమారు ఎన్ని సంవత్సరాలు పాలించారు?"
+    },
+    "a": {
+      "en": "Approximately 451 years.",
+      "hi": "लगभग 450 साल।",
+      "te": "సుమారు 450 సంవత్సరాలు."
+    },
+    "evidence": {
+      "en": "Goa became an overseas territory of the Portuguese Empire and part of what was then known as Portuguese India, remaining under Portuguese rule for approximately 451 years until its annexation by India in December 1961.",
+      "hi": "पुर्तगालियों ने गोवा पर लगभग 450 सालों तक शासन किया और 19 दिसंबर 1961 में यह भारतीय प्रशासन को सौंपा गया।",
+      "te": "450 ఏండ్ల తరువాత, 1961లో భారత ప్రభుత్వం సైనికచర్య ద్వారా గోవాను తన అధీనంలోకి తీసుకొన్నది."
+    },
+    "gold_docs": {
+      "en": "en_0063",
+      "hi": "hi_0063",
+      "te": "te_0063"
+    }
+  },
+  {
+    "qid": "t0063_q2",
+    "topic_id": "t0063",
+    "topic_title": "Goa",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Goa become part of India?",
+      "hi": "गोवा भारतीय प्रशासन के अधीन कैसे आया?",
+      "te": "గోవా భారతదేశంలో ఎలా భాగమైంది?"
+    },
+    "a": {
+      "en": "India annexed Goa in December 1961.",
+      "hi": "19 दिसंबर 1961 को इसे भारतीय प्रशासन को सौंप दिया गया।",
+      "te": "భారత సైనిక చర్య ద్వారా గోవాను తన ఆధీనంలోకి తీసుకుంది."
+    },
+    "evidence": {
+      "en": "Goa became an overseas territory of the Portuguese Empire and part of what was then known as Portuguese India, remaining under Portuguese rule for approximately 451 years until its annexation by India in December 1961.",
+      "hi": "पुर्तगालियों ने गोवा पर लगभग 450 सालों तक शासन किया और 19 दिसंबर 1961 में यह भारतीय प्रशासन को सौंपा गया।",
+      "te": "450 ఏండ్ల తరువాత, 1961లో భారత ప్రభుత్వం సైనికచర్య ద్వారా గోవాను తన అధీనంలోకి తీసుకొన్నది."
+    },
+    "gold_docs": {
+      "en": "en_0063",
+      "hi": "hi_0063",
+      "te": "te_0063"
+    }
+  },
+  {
+    "qid": "t0041_q1",
+    "topic_id": "t0041",
+    "topic_title": "Yoga",
+    "type": "factoid",
+    "q": {
+      "en": "Who is associated with the Yoga Sutras?",
+      "hi": "योगसूत्रों के रचयिता के रूप में किसका नाम जुड़ा है?",
+      "te": "యోగసూత్రాలతో సంబంధం ఉన్న వ్యక్తి ఎవరు?"
+    },
+    "a": {
+      "en": "Patanjali",
+      "hi": "पतंजलि",
+      "te": "పతంజలి"
+    },
+    "evidence": {
+      "en": "The Yoga Sutras of Patanjali, the classical text on Hindu yoga, samkhya-based but influenced by Buddhism, dates to the early centuries of the Common Era.",
+      "hi": "पतञ्जलि का योगसूत्र योग का सबसे पूर्ण ग्रन्थ है।",
+      "te": "హిందూ ఆధ్యాత్మిక సంప్రదాయంలో భాగమైన యోగాన్ని శాస్త్రీయంగా క్రోడీకరించిన ఆద్యుడు పతంజలి."
+    },
+    "gold_docs": {
+      "en": "en_0041",
+      "hi": "hi_0041",
+      "te": "te_0041"
+    }
+  },
+  {
+    "qid": "t0041_q2",
+    "topic_id": "t0041",
+    "topic_title": "Yoga",
+    "type": "descriptive",
+    "q": {
+      "en": "How is yoga described as a practice?",
+      "hi": "योग को किस प्रकार की प्रक्रिया के रूप में वर्णित किया गया है?",
+      "te": "యోగాన్ని ఎలాంటి సాధనగా వర్ణించారు?"
+    },
+    "a": {
+      "en": "It is a spiritual practice involving physical and mental disciplines.",
+      "hi": "यह शारीरिक और मानसिक साधनाओं से जुड़ी एक आध्यात्मिक प्रक्रिया है।",
+      "te": "ఇది శారీరక మరియు మానసిక సాధనలతో కూడిన ఆధ్యాత్మిక ప్రక్రియ."
+    },
+    "evidence": {
+      "en": "Yoga (UK: , US: ; Sanskrit: योग 'yoga' [joːɡɐ] ; lit. 'yoke' or 'union') is a group of physical, mental, and spiritual practices or disciplines that originated with its own philosophy in ancient India, aimed at controlling body and mind to attain liberation (moksha), as practiced in the Hindu, Jain, and Buddhist traditions.",
+      "hi": "योग (संस्कृत: योगः) प्राचीन भारतीय ऋषिमुनियों और तत्त्ववेत्ताओं द्वारा प्रतिपादित एक विशिष्ट आध्यात्मिक प्रक्रिया है।",
+      "te": "యోగా (సంస్కృతం: योगः) అంటే వ్యాయామ సాధనల సమాహారాల ఆధ్యాత్మిక రూపం."
+    },
+    "gold_docs": {
+      "en": "en_0041",
+      "hi": "hi_0041",
+      "te": "te_0041"
+    }
+  },
+  {
+    "qid": "t0021_q1",
+    "topic_id": "t0021",
+    "topic_title": "Chandrayaan-3",
+    "type": "numeric",
+    "q": {
+      "en": "On what date was Chandrayaan-3 launched?",
+      "hi": "चंद्रयान-3 का प्रक्षेपण किस तारीख को हुआ था?",
+      "te": "చంద్రయాన్-3 ఎప్పుడు ప్రయోగించబడింది?"
+    },
+    "a": {
+      "en": "14 July 2023",
+      "hi": "14 जुलाई 2023",
+      "te": "14 జూలై 2023"
+    },
+    "evidence": {
+      "en": "Chandrayaan-3 was launched on 14 July 2023, at 14:35 IST from Satish Dhawan Space Centre (SDSC) in Sriharikota, Andhra Pradesh.",
+      "hi": "चंद्रयान-3 का प्रक्षेपण सतीश धवन अंतरिक्ष केंद्र (शार), श्रीहरिकोटा से 14 जुलाई, 2023 शुक्रवार को भारतीय समय अनुसार दोपहर 2:35 बजे हुआ था।",
+      "te": "చంద్రయాన్ 2023 ప్రయోగం 3 జూలై 14 న మధ్యాహ్నం 2:35 గంటలకు జరిగింది."
+    },
+    "gold_docs": {
+      "en": "en_0021",
+      "hi": "hi_0021",
+      "te": "te_0021"
+    }
+  },
+  {
+    "qid": "t0021_q2",
+    "topic_id": "t0021",
+    "topic_title": "Chandrayaan-3",
+    "type": "descriptive",
+    "q": {
+      "en": "Why was Chandrayaan-3 developed after Chandrayaan-2?",
+      "hi": "चंद्रयान-2 के बाद चंद्रयान-3 को क्यों विकसित किया गया?",
+      "te": "చంద్రయాన్-2 తరువాత చంద్రయాన్-3ను ఎందుకు అభివృద్ధి చేశారు?"
+    },
+    "a": {
+      "en": "To make another attempt at achieving a successful soft landing on the Moon.",
+      "hi": "चंद्रमा पर सफल सॉफ्ट लैंडिंग का दोबारा प्रयास करने के लिए।",
+      "te": "చంద్రునిపై విజయవంతమైన సాఫ్ట్ ల్యాండింగ్‌ను మరోసారి ప్రయత్నించడానికి."
+    },
+    "evidence": {
+      "en": "The mission consists of Vikram, a lunar lander, and Pragyan, a lunar rover, as replacements for the equivalents on Chandrayaan-2, which had crashed on landing in 2019.",
+      "hi": "यह मिशन चंद्रयान-2 की अगली कड़ी है, क्योंकि पिछला मिशन सफलतापूर्वक चंद्रमा की कक्षा में प्रवेश करने के बाद अंतिम समय में मार्गदर्शक सॉफ्टवेयर में गड़बड़ी के कारण उतरने की नियंत्रित प्रकिया में विफल हो गया था, सॉफ्ट लैंडिंग का पुनः सफल प्रयास करने हेतु इस नए चंद्र परियोजना को प्रस्तावित किया गया था।",
+      "te": "చంద్రయాన్-2 ప్రయోగంలో చంద్రుని కక్ష్య లోకి విజయవంతంగా ప్రవేశించాక, ప్రయోగాంతంలో సాఫ్ట్‌వేరు లోపం కారణంగా ల్యాండరు మృదువుగా దిగక వైఫల్యం చెందింది."
+    },
+    "gold_docs": {
+      "en": "en_0021",
+      "hi": "hi_0021",
+      "te": "te_0021"
+    }
+  },
+  {
+    "qid": "t0089_q1",
+    "topic_id": "t0089",
+    "topic_title": "Akbar",
+    "type": "numeric",
+    "q": {
+      "en": "On what date was Akbar born?",
+      "hi": "अकबर का जन्म किस तारीख को हुआ था?",
+      "te": "అక్బర్ ఏ తేదీన జన్మించాడు?"
+    },
+    "a": {
+      "en": "15 October 1542",
+      "hi": "15 अक्टूबर 1542",
+      "te": "15 అక్టోబర్ 1542"
+    },
+    "evidence": {
+      "en": "Jalal ud-din Muhammad Akbar was born to them the next year on 15 October 1542 (the fifth day of Rajab, 949 AH) at the Rajput Fortress of Amarkot in Rajputana (in modern-day Sindh), where his parents had been given refuge by the local Hindu ruler Rana Prasad.",
+      "hi": "अकबर (जलाल-उद-दीन मुहम्मद अकबर, 15 अक्टूबर 1542 – 27 अक्टूबर 1605), जिन्हें अकबर महान के नाम से भी जाना जाता है, तीसरे मुग़ल सम्राट थे, जिन्होंने 1556 से 1605 तक शासन किया।",
+      "te": "జలాలుద్దీన్ ముహమ్మద్ అక్బర్ ('అక్బర్ ద టెరరస్ట్  గా కూడా ప్రసిద్దుడు) (జననం-1542 అక్టోబరు 15:మరణం- 1605 అక్టోబర్ 27)."
+    },
+    "gold_docs": {
+      "en": "en_0089",
+      "hi": "hi_0089",
+      "te": "te_0089"
+    }
+  },
+  {
+    "qid": "t0089_q2",
+    "topic_id": "t0089",
+    "topic_title": "Akbar",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Akbar strengthen his rule over the Mughal Empire?",
+      "hi": "अकबर ने मुग़ल साम्राज्य पर अपना शासन कैसे मजबूत किया?",
+      "te": "అక్బర్ మొఘల్ సామ్రాజ్యంలో తన పాలనను ఎలా బలోపేతం చేసుకున్నాడు?"
+    },
+    "a": {
+      "en": "Through diplomacy, marriage alliances, and cooperation with Rajput rulers.",
+      "hi": "कूटनीति, वैवाहिक गठबंधनों और राजपूत शासकों को शासन में शामिल करके।",
+      "te": "రాజపుత్రులతో దౌత్య సంబంధాలు మరియు వివాహ బంధాల ద్వారా."
+    },
+    "evidence": {
+      "en": "To unify the vast Mughal state, Akbar established a centralised system of administration and adopted a policy of conciliating conquered rulers through marriage and diplomacy.",
+      "hi": "सैन्य विस्तार के अलावा, अकबर ने राजपूत शासकों को नियुक्तियों और वैवाहिक गठबंधनों के माध्यम से मुग़ल दरबार में शामिल करके मुग़ल शासन को भी सुदृढ़ किया।",
+      "te": "శక్తివంతమైన రాజపుత్ర కులం వారితో రాయబారాలు నడపటం ద్వారా, రాజపుత్ర యువరాణులను తన సంస్థానానికి రాణులుగా తీసుకురావటం ద్వారా చక్రవర్తిగా తన పాలనను స్థిరపరుచుకున్నాడు."
+    },
+    "gold_docs": {
+      "en": "en_0089",
+      "hi": "hi_0089",
+      "te": "te_0089"
+    }
+  },
+  {
+    "qid": "t0074_q1",
+    "topic_id": "t0074",
+    "topic_title": "Diabetes",
+    "type": "factoid",
+    "q": {
+      "en": "Which hormone is insufficiently produced in the pancreas in diabetes?",
+      "hi": "मधुमेह में अग्न्याशय द्वारा किस हार्मोन का पर्याप्त उत्पादन नहीं होता है?",
+      "te": "మధుమేహంలో క్లోమ గ్రంథి తగినంతగా ఉత్పత్తి చేయలేని హార్మోన్ ఏది?"
+    },
+    "a": {
+      "en": "Insulin.",
+      "hi": "इंसुलिन।",
+      "te": "ఇన్సులిన్."
+    },
+    "evidence": {
+      "en": "Diabetes tends to progress in severity, and is due to either a reduced production of the hormone insulin by the pancreas or unresponsiveness of bodily cells to insulin's effects.",
+      "hi": "मधुमेह के कारण है या तो अग्न्याशय  पर्याप्त इंसुलिन का उत्पादन नहीं करता या शरीर की कोशिकायें इंसुलिन को ठीक से जवाब नहीं करती।",
+      "te": "అయినా, అన్ని రకాల మధుమేహాలకు మూల కారణం క్లోమ గ్రంధిలోని బీటా కణాలు పెరిగిన గ్లూకోస్ స్థాయిని అరికట్టడానికి సరిపడినంత ఇన్సులిన్‌ను ఉత్పత్తి చేయలేకపోవడమే ."
+    },
+    "gold_docs": {
+      "en": "en_0074",
+      "hi": "hi_0074",
+      "te": "te_0074"
+    }
+  },
+  {
+    "qid": "t0074_q2",
+    "topic_id": "t0074",
+    "topic_title": "Diabetes",
+    "type": "descriptive",
+    "q": {
+      "en": "How does type 2 diabetes develop?",
+      "hi": "टाइप 2 मधुमेह कैसे विकसित होता है?",
+      "te": "టైప్ 2 మధుమేహం ఎలా అభివృద్ధి చెందుతుంది?"
+    },
+    "a": {
+      "en": "It develops when the body becomes resistant to insulin, preventing glucose from being absorbed by cells.",
+      "hi": "यह इंसुलिन प्रतिरोध के कारण विकसित होता है, जिसमें कोशिकाएँ इंसुलिन के प्रति ठीक से प्रतिक्रिया नहीं करतीं।",
+      "te": "ఇన్సులిన్ నిరోధకత ఏర్పడటం వల్ల ఇది అభివృద్ధి చెందుతుంది."
+    },
+    "evidence": {
+      "en": "Type 2 diabetes occurs when the body becomes resistant to insulin and thus glucose remains in the bloodstream instead of being absorbed by the cells.",
+      "hi": "टाइप 2 डीएम इंसुलिन प्रतिरोध से शुरू होता है, एक हालत जिसमें कोशिका इंसुलिन को ठीक से जवाब देने में विफल होती है।",
+      "te": "రెండవ రకం డయాబెటిస్‌లో ఇన్సులిన్ నిరోధకత వస్తుంది."
+    },
+    "gold_docs": {
+      "en": "en_0074",
+      "hi": "hi_0074",
+      "te": "te_0074"
+    }
+  },
+  {
+    "qid": "t0009_q1",
+    "topic_id": "t0009",
+    "topic_title": "Vijayanagara Empire",
+    "type": "numeric",
+    "q": {
+      "en": "In which year was the Vijayanagara Empire established?",
+      "hi": "विजयनगर साम्राज्य की स्थापना किस वर्ष हुई थी?",
+      "te": "విజయనగర సామ్రాజ్యం ఏ సంవత్సరంలో స్థాపించబడింది?"
+    },
+    "a": {
+      "en": "1336.",
+      "hi": "1336 में।",
+      "te": "1336లో."
+    },
+    "evidence": {
+      "en": "It was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty.",
+      "hi": "यह 1336 में संगमा  राजवंश के दो भाई हरिहर राय और बुक्का राय, द्वारा स्थापित किया गया था।",
+      "te": "దీనిని 1336 లో సంగమ రాజవంశానికి చెందిన మొదటి హరిహర రాయుడు, సోదరుడు మొదటి బుక్క రాయుడు స్థాపించారు."
+    },
+    "gold_docs": {
+      "en": "en_0009",
+      "hi": "hi_0009",
+      "te": "te_0009"
+    }
+  },
+  {
+    "qid": "t0009_q2",
+    "topic_id": "t0009",
+    "topic_title": "Vijayanagara Empire",
+    "type": "descriptive",
+    "q": {
+      "en": "How did the Battle of Talikota affect the Vijayanagara Empire?",
+      "hi": "तालीकोटा के युद्ध ने विजयनगर साम्राज्य को कैसे प्रभावित किया?",
+      "te": "తళ్ళికోట యుద్ధం విజయనగర సామ్రాజ్యాన్ని ఎలా ప్రభావితం చేసింది?"
+    },
+    "a": {
+      "en": "The defeat weakened the empire's central authority and reduced its power.",
+      "hi": "इस पराजय से साम्राज्य की केंद्रीय सत्ता कमजोर हो गई।",
+      "te": "ఈ ఓటమి తరువాత సామ్రాజ్య శక్తి క్షీణించింది."
+    },
+    "evidence": {
+      "en": "The empire survived until 1646, though its central authority diminished sharply following its defeat by allied Deccan Sultanates at the Battle of Talikota in 1565.",
+      "hi": "लगभग सवा दो सौ वर्ष के उत्कर्ष के बाद सन 1565 में इस राज्य की भारी पराजय हुई और राजधानी विजयनगर को जला दिया गया।",
+      "te": "ఇది 1646 వరకు కొనసాగినప్పటికీ 1565 లో తళ్ళికోట యుద్ధంలో దక్కను సుల్తానేట్ల సంయుక్త సైన్యాలుతో జరిగిన పోరాటంలో ఓటమి తరువాత దాని శక్తి క్షీణించింది."
+    },
+    "gold_docs": {
+      "en": "en_0009",
+      "hi": "hi_0009",
+      "te": "te_0009"
+    }
+  },
+  {
+    "qid": "t0090_q1",
+    "topic_id": "t0090",
+    "topic_title": "Shivaji",
+    "type": "numeric",
+    "q": {
+      "en": "In which year was Shivaji crowned as Chhatrapati?",
+      "hi": "शिवाजी का छत्रपति के रूप में राज्याभिषेक किस वर्ष हुआ था?",
+      "te": "శివాజీకి ఛత్రపతిగా పట్టాభిషేకం జరిగిన సంవత్సరం ఏది?"
+    },
+    "a": {
+      "en": "1674.",
+      "hi": "1674 में।",
+      "te": "1674లో."
+    },
+    "evidence": {
+      "en": "In 1674, he was formally crowned the Chhatrapati of his realm at Raigad Fort.",
+      "hi": "सन् १६७४ में रायगढ़ में उनका राज्याभिषेक हुआ और वह \"छत्रपति\" बने।",
+      "te": "తెలుగు సంవత్సరం, 1674 సంవత్సరం, హిందూ నెల జ్యేష్ఠ శుద్ధ త్రయోదశి నాడు ఛత్రపతి శివాజీ పట్టాభిషేక వార్షికోత్సవం జరిగిన సందర్భంగా హిందూ సామ్రాజ్య దివాస్ జరుపుకుంటారు."
+    },
+    "gold_docs": {
+      "en": "en_0090",
+      "hi": "hi_0090",
+      "te": "te_0090"
+    }
+  },
+  {
+    "qid": "t0016_q1",
+    "topic_id": "t0016",
+    "topic_title": "Constitution of India",
+    "type": "numeric",
+    "q": {
+      "en": "On what date was the Constitution of India adopted?",
+      "hi": "भारत का संविधान किस तारीख को अपनाया गया था?",
+      "te": "భారత రాజ్యాంగాన్ని ఏ తేదీన ఆమోదించారు?"
+    },
+    "a": {
+      "en": "26 November 1949.",
+      "hi": "26 नवंबर 1949 को।",
+      "te": "1949 నవంబర్ 26న."
+    },
+    "evidence": {
+      "en": "The Constituent Assembly of India adopted the constitution on 26 November 1949 and became effective on 26 January 1950.",
+      "hi": "भारत का संविधान, भारत का सर्वोच्च विधान है जो संविधान सभा द्वारा 26 नवम्बर 1949 को पारित हुआ तथा 26 जनवरी 1950 से प्रभावी हुआ।",
+      "te": "భారత రాజ్యాంగాన్ని 1949 నవంబర్ 26న సభలో ఆమోదించారు."
+    },
+    "gold_docs": {
+      "en": "en_0016",
+      "hi": "hi_0016",
+      "te": "te_0016"
+    }
+  },
+  {
+    "qid": "t0016_q2",
+    "topic_id": "t0016",
+    "topic_title": "Constitution of India",
+    "type": "descriptive",
+    "q": {
+      "en": "How is 26 January celebrated in India?",
+      "hi": "भारत में 26 जनवरी को किस रूप में मनाया जाता है?",
+      "te": "భారతదేశంలో జనవరి 26వ తేదీని ఎలా జరుపుకుంటారు?"
+    },
+    "a": {
+      "en": "It is celebrated as Republic Day.",
+      "hi": "इसे गणतंत्र दिवस के रूप में मनाया जाता है।",
+      "te": "దీనిని గణతంత్ర దినోత్సవంగా జరుపుకుంటారు."
+    },
+    "evidence": {
+      "en": "India celebrates its constitution on 26 January as Republic Day.",
+      "hi": "इसी दिन की याद में भारत में हर वर्ष 26 जनवरी को गणतंत्र दिवस के रूप में मनाते हैं।",
+      "te": "ప్రతి సంవత్సరం ఆ రోజును గణతంత్ర దినంగా జరుపుకుంటారు."
+    },
+    "gold_docs": {
+      "en": "en_0016",
+      "hi": "hi_0016",
+      "te": "te_0016"
+    }
+  },
+  {
+    "qid": "t0032_q1",
+    "topic_id": "t0032",
+    "topic_title": "Western Ghats",
+    "type": "factoid",
+    "q": {
+      "en": "What is another name for the Western Ghats?",
+      "hi": "पश्चिमी घाट को दूसरे किस नाम से जाना जाता है?",
+      "te": "పడమటి కనుమలను మరో ఏ పేరుతో పిలుస్తారు?"
+    },
+    "a": {
+      "en": "Sahyadri.",
+      "hi": "सह्याद्रि।",
+      "te": "సహ్యాద్రి పర్వతశ్రేణులు."
+    },
+    "evidence": {
+      "en": "The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India.",
+      "hi": "भारत के पश्चिमी तट पर स्थित पर्वत श्रृंखला को पश्चिमी घाट या सह्याद्रि कहते हैं।",
+      "te": "వీటినే సహ్యాద్రి పర్వతశ్రేణులు అని కూడా పిలుస్తారు."
+    },
+    "gold_docs": {
+      "en": "en_0032",
+      "hi": "hi_0032",
+      "te": "te_0032"
+    }
+  },
+  {
+    "qid": "t0032_q2",
+    "topic_id": "t0032",
+    "topic_title": "Western Ghats",
+    "type": "numeric",
+    "q": {
+      "en": "What is the approximate length of the Western Ghats?",
+      "hi": "पश्चिमी घाट की अनुमानित लंबाई कितनी है?",
+      "te": "పడమటి కనుమల సుమారు పొడవు ఎంత?"
+    },
+    "a": {
+      "en": "1,600 kilometres.",
+      "hi": "1,600 किलोमीटर।",
+      "te": "సుమారు 1,600 కిలోమీటర్లు."
+    },
+    "evidence": {
+      "en": "The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India.",
+      "hi": "दक्‍कनी पठार के पश्चिमी किनारे के साथ-साथ यह पर्वतीय श्रृंखला उत्‍तर से दक्षिण की तरफ 1600 किलोमीटर लम्‍बी है।",
+      "te": "మహారాష్ట్ర, గోవా, కర్ణాటక, కేరళ, తమిళనాడు రాష్ట్రాల గుండా సుమారు 1,600 కి.మీ. పొడవున విస్తరించి ఉన్నాయి."
+    },
+    "gold_docs": {
+      "en": "en_0032",
+      "hi": "hi_0032",
+      "te": "te_0032"
+    }
+  },
+  {
+    "qid": "t0032_q3",
+    "topic_id": "t0032",
+    "topic_title": "Western Ghats",
+    "type": "descriptive",
+    "q": {
+      "en": "How was the Western Ghats region recognized by UNESCO?",
+      "hi": "यूनेस्को ने पश्चिमी घाट क्षेत्र को किस प्रकार मान्यता दी?",
+      "te": "యునెస్కో పడమటి కనుమల ప్రాంతానికి ఏ విధమైన గుర్తింపును ఇచ్చింది?"
+    },
+    "a": {
+      "en": "It was declared a UNESCO World Heritage Site in 2012.",
+      "hi": "वर्ष 2012 में इसके 39 स्थानों को विश्व धरोहर स्थल घोषित किया गया।",
+      "te": "2012లో ఈ ప్రాంతంలోని 39 ప్రదేశాలను ప్రపంచ వారసత్వ ప్రదేశాలుగా గుర్తించారు."
+    },
+    "evidence": {
+      "en": "The region was declared a UNESCO World Heritage Site in 2012.",
+      "hi": "वर्ष 2012 में यूनेस्को ने पश्चिमी घाट क्षेत्र के 39 स्‍थानों को विश्व धरोहर स्‍थल घोषित किया है।",
+      "te": "జాతీయ ఉద్యానవనాలు, వన్యప్రాణుల అభయారణ్యాలు, రిజర్వ్ అడవులతో సహా పడమటి కనుమలలో మొత్తం ముప్పై తొమ్మిది ప్రాంతాలను 2012 లో ప్రపంచ వారసత్వ ప్రదేశాలుగా గుర్తించారు."
+    },
+    "gold_docs": {
+      "en": "en_0032",
+      "hi": "hi_0032",
+      "te": "te_0032"
+    }
+  },
+  {
+    "qid": "t0047_q1",
+    "topic_id": "t0047",
+    "topic_title": "Biryani",
+    "type": "factoid",
+    "q": {
+      "en": "Which language does the word 'biryani' originate from?",
+      "hi": "बिरयानी शब्द की उत्पत्ति किस भाषा से हुई है?",
+      "te": "బిర్యాని అనే పదం ఏ భాష నుండి వచ్చింది?"
+    },
+    "a": {
+      "en": "Persian.",
+      "hi": "फ़ारसी।",
+      "te": "పర్షియా భాష."
+    },
+    "evidence": {
+      "en": "The word biryani (Hindi: बिरयानी, Urdu: بریانی) is derived from biryan or beriyan (Persian: بریان), which means \"to fry\" or \"to roast\", said by Merriam-Webster probably to be related to Sanskrit: भृज्जति bhṛjjati, with the same meaning.",
+      "hi": "बिरयानी शब्द मूल रूप से फ़ारसी भाषा से लिया गया है जो माध्यमिक काल मे भारत के विभिन्न भागों मे मध्य एशिया से आए हुए मुगल, अफ़ग़ान ओरब तुर्क शासकों के दरबार की अधिकारिक भाषा थी।",
+      "te": "బిర్యాని అనే పదం పర్షియా పదమైన beryā (n) (بریان) నుండి వచ్చింది."
+    },
+    "gold_docs": {
+      "en": "en_0047",
+      "hi": "hi_0047",
+      "te": "te_0047"
+    }
+  },
+  {
+    "qid": "t0047_q2",
+    "topic_id": "t0047",
+    "topic_title": "Biryani",
+    "type": "descriptive",
+    "q": {
+      "en": "What does the Persian word from which 'biryani' originated mean?",
+      "hi": "बिरयानी शब्द जिस फ़ारसी शब्द से निकला है, उसका क्या अर्थ है?",
+      "te": "బిర్యాని పదం ఉద్భవించిన పర్షియా పదానికి అర్థం ఏమిటి?"
+    },
+    "a": {
+      "en": "It means to fry or roast.",
+      "hi": "इसका अर्थ भूनना या सेंकना है।",
+      "te": "దీని అర్థం వేయించడం లేదా వేపుడు."
+    },
+    "evidence": {
+      "en": "The word biryani (Hindi: बिरयानी, Urdu: بریانی) is derived from biryan or beriyan (Persian: بریان), which means \"to fry\" or \"to roast\", said by Merriam-Webster probably to be related to Sanskrit: भृज्जति bhṛjjati, with the same meaning.",
+      "hi": "एक दूसरे विचार के अनुसार इसका नामकरण फ़ारसी शब्द \"बिरयन\" अथवा \"बेरियँ\" से हुआ है जिसका अर्थ होता है भुनना अथवा सेकना.",
+      "te": "దీని అర్థం \"వేయించిన\" (లేదా) \"వేపుడు\"."
+    },
+    "gold_docs": {
+      "en": "en_0047",
+      "hi": "hi_0047",
+      "te": "te_0047"
+    }
+  },
+  {
+    "qid": "t0082_q1",
+    "topic_id": "t0082",
+    "topic_title": "Mathematics",
+    "type": "descriptive",
+    "q": {
+      "en": "How is mathematics useful in different fields?",
+      "hi": "गणित विभिन्न क्षेत्रों में किस प्रकार उपयोगी है?",
+      "te": "వివిధ రంగాలలో గణితం ఏ విధంగా ఉపయోగపడుతుంది?"
+    },
+    "a": {
+      "en": "Mathematics is used in science, engineering, technology, economics, and everyday life.",
+      "hi": "गणित विज्ञान, प्रौद्योगिकी और दैनिक जीवन में उपयोगी है।",
+      "te": "గణితం ప్రకృతి శాస్త్రాలు, ఇంజనీరింగ్, వైద్యం, ఆర్థిక శాస్త్రం మరియు ఇతర రంగాలలో ఉపయోగపడుతుంది."
+    },
+    "evidence": {
+      "en": "Mathematics is widely used to model and solve problems in science, engineering, technology, economics, and everyday life.",
+      "hi": "गणित, विज्ञान और प्रौद्योगिकी का एक महत्वपूर्ण उपकरण है।",
+      "te": "గణిత శాస్త్రం అనేక రంగాలలో ముఖ్యమైనది."
+    },
+    "gold_docs": {
+      "en": "en_0082",
+      "hi": "hi_0082",
+      "te": "te_0082"
+    }
+  },
+  {
+    "qid": "t0050_q1",
+    "topic_id": "t0050",
+    "topic_title": "Hindi",
+    "type": "factoid",
+    "q": {
+      "en": "Which language family does Hindi belong to?",
+      "hi": "हिन्दी किस भाषा परिवार से संबंधित है?",
+      "te": "హిందీ ఏ భాషా కుటుంబానికి చెందినది?"
+    },
+    "a": {
+      "en": "Indo-European language family.",
+      "hi": "यूरोपीय भाषा-परिवार।",
+      "te": "ఇండో-యూరోపియన్ భాషా కుటుంబం."
+    },
+    "evidence": {
+      "en": "Modern Standard Hindi (Hindi: आधुनिक मानक हिन्दी, romanised: Ādhunik Mānak Hindī), commonly referred to as Hindi, is an Indo-Aryan language of the Indo-European language family, written in the Devanagari script.",
+      "hi": "हिन्दी, यूरोपीय भाषा-परिवार के अंदर आती है।",
+      "te": "ఇండో-ఆర్యన్ ఉప కుటుంబానికి చెందిన ఇండో-యూరోపియన్ భాష."
+    },
+    "gold_docs": {
+      "en": "en_0050",
+      "hi": "hi_0050",
+      "te": "te_0050"
+    }
+  },
+  {
+    "qid": "t0050_q2",
+    "topic_id": "t0050",
+    "topic_title": "Hindi",
+    "type": "factoid",
+    "q": {
+      "en": "What is the official language status of Hindi in India's central government?",
+      "hi": "भारत की केंद्र सरकार में हिन्दी को क्या दर्जा प्राप्त है?",
+      "te": "భారత కేంద్ర ప్రభుత్వంలో హిందీకి ఉన్న హోదా ఏమిటి?"
+    },
+    "a": {
+      "en": "An official language.",
+      "hi": "राजभाषा।",
+      "te": "రెండు అధికార భాషల్లో ఒకటి."
+    },
+    "evidence": {
+      "en": "It is an official language of India and, alongside English, serves as a lingua franca across much of North, Central, East, Western, and Northeast India, with South India being the main exception.",
+      "hi": "आधुनिक मानक हिन्दी, जिसे सामान्यतः हिन्दी या हिंदी कहा जाता है, विश्व की एक प्रमुख भाषा और भारत की राजभाषा है।",
+      "te": "కేంద్ర ప్రభుత్వ రెండు అధికార భాషల్లో హిందీ ఒకటి."
+    },
+    "gold_docs": {
+      "en": "en_0050",
+      "hi": "hi_0050",
+      "te": "te_0050"
+    }
+  },
+  {
+    "qid": "t0078_q1",
+    "topic_id": "t0078",
+    "topic_title": "Water cycle",
+    "type": "factoid",
+    "q": {
+      "en": "What process changes liquid water into water vapor?",
+      "hi": "जल को वाष्प में बदलने की प्रक्रिया क्या कहलाती है?",
+      "te": "నీటిని నీటి ఆవిరిగా మార్చే ప్రక్రియను ఏమంటారు?"
+    },
+    "a": {
+      "en": "Evaporation.",
+      "hi": "वाष्पन।",
+      "te": "బాష్పీభవనం."
+    },
+    "evidence": {
+      "en": "The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow.",
+      "hi": "यह पृथ्वी के सम्पूर्ण पर्यावरण रुपी पारिस्थितिक तंत्र में एक भूजैवरसायन चक्र का उदाहरण है।",
+      "te": "నీరు నీటి ఆవిరిగా మారే ప్రక్రియను బాష్పీభవనమంటారు."
+    },
+    "gold_docs": {
+      "en": "en_0078",
+      "hi": "hi_0078",
+      "te": "te_0078"
+    }
+  },
+  {
+    "qid": "t0078_q2",
+    "topic_id": "t0078",
+    "topic_title": "Water cycle",
+    "type": "descriptive",
+    "q": {
+      "en": "How does water move through the water cycle?",
+      "hi": "जल चक्र में पानी किस प्रकार एक स्थान से दूसरे स्थान तक पहुँचता है?",
+      "te": "జలచక్రంలో నీరు ఏ విధంగా ఒక రూపం నుండి మరొక రూపంలోకి మారుతుంది?"
+    },
+    "a": {
+      "en": "Water evaporates into vapor, condenses into clouds, and returns to the Earth as precipitation.",
+      "hi": "पानी वाष्प बनकर वायुमण्डल में जाता है, संघनित होकर बादल बनता है और वर्षा के रूप में धरती पर लौटता है।",
+      "te": "నీరు బాష్పీభవనం చెంది ఆవిరిగా మారి, మేఘాలుగా రూపొందిన తరువాత సాంద్రీకరణం ద్వారా వర్షంగా కురుస్తుంది."
+    },
+    "evidence": {
+      "en": "The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow.",
+      "hi": "इसके मुख्य चक्र में सर्वाधिक उपयोग में लाए जाने वाला जल रूप - पानी (द्रव) है जो वाष्प बनकर वायुमण्डल में जाता है फिर संघनित होकर बादल बनता है और फिर बादल बनकर ठोस (हिमपात) या द्रव रूप में वर्षा के रूप में बरसता है।",
+      "te": "నీరు బాష్పీభవనం చెంది నీటి ఆవిరిగా మారటం, నీటి ఆవిరి మేఘాలుగా రూపొందటం, మేఘాలు తిరిగి సాంద్రీకరణం ద్వారా వర్షంగా కురవటం ఒకదాని వెంట ఒకటి జరుగుతూ ఉంటాయి."
+    },
+    "gold_docs": {
+      "en": "en_0078",
+      "hi": "hi_0078",
+      "te": "te_0078"
+    }
+  },
+  {
+    "qid": "t0001_q1",
+    "topic_id": "t0001",
+    "topic_title": "Andhra Pradesh",
+    "type": "factoid",
+    "q": {
+      "en": "Where is Andhra Pradesh located in India?",
+      "hi": "आंध्र प्रदेश भारत के किस तट पर स्थित है?",
+      "te": "ఆంధ్రప్రదేశ్ భారతదేశంలోని ఏ తీర ప్రాంతంలో ఉంది?"
+    },
+    "a": {
+      "en": "On the southeastern coast of India.",
+      "hi": "भारत के दक्षिण-पूर्वी तट पर।",
+      "te": "భారతదేశంలోని ఆగ్నేయ తీర ప్రాంతంలో."
+    },
+    "evidence": {
+      "en": "Andhra Pradesh is a state on the east coast of southern India.",
+      "hi": "आंध्र प्रदेश (तेलुगू: ఆంధ్ర ప్రదేశ్, अंग्रेज़ी: Andhra Pradesh) भारत के दक्षिण-पूर्वी तट पर स्थित राज्य है।",
+      "te": "ఆంధ్రప్రదేశ్ భారతదేశంలోని ఆగ్నేయ తీర ప్రాంతంలోని ఒక రాష్ట్రం."
+    },
+    "gold_docs": {
+      "en": "en_0001",
+      "hi": "hi_0001",
+      "te": "te_0001"
+    }
+  },
+  {
+    "qid": "t0001_q2",
+    "topic_id": "t0001",
+    "topic_title": "Andhra Pradesh",
+    "type": "descriptive",
+    "q": {
+      "en": "How are the Andhras connected to the Aitareya Brahmana?",
+      "hi": "आन्ध्रों का ऐतरेय ब्राह्मण से क्या संबंध है?",
+      "te": "ఐతరేయ బ్రాహ్మణంతో ఆంధ్రులకు ఉన్న సంబంధం ఏమిటి?"
+    },
+    "a": {
+      "en": "The Andhras are mentioned in the Aitareya Brahmana.",
+      "hi": "ऐतरेय ब्राह्मण में आन्ध्र शासन का उल्लेख किया गया है।",
+      "te": "ఐతరేయ బ్రాహ్మణంలో ఆంధ్రుల ప్రస్తావన ఉంది."
+    },
+    "evidence": {
+      "en": "The Andhras are mentioned in the Aitareya Brahmana (c. 800 BCE) of the Rigveda.",
+      "hi": "ऐतरेय ब्राह्मण (ई.पू.800) और महाभारत जैसे संस्कृत महाकाव्यों में आन्ध्र शासन का उल्लेख किया गया था।",
+      "te": "సామాన్య శక పూర్వం (సా.శ.పూ.) 8 వ శతాబ్దపు ఋగ్వేద కృతి ఐతరేయ బ్రాహ్మణ లో ఆంధ్రస్ అనే వ్యక్తుల సమూహం ప్రస్తావించబడింది."
+    },
+    "gold_docs": {
+      "en": "en_0001",
+      "hi": "hi_0001",
+      "te": "te_0001"
+    }
+  },
+  {
+    "qid": "t0108_q1",
+    "topic_id": "t0108",
+    "topic_title": "Khajuraho Group of Monuments",
+    "type": "numeric",
+    "q": {
+      "en": "How many Khajuraho temples have survived?",
+      "hi": "खजुराहो के कितने मंदिर आज भी सुरक्षित हैं?",
+      "te": "ఖజురహోలో ప్రస్తుతం ఎన్ని దేవాలయాలు మిగిలి ఉన్నాయి?"
+    },
+    "a": {
+      "en": "25 temples.",
+      "hi": "25 मंदिर।",
+      "te": "25 దేవాలయాలు."
+    },
+    "evidence": {
+      "en": "Of these, only about 25 temples have survived, spread over six square kilometres (2.3 mi2).",
+      "hi": "वर्तमान में इनमें से, केवल २५ मन्दिर ही बचे हैं जो ६ वर्ग किलोमीटर में फैले हुए हैं।",
+      "te": "85దేవాలయాలలో ఇప్పుడు మిగిలింది కేవలం 25మాత్రమే."
+    },
+    "gold_docs": {
+      "en": "en_0108",
+      "hi": "hi_0108",
+      "te": "te_0108"
+    }
+  },
+  {
+    "qid": "t0108_q2",
+    "topic_id": "t0108",
+    "topic_title": "Khajuraho Group of Monuments",
+    "type": "descriptive",
+    "q": {
+      "en": "How are the Khajuraho temples religiously categorized?",
+      "hi": "खजुराहो के मंदिर किन दो धर्मों से संबंधित हैं?",
+      "te": "ఖజురహో దేవాలయాలు ఏ రెండు మతాలకు చెందినవి?"
+    },
+    "a": {
+      "en": "They are a group of Hindu and Jain temples.",
+      "hi": "वे हिन्दू और जैन धर्म से संबंधित हैं।",
+      "te": "అవి హిందూ మరియు జైన దేవాలయాలు."
+    },
+    "evidence": {
+      "en": "The Khajuraho Group of Monuments are a group of Hindu and Digambara Jain temples in Chhatarpur district, Madhya Pradesh, India.",
+      "hi": "खजुराहो स्मारक समूह हिन्दू और जैन स्मारकों का एक समूह है जिसके स्मारक भारतीय राज्य मध्य प्रदेश के छतरपुर क्षेत्र में देखने को मिलते है।",
+      "te": "ఈ దేవాలయాలు, హిందూ, జైన దేవాలయాల సమూహం."
+    },
+    "gold_docs": {
+      "en": "en_0108",
+      "hi": "hi_0108",
+      "te": "te_0108"
+    }
+  },
+  {
+    "qid": "t0084_q1",
+    "topic_id": "t0084",
+    "topic_title": "United Nations",
+    "type": "numeric",
+    "q": {
+      "en": "How many member states does the United Nations have?",
+      "hi": "संयुक्त राष्ट्र में कितने सदस्य देश हैं?",
+      "te": "ఐక్యరాజ్య సమితిలో ఎన్ని సభ్యదేశాలు ఉన్నాయి?"
+    },
+    "a": {
+      "en": "193 member states.",
+      "hi": "193 सदस्य देश।",
+      "te": "193 సభ్యదేశాలు."
+    },
+    "evidence": {
+      "en": "With 193 member states, the UN is the largest international organization in the world.",
+      "hi": "वर्तमान में संयुक्त राष्ट्र में 193 राष्ट्र हैं, विश्व के लगभग सारे अन्तरराष्ट्रीय मान्यता प्राप्त राष्ट्र शामिल हैं।",
+      "te": "ప్రస్తుతము 193 దేశాలు ఐక్యరాజ్య సమితిలో సభ్యదేశాలుగా ఉన్నాయి."
+    },
+    "gold_docs": {
+      "en": "en_0084",
+      "hi": "hi_0084",
+      "te": "te_0084"
+    }
+  },
+  {
+    "qid": "t0084_q2",
+    "topic_id": "t0084",
+    "topic_title": "United Nations",
+    "type": "numeric",
+    "q": {
+      "en": "How many principal organs does the United Nations have?",
+      "hi": "संयुक्त राष्ट्र के कितने प्रमुख अंग हैं?",
+      "te": "ఐక్యరాజ్య సమితికి ఎన్ని ప్రధాన అంగాలు ఉన్నాయి?"
+    },
+    "a": {
+      "en": "Six principal organs.",
+      "hi": "छह प्रमुख अंग।",
+      "te": "ఆరు ప్రధాన అంగాలు."
+    },
+    "evidence": {
+      "en": "The UN comprises six principal organizations: the General Assembly, the Security Council, the Economic and Social Council, the International Court of Justice, the Secretariat, and the Trusteeship Council, which together with several specialized agencies and related agencies, make up the UN System.",
+      "hi": "इस संस्था की संरचना में महासभा, सुरक्षा परिषद, आर्थिक व सामाजिक परिषद, सचिवालय, अन्तरराष्ट्रीय न्यायालय और संयुक्त राष्ट्र न्यास परिषद सम्मिलित है।",
+      "te": "ఐక్యరాజ్య సమితికి 6 ప్రధానాంగాలు ఉన్నాయి."
+    },
+    "gold_docs": {
+      "en": "en_0084",
+      "hi": "hi_0084",
+      "te": "te_0084"
+    }
+  },
+  {
+    "qid": "t0030_q1",
+    "topic_id": "t0030",
+    "topic_title": "Himalayas",
+    "type": "factoid",
+    "q": {
+      "en": "What is the highest peak in the Himalayas?",
+      "hi": "हिमालय की सबसे ऊँची चोटी कौन-सी है?",
+      "te": "హిమాలయాలలో అత్యంత ఎత్తైన శిఖరం ఏది?"
+    },
+    "a": {
+      "en": "Mount Everest",
+      "hi": "माउंट एवरेस्ट",
+      "te": "ఎవరెస్టు పర్వతం"
+    },
+    "evidence": {
+      "en": "The range has some of the highest peaks on Earth, including the highest, Mount Everest.",
+      "hi": "विश्व का सर्वोच्च शिखर माउंट एवरेस्ट हिमालय का ही एक शिखर है।",
+      "te": "ఈ పర్వత పంక్తులు, ప్రపంచంలోనే ఎత్తైనవి. వీటిలో ఎవరెస్టు పర్వతం, కాంచనగంగ మొదలగు శిఖరాలున్నాయి."
+    },
+    "gold_docs": {
+      "en": "en_0030",
+      "hi": "hi_0030",
+      "te": "te_0030"
+    }
+  },
+  {
+    "qid": "t0030_q2",
+    "topic_id": "t0030",
+    "topic_title": "Himalayas",
+    "type": "descriptive",
+    "q": {
+      "en": "What does the name Himalaya mean in Sanskrit?",
+      "hi": "संस्कृत में हिमालय शब्द का क्या अर्थ है?",
+      "te": "సంస్కృతంలో హిమాలయాలు అనే పదానికి అర్థం ఏమిటి?"
+    },
+    "a": {
+      "en": "Abode of snow.",
+      "hi": "बर्फ का घर।",
+      "te": "మంచుకు నెలవు."
+    },
+    "evidence": {
+      "en": "The name of the range hails from the Sanskrit Himālaya (हिमालय 'abode of snow'), from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house').",
+      "hi": "हिमालय संस्कृत के दो शब्दों - 'हिम' तथा 'आलय' से मिल कर बना है, जिसका शब्दार्थ 'बर्फ का घर' होता है।",
+      "te": "హిమాలయాలు అనగా సంస్కృతంలో \"తత్పురుష\" లేదా మంచుకు నెలవు."
+    },
+    "gold_docs": {
+      "en": "en_0030",
+      "hi": "hi_0030",
+      "te": "te_0030"
+    }
+  },
+  {
+    "qid": "t0092_q1",
+    "topic_id": "t0092",
+    "topic_title": "Sarojini Naidu",
+    "type": "factoid",
+    "q": {
+      "en": "Where was Sarojini Naidu born?",
+      "hi": "सरोजिनी नायडू का जन्म कहाँ हुआ था?",
+      "te": "సరోజినీ నాయుడు ఎక్కడ జన్మించారు?"
+    },
+    "a": {
+      "en": "Hyderabad",
+      "hi": "हैदराबाद",
+      "te": "హైదరాబాదు"
+    },
+    "evidence": {
+      "en": "Sarojini Naidu was born in Hyderabad on 13 February 1879 to Aghorenath Chattopadhyay.",
+      "hi": "सरोजिनी नायडू (१३ फरवरी १८७९ - २ मार्च १९४९) का जन्म भारत के हैदराबाद नगर में हुआ था।",
+      "te": "ఈమె సా.శ. 1879 వ సంవత్సరం ఫీబ్రవరి నెల 13 వ తేదీన హైదరాబాద్లో జన్మించారు."
+    },
+    "gold_docs": {
+      "en": "en_0092",
+      "hi": "hi_0092",
+      "te": "te_0092"
+    }
+  },
+  {
+    "qid": "t0092_q2",
+    "topic_id": "t0092",
+    "topic_title": "Sarojini Naidu",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Sarojini Naidu contribute to India's independence movement?",
+      "hi": "सरोजिनी नायडू ने भारत के स्वतंत्रता आंदोलन में किस प्रकार योगदान दिया?",
+      "te": "భారత స్వాతంత్ర్య ఉద్యమానికి సరోజినీ నాయుడు ఎలా సహకరించారు?"
+    },
+    "a": {
+      "en": "She actively participated in the independence movement and led national movements.",
+      "hi": "उन्होंने अनेक राष्ट्रीय आंदोलनों का नेतृत्व किया और स्वतंत्रता संग्राम में सक्रिय भूमिका निभाई।",
+      "te": "ఆమె స్వాతంత్ర్య సమరయోధురాలిగా భారత స్వాతంత్ర్య ఉద్యమంలో పాల్గొన్నారు."
+    },
+    "evidence": {
+      "en": "She played an important role in the Indian independence movement against the British Raj.",
+      "hi": "उन्होंने अनेक राष्ट्रीय आंदोलनों का नेतृत्व किया और जेल भी गयीं।",
+      "te": "సరోజినీ నాయుడు (ఫిబ్రవరి 13, 1879 - మార్చి 2, 1949) భారత కోకిల (నైటింగేల్ ఆఫ్ ఇండియా) గా ప్రసిద్ధి చెందిన ఈమె స్వాతంత్ర్య సమరయోధురాలు, కవయిత్రి."
+    },
+    "gold_docs": {
+      "en": "en_0092",
+      "hi": "hi_0092",
+      "te": "te_0092"
+    }
+  },
+  {
+    "qid": "t0079_q1",
+    "topic_id": "t0079",
+    "topic_title": "Electricity",
+    "type": "descriptive",
+    "q": {
+      "en": "What is electricity?",
+      "hi": "विद्युत क्या है?",
+      "te": "విద్యుత్తు అంటే ఏమిటి?"
+    },
+    "a": {
+      "en": "Electricity is a physical phenomenon associated with the presence and movement of electric charges.",
+      "hi": "विद्युत आवेशों की उपस्थिति और प्रवाह से जुड़ी एक भौतिक घटना है।",
+      "te": "వాహకం గుండా ప్రవహించే ఎలక్ట్రాన్ల ప్రవాహమే విద్యుత్తు."
+    },
+    "evidence": {
+      "en": "Electricity is physical phenomena associated with the presence and motion of electrically charged matter.",
+      "hi": "विद्युत आवेशों के मौजूदगी और बहाव से जुड़े भौतिक परिघटनाओं के समुच्चय को विद्युत्, विद्युत, बिजली, अथवा बर्क़ (अंग्रेज़ी: Electricity) कहा जाता है।",
+      "te": "విద్యుత్తు లేదా విద్యుచ్ఛక్తి (ఆంగ్లం: Electricity) అనేది ఒక వాహక మధ్యఛ్చేదం గుండా ప్రమాణ కాలంలో ప్రవహించే ఎలక్ట్రాన్ ల ప్రవాహం."
+    },
+    "gold_docs": {
+      "en": "en_0079",
+      "hi": "hi_0079",
+      "te": "te_0079"
+    }
+  },
+  {
+    "qid": "t0008_q1",
+    "topic_id": "t0008",
+    "topic_title": "Satavahana dynasty",
+    "type": "factoid",
+    "q": {
+      "en": "By what other name were the Satavahanas known in the Puranas?",
+      "hi": "पुराणों में सातवाहनों को किस अन्य नाम से जाना जाता था?",
+      "te": "పురాణాలలో శాతవాహనులను ఏ ఇతర పేరుతో పిలిచేవారు?"
+    },
+    "a": {
+      "en": "Andhras",
+      "hi": "आंध्र",
+      "te": "ఆంధ్రులు"
+    },
+    "evidence": {
+      "en": "The Satavahanas (; Sādavāhana or Sātavāhana, IAST: Sātavāhana), also referred to as the Andhras (also Andhra-bhṛtyas or Andhra-jatiyas) in the Puranas, were an ancient Indian dynasty.",
+      "hi": "सातवाहन राजवंश या सातवाहन साम्राज्य, जिसे प्राचीन भारतीय साहित्य में आंध्र राजवंश और आंध्र-सातवाहन राजवंश भी कहा गया हैं।",
+      "te": "వీరినే పురాణాలలో ఆంధ్రులు (ఆంధ్ర భృత్యులు లేదా ఆంధ్ర జాతీయులు) అని వ్యవహరించారు."
+    },
+    "gold_docs": {
+      "en": "en_0008",
+      "hi": "hi_0008",
+      "te": "te_0008"
+    }
+  },
+  {
+    "qid": "t0051_q1",
+    "topic_id": "t0051",
+    "topic_title": "Indian Railways",
+    "type": "numeric",
+    "q": {
+      "en": "In which year did the first railway operation in Madras take place?",
+      "hi": "मद्रास में पहली रेलवे सेवा किस वर्ष शुरू हुई थी?",
+      "te": "మద్రాసులో మొదటి రైల్వే ఎప్పుడు ప్రారంభమైంది?"
+    },
+    "a": {
+      "en": "1837",
+      "hi": "1837",
+      "te": "1837"
+    },
+    "evidence": {
+      "en": "The first steam locomotive hauled railway operated in 1837 in Madras for ferrying cargo.",
+      "hi": "भारत में पहली ट्रेन 1837 में मद्रास में लाल पहाड़ियों से चिंताद्रीपेत पुल (लिटिल माउंट)तक 25किमी चली थी.",
+      "te": "1837 లో రెడ్ హిల్స్, చెన్నై నుండి చింతప్రేట్ వంతెన వరకు నడిచింది."
+    },
+    "gold_docs": {
+      "en": "en_0051",
+      "hi": "hi_0051",
+      "te": "te_0051"
+    }
+  },
+  {
+    "qid": "t0051_q2",
+    "topic_id": "t0051",
+    "topic_title": "Indian Railways",
+    "type": "descriptive",
+    "q": {
+      "en": "How was the early railway in Madras used?",
+      "hi": "मद्रास में शुरुआती रेलवे का उपयोग किस काम के लिए किया जाता था?",
+      "te": "మద్రాసులో ప్రారంభ రైల్వేను ఏ ప్రయోజనం కోసం ఉపయోగించారు?"
+    },
+    "a": {
+      "en": "It was used to transport granite for construction work.",
+      "hi": "इसका उपयोग निर्माण कार्य के लिए ग्रेनाइट पत्थरों के परिवहन में किया जाता था।",
+      "te": "నిర్మాణ పనుల కోసం గ్రానైట్ రాళ్లను రవాణా చేయడానికి ఉపయోగించారు."
+    },
+    "evidence": {
+      "en": "In 1835, a railway track was constructed between Red Hills and Chintadripet in Madras and became operational in 1837.",
+      "hi": "इसे आर्थर कॉटन द्वारा सड़क-निर्माण के लिए ग्रेनाइट परिवहन के लिए बनाया गया था|",
+      "te": "ఈ రైల్వే సర్ ఆర్థర్ కాటన్ చే నిర్మించబడింది, ప్రధానంగా మద్రాసులో రహదారి నిర్మాణ పనుల కొరకు గ్రానైట్ రాళ్ళను రవాణా చేయడానికి ఉపయోగించబడింది."
+    },
+    "gold_docs": {
+      "en": "en_0051",
+      "hi": "hi_0051",
+      "te": "te_0051"
+    }
+  },
+  {
+    "qid": "t0073_q1",
+    "topic_id": "t0073",
+    "topic_title": "Tuberculosis",
+    "type": "factoid",
+    "q": {
+      "en": "Which bacterium is primarily responsible for causing tuberculosis?",
+      "hi": "तपेदिक रोग मुख्य रूप से किस जीवाणु के कारण होता है?",
+      "te": "క్షయవ్యాధికి ప్రధానంగా కారణమయ్యే బ్యాక్టీరియా ఏది?"
+    },
+    "a": {
+      "en": "Mycobacterium tuberculosis",
+      "hi": "माइकोबैक्टीरियम तपेदिक",
+      "te": "మైకోబాక్టీరియం ట్యూబర్ క్యులోసిస్"
+    },
+    "evidence": {
+      "en": "Tuberculosis (TB), known historically as consumption, is a contagious infection usually caused by Mycobacterium tuberculosis (MTB) bacteria.",
+      "hi": "यक्ष्मा, तपेदिक, क्षयरोग, एमटीबी या टीबी (tubercle bacillus का लघु रूप) एक सामान्य और कई घटनाओं में घातक संक्रामक बीमारी है जो माइक्रोबैक्टीरिया, सामान्यतःमाइकोबैक्टीरियम तपेदिक  के विभिन्न प्रकारों के कारण होती है।",
+      "te": "మైకోబాక్టీరియా లేదా మైకో బ్యాక్టీరియం ట్యూబర్ క్యులోసిస్ అనే సూక్ష్మక్రిమివలన ఈ వ్యాధి వస్తుంది."
+    },
+    "gold_docs": {
+      "en": "en_0073",
+      "hi": "hi_0073",
+      "te": "te_0073"
+    }
+  },
+  {
+    "qid": "t0073_q2",
+    "topic_id": "t0073",
+    "topic_title": "Tuberculosis",
+    "type": "descriptive",
+    "q": {
+      "en": "How does tuberculosis spread from one person to another?",
+      "hi": "तपेदिक एक व्यक्ति से दूसरे व्यक्ति में कैसे फैलता है?",
+      "te": "క్షయవ్యాధి ఒకరి నుండి మరొకరికి ఎలా వ్యాపిస్తుంది?"
+    },
+    "a": {
+      "en": "It spreads through the air when an infected person coughs, sneezes, or spits.",
+      "hi": "संक्रमित व्यक्ति के खांसने, छींकने या सांस के माध्यम से लार फैलाने से यह हवा के जरिए फैलता है।",
+      "te": "వ్యాధి ఉన్నవారు దగ్గినప్పుడు, తుమ్మినప్పుడు లేదా ఉమ్మినప్పుడు గాలి ద్వారా వ్యాపిస్తుంది."
+    },
+    "evidence": {
+      "en": "Tuberculosis is spread from one person to the next through the air when people who have active TB in their lungs cough, spit, speak, or sneeze.",
+      "hi": "यह श्वास के माध्यम से तब फैलता है, जब वे लोग जो सक्रिय टीबी संक्रमण से ग्रसित हैं, खांसी, छींक, अथवा किसी अन्य प्रकार से श्वास के माध्यम से अपना लार संचारित कर देते हैं।",
+      "te": "క్షయ జబ్బు ఉన్నవారు దగ్గినా, తుమ్మినా లేదా ఉమ్మినా, గాలి ద్వారా వేరే వారికి వ్యాప్తి చెందుతుంది."
+    },
+    "gold_docs": {
+      "en": "en_0073",
+      "hi": "hi_0073",
+      "te": "te_0073"
+    }
+  },
+  {
+    "qid": "t0067_q1",
+    "topic_id": "t0067",
+    "topic_title": "DNA",
+    "type": "factoid",
+    "q": {
+      "en": "What is the shape of a DNA molecule?",
+      "hi": "डीएनए अणु की संरचना किस आकार की होती है?",
+      "te": "డి.ఎన్.ఎ. అణువు ఏ ఆకారంలో ఉంటుంది?"
+    },
+    "a": {
+      "en": "Double helix",
+      "hi": "घुमावदार सीढ़ी",
+      "te": "జంట పెన (డబుల్ హెలిక్స్)"
+    },
+    "evidence": {
+      "en": "Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other in a double helical structure.",
+      "hi": "डी एन ए अणु की संरचना घुमावदार सीढ़ी की तरह होती है।",
+      "te": "వాట్సన్, క్రిక్ ల నమూనా ప్రకారం డి.ఎన్.ఎ. అణువు జంట పెన (డబుల్ హెలిక్స్, double helix) ఆకారంలో ఉంటుంది."
+    },
+    "gold_docs": {
+      "en": "en_0067",
+      "hi": "hi_0067",
+      "te": "te_0067"
+    }
+  },
+  {
+    "qid": "t0007_q1",
+    "topic_id": "t0007",
+    "topic_title": "Kakatiya dynasty",
+    "type": "factoid",
+    "q": {
+      "en": "Which dynasty ruled the region around Warangal?",
+      "hi": "वारंगल क्षेत्र पर किस वंश का शासन था?",
+      "te": "వరంగల్ ప్రాంతాన్ని ఏ రాజవంశం పరిపాలించింది?"
+    },
+    "a": {
+      "en": "Kakatiya dynasty",
+      "hi": "काकतीय वंश",
+      "te": "కాకతీయులు"
+    },
+    "evidence": {
+      "en": "The Kakatiya dynasty (IAST: Kākatīya) was a Telugu dynasty that ruled most of eastern Deccan region in present-day India between 12th and 14th centuries.",
+      "hi": "११९० ई. के बाद जब कल्याण के चालुक्यों का साम्राज्य टूटकर बिखर गया तब उसके एक भाग के स्वामी वारंगल के काकतीय हुए; दूसरे के द्वारसमुद्र के होएसल और तीसरे के देवगिरि के यादव हुए।",
+      "te": "కాకతీయులు క్రీ. శ. 750 నుండి క్రీ. శ. 1323. వరకు నేటి తెలంగాణను, ఆంధ్రప్రదేశ్ ను పరిపాలించిన రాజవంశము."
+    },
+    "gold_docs": {
+      "en": "en_0007",
+      "hi": "hi_0007",
+      "te": "te_0007"
+    }
+  },
+  {
+    "qid": "t0052_q1",
+    "topic_id": "t0052",
+    "topic_title": "Delhi Metro",
+    "type": "numeric",
+    "q": {
+      "en": "In which year did construction of the Delhi Metro begin?",
+      "hi": "दिल्ली मेट्रो का निर्माण किस वर्ष शुरू हुआ था?",
+      "te": "ఢిల్లీ మెట్రో నిర్మాణం ఏ సంవత్సరంలో ప్రారంభమైంది?"
+    },
+    "a": {
+      "en": "1998",
+      "hi": "1998",
+      "te": "1998"
+    },
+    "evidence": {
+      "en": "Construction began in 1998, and the first elevated section (Shahdara to Tis Hazari) on the Red Line opened on 25 December 2002.",
+      "hi": "इसका निर्माण 1998 में शुरू हुआ और रेड लाइन पर पहला एलिवेटेड सेक्शन (शाहदरा से तीस हज़ारी) 25 दिसंबर 2002 को खुला।",
+      "te": "ఢిల్లీ మెట్రో నిర్మాణం 1998 లో ప్రారంభమైంది."
+    },
+    "gold_docs": {
+      "en": "en_0052",
+      "hi": "hi_0052",
+      "te": "te_0052"
+    }
+  },
+  {
+    "qid": "t0052_q2",
+    "topic_id": "t0052",
+    "topic_title": "Delhi Metro",
+    "type": "descriptive",
+    "q": {
+      "en": "How did the Delhi Metro Rail Corporation receive carbon credits?",
+      "hi": "दिल्ली मेट्रो रेल कॉर्पोरेशन को कार्बन क्रेडिट कैसे मिले?",
+      "te": "ఢిల్లీ మెట్రో రైల్ కార్పొరేషన్ కార్బన్ క్రెడిట్‌లను ఎలా పొందింది?"
+    },
+    "a": {
+      "en": "It received carbon credits by reducing greenhouse-gas emissions and lowering annual carbon emissions in the city by 630,000 tonnes.",
+      "hi": "ग्रीनहाउस गैस उत्सर्जन कम करके और शहर में सालाना कार्बन उत्सर्जन को 630,000 टन घटाकर इसे कार्बन क्रेडिट मिले।",
+      "te": "గ్రీన్‌హౌస్ వాయు ఉద్గారాలను తగ్గించి, నగరంలో వార్షిక కార్బన్ ఉద్గారాలను 6,30,000 టన్నులు తగ్గించడం ద్వారా కార్బన్ క్రెడిట్‌లు పొందింది."
+    },
+    "evidence": {
+      "en": "The DMRC was certified by the United Nations in 2011 as the first metro rail and rail-based system in the world to receive carbon credits for reducing greenhouse-gas emissions, reducing annual carbon emission levels in the city by 630,000 tonnes.",
+      "hi": "डीएमआरसी को 2011 में संयुक्त राष्ट्र ने दुनिया की पहली ऐसी मेट्रो रेल और रेल-बेस्ड सिस्टम के तौर पर सर्टिफ़ाई किया, जिसे ग्रीनहाउस-गैस उत्सर्जन कम करने के लिए कार्बन क्रेडिट मिले; इसने शहर में सालाना कार्बन उत्सर्जन के स्तर को 630,000 टन कम किया।",
+      "te": "నగరంలో వార్షిక కార్బన్ ఉద్గారాలను 6,30,000 టన్నులు తగ్గించడం ద్వారా గ్రీన్‌హౌస్-వాయు ఉద్గారాలను తగ్గించి కార్బన్ క్రెడిట్‌లు అందుకున్న మెట్రో రైలు / రైలు ఆధారిత వ్యవస్థల్లో DMRC ప్రపంచంలోనే మొట్టమొదటిదని 2011 లో ఐక్యరాజ్యసమితి ధ్రువీకరించింది."
+    },
+    "gold_docs": {
+      "en": "en_0052",
+      "hi": "hi_0052",
+      "te": "te_0052"
+    }
+  },
+  {
+    "qid": "t0066_q1",
+    "topic_id": "t0066",
+    "topic_title": "Photosynthesis",
+    "type": "factoid",
+    "q": {
+      "en": "What type of energy is produced when light energy is converted during photosynthesis?",
+      "hi": "प्रकाश संश्लेषण के दौरान प्रकाश ऊर्जा किस प्रकार की ऊर्जा में परिवर्तित होती है?",
+      "te": "కిరణజన్య సంయోగక్రియలో కాంతిశక్తి ఏ రకమైన శక్తిగా మారుతుంది?"
+    },
+    "a": {
+      "en": "Chemical energy",
+      "hi": "रासायनिक ऊर्जा",
+      "te": "రసాయన శక్తి"
+    },
+    "evidence": {
+      "en": "Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy—typically from sunlight—into the chemical energy necessary to fuel their metabolism.",
+      "hi": "अभिक्रिया में सूर्य की विकिरण ऊर्जा का रूपान्तरण रासायनिक ऊर्जा में होता है।",
+      "te": "ఈ జీవరసాయన ప్రక్రియలో మొక్కలు కాంతిశక్తిని వినియోగించుకొని కార్బన్ డయాక్సైడ్, నీరులను ఆక్సిజన్, పిండి పదార్ధాలుగా మారుస్తాయి."
+    },
+    "gold_docs": {
+      "en": "en_0066",
+      "hi": "hi_0066",
+      "te": "te_0066"
+    }
+  },
+  {
+    "qid": "t0037_q1",
+    "topic_id": "t0037",
+    "topic_title": "Makar Sankranti",
+    "type": "descriptive",
+    "q": {
+      "en": "How does Makar Sankranti mark the transition of the Sun?",
+      "hi": "मकर संक्रांति सूर्य के राशि परिवर्तन को किस प्रकार दर्शाती है?",
+      "te": "మకర సంక్రాంతి సూర్యుని రాశి మార్పును ఎలా సూచిస్తుంది?"
+    },
+    "a": {
+      "en": "It marks the Sun's transition from Sagittarius to Capricorn.",
+      "hi": "यह सूर्य के धनु राशि से मकर राशि में प्रवेश को दर्शाती है।",
+      "te": "ఇది సూర్యుడు మకర రాశిలోకి ప్రవేశించడాన్ని సూచిస్తుంది."
+    },
+    "evidence": {
+      "en": "This occasion marks the transition of the sun from the zodiac of Sagittarius (dhanu) to Capricorn (makara).",
+      "hi": "वर्तमान शताब्दी में यह त्योहार जनवरी माह के चौदहवें या पन्द्रहवें दिन ही पड़ता है, इस दिन सूर्य धनु राशि को छोड़ मकर राशि में प्रवेश करता है।",
+      "te": "సూర్యుడు మకర రాశిలోకి ప్రవేశించే కాలమే మకర సంక్రమణము."
+    },
+    "gold_docs": {
+      "en": "en_0037",
+      "hi": "hi_0037",
+      "te": "te_0037"
+    }
+  },
+  {
+    "qid": "t0049_q1",
+    "topic_id": "t0049",
+    "topic_title": "Telugu language",
+    "type": "descriptive",
+    "q": {
+      "en": "How is Telugu classified in terms of its language family?",
+      "hi": "भाषा परिवार के आधार पर तेलुगु का वर्गीकरण कैसे किया जाता है?",
+      "te": "భాషా కుటుంబం పరంగా తెలుగు ఎలా వర్గీకరించబడింది?"
+    },
+    "a": {
+      "en": "It belongs to the Dravidian language family.",
+      "hi": "यह द्रविड़ भाषा-परिवार से संबंधित है।",
+      "te": "ఇది ద్రావిడ భాషా కుటుంబానికి చెందినది."
+    },
+    "evidence": {
+      "en": "Telugu ( ; తెలుగు, Telugu pronunciation: [ˈt̪eluɡu] ) is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language.",
+      "hi": "ये द्रविड़ भाषा-परिवार के अन्तर्गत आती है।",
+      "te": "ఇది ద్రావిడ భాషా కుటుంబానికి చెందిన భాష."
+    },
+    "gold_docs": {
+      "en": "en_0049",
+      "hi": "hi_0049",
+      "te": "te_0049"
+    }
+  },
+  {
+    "qid": "t0055_q1",
+    "topic_id": "t0055",
+    "topic_title": "Chennai",
+    "type": "factoid",
+    "q": {
+      "en": "Which Indian state has Chennai as its capital?",
+      "hi": "चेन्नै किस भारतीय राज्य की राजधानी है?",
+      "te": "చెన్నై ఏ భారతీయ రాష్ట్రానికి రాజధానిగా ఉంది?"
+    },
+    "a": {
+      "en": "Tamil Nadu",
+      "hi": "तमिलनाडु",
+      "te": "తమిళనాడు"
+    },
+    "evidence": {
+      "en": "Chennai, also known as Madras, is the capital and largest city of Tamil Nadu, the southernmost state of India.",
+      "hi": "चेन्नै भारतीय राज्य तमिलनाडु की राजधानी है।",
+      "te": "చెన్నై (తమిళం: சென்னை, English: Chennai;), తెలుగులో చెన్నపట్నం, చెన్నపట్నము, చెన్నపట్టణము పేరులు కూడా, భారత దేశములోని తమిళనాడు రాష్ట్ర రాజధాని."
+    },
+    "gold_docs": {
+      "en": "en_0055",
+      "hi": "hi_0055",
+      "te": "te_0055"
+    }
+  },
+  {
+    "qid": "t0055_q2",
+    "topic_id": "t0055",
+    "topic_title": "Chennai",
+    "type": "descriptive",
+    "q": {
+      "en": "How is Chennai geographically situated?",
+      "hi": "चेन्नै भौगोलिक रूप से कहाँ स्थित है?",
+      "te": "చెన్నై భౌగోళికంగా ఎక్కడ ఉంది?"
+    },
+    "a": {
+      "en": "It is located on the Coromandel Coast of the Bay of Bengal.",
+      "hi": "यह बंगाल की खाड़ी के कोरोमंडल तट पर स्थित है।",
+      "te": "ఇది బంగాళాఖాతం కోరమాండల్ దక్షిణ తీరంలో ఉంది."
+    },
+    "evidence": {
+      "en": "It is located on the Coromandel Coast of the Bay of Bengal.",
+      "hi": "चेन्नै (तमिल: சென்னை, romanized: Ceṉṉai; चेऩ्ऩै, अंग्रेज़ी: Chennai), जिसे १९९६ तक मद्रास के नाम से जाना जाता था, बंगाल की खाड़ी के कोरोमंडल तट पर स्थित यह दक्षिण भारत के सबसे बड़े सांस्कृतिक, आर्थिक और शैक्षिक केंद्रों में से सबसे प्रमुख है।",
+      "te": "ఈ మహానగరం బంగాళాఖాతం కోరమాండల్ దక్షిణ తీరములో ఉంది."
+    },
+    "gold_docs": {
+      "en": "en_0055",
+      "hi": "hi_0055",
+      "te": "te_0055"
+    }
+  },
+  {
+    "qid": "t0072_q1",
+    "topic_id": "t0072",
+    "topic_title": "Malaria",
+    "type": "factoid",
+    "q": {
+      "en": "Which genus of parasites causes malaria?",
+      "hi": "मलेरिया किस परजीवी गण के कारण होता है?",
+      "te": "మలేరియా వ్యాధికి కారణమయ్యే పరాన్నజీవి ప్రజాతి ఏది?"
+    },
+    "a": {
+      "en": "Plasmodium",
+      "hi": "प्लास्मोडियम",
+      "te": "ప్లాస్మోడియం"
+    },
+    "evidence": {
+      "en": "Malaria is caused by single-celled parasites of the genus Plasmodium, generally spread through the bites of an infected female Anopheles mosquito.",
+      "hi": "यह रोग प्लास्मोडियम गण के प्रोटोज़ोआ परजीवी के माध्यम से फैलता है।",
+      "te": "\"ప్లాస్మోడియం\" (Plasmodium) అనే ప్రొటోజోవా పరాన్నజీవి మలేరియా వ్యాధి కారకము."
+    },
+    "gold_docs": {
+      "en": "en_0072",
+      "hi": "hi_0072",
+      "te": "te_0072"
+    }
+  },
+  {
+    "qid": "t0072_q2",
+    "topic_id": "t0072",
+    "topic_title": "Malaria",
+    "type": "descriptive",
+    "q": {
+      "en": "How is malaria commonly transmitted to humans?",
+      "hi": "मलेरिया आमतौर पर मनुष्यों में कैसे फैलता है?",
+      "te": "మలేరియా సాధారణంగా మనుషులకు ఎలా వ్యాపిస్తుంది?"
+    },
+    "a": {
+      "en": "It spreads through the bite of an infected female Anopheles mosquito.",
+      "hi": "यह संक्रमित मादा एनोफ़िलेज़ मच्छर के काटने से फैलता है।",
+      "te": "అనోఫిలస్ జాతికి చెందిన ఆడ దోమ కుట్టడం ద్వారా మలేరియా వ్యాపిస్తుంది."
+    },
+    "evidence": {
+      "en": "Malaria is caused by single-celled parasites of the genus Plasmodium, generally spread through the bites of an infected female Anopheles mosquito.",
+      "hi": "मलेरिया के परजीवी का वाहक मादा एनोफ़िलेज़ (Anopheles) मच्छर है।",
+      "te": "కేవలం అనోఫిలస్ (anopheles)  అనే జాతిలోని ఆడ దోమల వల్ల మాత్రమే మనుషులకు వ్యాధి సోకుతుంది."
+    },
+    "gold_docs": {
+      "en": "en_0072",
+      "hi": "hi_0072",
+      "te": "te_0072"
+    }
+  },
+  {
+    "qid": "t0022_q1",
+    "topic_id": "t0022",
+    "topic_title": "A. P. J. Abdul Kalam",
+    "type": "numeric",
+    "q": {
+      "en": "In which year was A. P. J. Abdul Kalam elected President of India?",
+      "hi": "ए॰ पी॰ जे॰ अब्दुल कलाम किस वर्ष भारत के राष्ट्रपति चुने गए थे?",
+      "te": "ఏ.పి.జె. అబ్దుల్ కలామ్ ఏ సంవత్సరంలో భారత రాష్ట్రపతిగా ఎన్నికయ్యాడు?"
+    },
+    "a": {
+      "en": "2002",
+      "hi": "2002",
+      "te": "2002"
+    },
+    "evidence": {
+      "en": "Kalam was elected as the president of India in 2002 with the support of both the ruling Bharatiya Janata Party and the then-opposition Indian National Congress.",
+      "hi": "कलाम सत्तारूढ़ भारतीय जनता पार्टी एवं विपक्षी भारतीय राष्ट्रीय कांग्रेस दोनों के समर्थन सहित 2002 में भारत के राष्ट्रपति चुने गए।",
+      "te": "2002 రాష్ట్రపతి ఎన్నికలలో భారతీయ జనతా పార్టీ అతన్ని అభ్యర్థిగా ప్రతిపాదించగా, ప్రతిపక్ష కాంగ్రెస్ పార్టీ మద్ధతు తెలిపింది."
+    },
+    "gold_docs": {
+      "en": "en_0022",
+      "hi": "hi_0022",
+      "te": "te_0022"
+    }
+  },
+  {
+    "qid": "t0022_q2",
+    "topic_id": "t0022",
+    "topic_title": "A. P. J. Abdul Kalam",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Abdul Kalam contribute to the Pokhran-II nuclear tests?",
+      "hi": "पोखरण-द्वितीय परमाणु परीक्षणों में अब्दुल कलाम ने किस प्रकार योगदान दिया?",
+      "te": "పోఖ్రాన్-II అణు పరీక్షలలో అబ్దుల్ కలామ్ ఎలా సహకరించాడు?"
+    },
+    "a": {
+      "en": "He played a pivotal organisational, technical, and political role.",
+      "hi": "उन्होंने निर्णायक संगठनात्मक, तकनीकी और राजनीतिक भूमिका निभाई।",
+      "te": "అతను కీలకమైన సంస్థాగత, సాంకేతిక మరియు రాజకీయ పాత్ర పోషించాడు."
+    },
+    "evidence": {
+      "en": "He also played a pivotal organisational, technical, and political role in Pokhran-II nuclear tests in 1998, India's second such test after the first test in 1974.",
+      "hi": "इन्होंने 1974 में भारत द्वारा प्रथम मूल परमाणु परीक्षण के बाद से द्वितीय बार 1998 में भारत के पोखरान-द्वितीय परमाणु परीक्षण में एक निर्णायक, सङ्गठनात्मक, तकनीकी और राजनैतिक भूमिका निभाई।",
+      "te": "1998లో భారతదేశ పోఖ్రాన్-II అణు పరీక్షలలో కీలకమైన, సంస్థాగత, సాంకేతిక, రాజకీయ పాత్ర పోషించాడు."
+    },
+    "gold_docs": {
+      "en": "en_0022",
+      "hi": "hi_0022",
+      "te": "te_0022"
+    }
+  },
+  {
+    "qid": "t0038_q1",
+    "topic_id": "t0038",
+    "topic_title": "Ramayana",
+    "type": "factoid",
+    "q": {
+      "en": "Who composed the Ramayana?",
+      "hi": "रामायण की रचना किसने की थी?",
+      "te": "రామాయణాన్ని రచించినవారు ఎవరు?"
+    },
+    "a": {
+      "en": "Valmiki",
+      "hi": "वाल्मीकि",
+      "te": "వాల్మీకి"
+    },
+    "evidence": {
+      "en": "There are two major regional recensions, the northern (N) and the southern (S), which inherited a common oral source from the original composition by Valmiki but evolved profound verbal differences because oral transmission continued along two separate regional pathways for a long period before they were eventually fixed in writing.",
+      "hi": "रामायण (संस्कृत : रामायणम् = राम + आयनम् ; शाब्दिक अर्थ : 'राम की जीवन-यात्रा'), वाल्मीकि द्वारा रचित संस्कृत महाकाव्य है जिसमें श्रीराम की गाथा है।",
+      "te": "రామాయణం భారతీయ వాఙ్మయంలో ఆదికావ్యంగాను, దానిని సంస్కృతంలో రచించిన వాల్మీకి మహాముని ఆదికవిగాను సుప్రసిద్ధం."
+    },
+    "gold_docs": {
+      "en": "en_0038",
+      "hi": "hi_0038",
+      "te": "te_0038"
+    }
+  },
+  {
+    "qid": "t0038_q2",
+    "topic_id": "t0038",
+    "topic_title": "Ramayana",
+    "type": "descriptive",
+    "q": {
+      "en": "How has the Ramayana influenced Indian culture?",
+      "hi": "रामायण ने भारतीय संस्कृति और साहित्य को कैसे प्रभावित किया है?",
+      "te": "రామాయణం భారతీయ సంస్కృతిని ఎలా ప్రభావితం చేసింది?"
+    },
+    "a": {
+      "en": "It strongly influenced Sanskrit poetry, Hindu life, and culture.",
+      "hi": "इसने संस्कृत और अन्य भारतीय भाषाओं के साहित्य पर गहरा प्रभाव डाला है।",
+      "te": "ఇది భారతదేశ చరిత్ర, సంస్కృతి, నడవడిక, నమ్మకాలు మరియు ఆచారాలపై గొప్ప ప్రభావం చూపింది."
+    },
+    "evidence": {
+      "en": "The Ramayana strongly influenced the later Sanskrit poetry and Hindu life and culture.",
+      "hi": "उसके बाद की संस्कृत एवं अन्य भारतीय भाषाओं के साहित्य पर इस महाकाव्य का बहुत प्रभाव है तथा रामकथा को लेकर अनेक 'रामायण' रचे गये।",
+      "te": "24,000 శ్లోకాలతో కూడిన రామాయణం భారతదేశంలో, హిందూ ధర్మం చరిత్ర, సంస్కృతి, నడవడిక, నమ్మకాలు, ఆచారాలపై అనితరమైన ప్రభావం కలిగిఉంది."
+    },
+    "gold_docs": {
+      "en": "en_0038",
+      "hi": "hi_0038",
+      "te": "te_0038"
+    }
+  },
+  {
+    "qid": "t0010_q1",
+    "topic_id": "t0010",
+    "topic_title": "Mahatma Gandhi",
+    "type": "factoid",
+    "q": {
+      "en": "When was Mahatma Gandhi born?",
+      "hi": "महात्मा गांधी का जन्म कब हुआ था?",
+      "te": "మహాత్మా గాంధీ ఎప్పుడు జన్మించారు?"
+    },
+    "a": {
+      "en": "2 October 1869",
+      "hi": "२ अक्टूबर १८६९",
+      "te": "1869 అక్టోబరు 2"
+    },
+    "evidence": {
+      "en": "Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world.",
+      "hi": "मोहनदास करमचन्द गान्धी का जन्म पश्चिमी भारत में वर्तमान गुजरात के एक तटीय नगर पोरबंदर नामक स्थान पर २ अक्टूबर सन् १८६९ को हुआ था।",
+      "te": "\"మోహన్ దాస్ కరంచంద్ గాంధీ\" 1869 అక్టోబరు 2 వ తేదీన (శుక్ల నామ సంవత్సరం బాధ్రపద బహుళ ద్వాదశి శనివారం) గుజరాత్ లోని పోర్ బందర్ లో ఒక సామాన్య సాంప్రదాయక కుటుంబములో జన్మించాడు."
+    },
+    "gold_docs": {
+      "en": "en_0010",
+      "hi": "hi_0010",
+      "te": "te_0010"
+    }
+  },
+  {
+    "qid": "t0010_q2",
+    "topic_id": "t0010",
+    "topic_title": "Mahatma Gandhi",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Gandhi fight against injustice?",
+      "hi": "गांधी जी ने अन्याय के विरुद्ध संघर्ष कैसे किया?",
+      "te": "గాంధీ అన్యాయానికి వ్యతిరేకంగా ఎలా పోరాడారు?"
+    },
+    "a": {
+      "en": "He used nonviolent resistance and civil disobedience.",
+      "hi": "उन्होंने अहिंसा पर आधारित सत्याग्रह के माध्यम से संघर्ष किया।",
+      "te": "ఆయన సహాయ నిరాకరణ మరియు సత్యాగ్రహ పద్ధతులను ఉపయోగించి పోరాడారు."
+    },
+    "evidence": {
+      "en": "After two uncertain years in India, where he was unable to start a successful law practice, Gandhi moved to South Africa in 1893 to represent an Indian merchant in a lawsuit.",
+      "hi": "वे सत्याग्रह (व्यापक सविनय अवज्ञा) के माध्यम से अत्याचार के प्रतिकार करने के समर्थक अग्रणी नेता थे, उनकी इस अवधारणा की नींव सम्पूर्ण अहिंसा के सिद्धान्त पर रखी गयी थी जिसने भारत सहित पूरे विश्व में जनता के नागरिक अधिकारों एवं स्वतन्त्रता के प्रति आन्दोलन के लिये प्रेरित किया।",
+      "te": "సహాయ నిరాకరణ, సత్యాగ్రహము అతని ఆయుధాలు."
+    },
+    "gold_docs": {
+      "en": "en_0010",
+      "hi": "hi_0010",
+      "te": "te_0010"
+    }
+  },
+  {
+    "qid": "t0056_q1",
+    "topic_id": "t0056",
+    "topic_title": "Bengaluru",
+    "type": "factoid",
+    "q": {
+      "en": "Which Indian state has Bengaluru as its capital?",
+      "hi": "बेंगलुरु किस भारतीय राज्य की राजधानी है?",
+      "te": "బెంగళూరు ఏ భారతీయ రాష్ట్రానికి రాజధాని?"
+    },
+    "a": {
+      "en": "Karnataka",
+      "hi": "कर्नाटक",
+      "te": "కర్ణాటక"
+    },
+    "evidence": {
+      "en": "Bengaluru, also known as Bangalore (its official name until 1 November 2014), is the capital and largest city of the southern Indian state of Karnataka.",
+      "hi": "बेंगलुरु (कन्नड़: ಬೆಂಗಳೂರು, अंग्रेज़ी: Bengaluru), जिसका पूर्व नाम बंगलूर या बंगलौर भी अनाधिकारिक रूप से प्रचलित हैं, भारत के कर्नाटक राज्य की राजधानी है और भारत का तीसरा सबसे बड़ा नगर और पाँचवा सबसे बड़ा महानगरीय क्षेत्र है।",
+      "te": "ఇది కర్ణాటక రాష్ట్రానికి రాజధాని."
+    },
+    "gold_docs": {
+      "en": "en_0056",
+      "hi": "hi_0056",
+      "te": "te_0056"
+    }
+  },
+  {
+    "qid": "t0093_q1",
+    "topic_id": "t0093",
+    "topic_title": "Rabindranath Tagore",
+    "type": "numeric",
+    "q": {
+      "en": "On what date was Rabindranath Tagore born?",
+      "hi": "रवीन्द्रनाथ ठाकुर का जन्म किस तारीख को हुआ था?",
+      "te": "రవీంద్రనాథ్ ఠాగూర్ ఏ తేదీన జన్మించారు?"
+    },
+    "a": {
+      "en": "7 May 1861",
+      "hi": "7 मई 1861",
+      "te": "1861 మే 7"
+    },
+    "evidence": {
+      "en": "Rabindranath Tagore (Bengali: [ˈrobind̪ɾonat̪ʰ ˈʈʰakuɾ] ; 7 May 1861 – 7 August 1941) was a Bengali polymath - who worked as a poet, author, playwright, musician, composer, philosopher, social reformer, painter, and was one of the foremost figures of the Bengal Renaissance.",
+      "hi": "रवीन्द्रनाथ ठाकुर (बंगाली: রবীন্দ্রনাথ ঠাকুর, शब्दानु. 'रबीन्द्रनाथ ठाकुर', अंग्रेज़ी: Rabindranath Tagore, शब्दानु. 'रबीन्द्रनाथ टैगोर'; 7 मई 1861 – 7 अगस्त 1941)  विश्वविख्यात कवि, साहित्यकार, दार्शनिक और भारतीय साहित्य के नोबेल पुरस्कार विजेता हैं।",
+      "te": "రవీంద్రనాథ్ ఠాగూర్ (1861 మే 7 – 1941 ఆగస్టు 7), ఒక బ్రిటిష్ ఇండియన్ కవి, రచయిత, నాటకకర్త, సంగీతకారుడు, స్వరకర్త, తత్వవేత్త, సామాజిక సంస్కర్త, చిత్రకారుడు, బెంగాల్ పునరుజ్జీవనంలో ప్రముఖ వ్యక్తులలో ఒకడు."
+    },
+    "gold_docs": {
+      "en": "en_0093",
+      "hi": "hi_0093",
+      "te": "te_0093"
+    }
+  },
+  {
+    "qid": "t0093_q2",
+    "topic_id": "t0093",
+    "topic_title": "Rabindranath Tagore",
+    "type": "descriptive",
+    "q": {
+      "en": "How did Rabindranath Tagore contribute to the national anthems of India and Bangladesh?",
+      "hi": "भारत और बांग्लादेश के राष्ट्रगानों में रवीन्द्रनाथ ठाकुर का क्या योगदान था?",
+      "te": "భారతదేశం మరియు బంగ్లాదేశ్ జాతీయ గీతాలకు రవీంద్రనాథ్ ఠాగూర్ ఎలా సహకరించారు?"
+    },
+    "a": {
+      "en": "He wrote and composed the national anthems of both countries.",
+      "hi": "उन्होंने दोनों देशों के राष्ट्रगान लिखे और उनकी रचना की।",
+      "te": "ఆయన రెండు దేశాల జాతీయ గీతాలను రచించి స్వరపరిచారు."
+    },
+    "evidence": {
+      "en": "A significant moulder of culture within Bengal and the Indian subcontinent, he wrote and composed the national anthems of India and Bangladesh.",
+      "hi": "वे एकमात्र कवि हैं जिसकी दो रचनाएँ दो देशों का राष्ट्रगान बनीं - भारत का राष्ट्र-गान 'जन गण मन' और बाँग्लादेश का राष्ट्रीय गान 'आमार सोनार बांङ्ला' - गुरुदेव की ही रचनाएँ हैं।",
+      "te": "బెంగాల్, భారత ఉపఖండంలో సంస్కృతిని గణనీయంగా ప్రభావితం చేసిన ఆయన, భారతదేశం, బంగ్లాదేశ్ జాతీయ గీతాలను రచించి స్వరపరిచాడు."
+    },
+    "gold_docs": {
+      "en": "en_0093",
+      "hi": "hi_0093",
+      "te": "te_0093"
+    }
+  },
+  {
+    "qid": "t0106_q1",
+    "topic_id": "t0106",
+    "topic_title": "Konark Sun Temple",
+    "type": "factoid",
+    "q": {
+      "en": "In which century was the Konark Sun Temple built?",
+      "hi": "कोणार्क सूर्य मंदिर का निर्माण किस शताब्दी में हुआ था?",
+      "te": "కోణార్క సూర్య దేవాలయం ఏ శతాబ్దానికి చెందినది?"
+    },
+    "a": {
+      "en": "13th century",
+      "hi": "13वीं शताब्दी",
+      "te": "13వ శతాబ్దం"
+    },
+    "evidence": {
+      "en": "Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres (22 mi) northeast from Puri city on the coastline in Puri district, Odisha, India.",
+      "hi": "कोणार्क सूर्य मंदिर भारत के ओडिशा राज्य के पुरी जिले में समुद्र तट पर, पुरी शहर से लगभग 35 किलोमीटर (22 मील) उत्तर-पूर्व में स्थित कोणार्क कस्बे में एक 13वीं शताब्दी (लगभग 1250 ई.) का ऐतिहासिक सूर्य मंदिर है।",
+      "te": "కోణార్క సూర్యదేవాలయం, 13వ శతాబ్దానికి చెందిన సూర్య దేవాలయం, ఒడిషా ఎర్ర ఇసుకరాతితో నిర్మించారు."
+    },
+    "gold_docs": {
+      "en": "en_0106",
+      "hi": "hi_0106",
+      "te": "te_0106"
+    }
+  },
+  {
+    "qid": "t0060_q1",
+    "topic_id": "t0060",
+    "topic_title": "Kerala",
+    "type": "numeric",
+    "q": {
+      "en": "In which year was the modern state of Kerala established?",
+      "hi": "आधुनिक केरल राज्य की स्थापना किस वर्ष हुई थी?",
+      "te": "ఆధునిక కేరళ రాష్ట్రం ఏ సంవత్సరంలో ఏర్పడింది?"
+    },
+    "a": {
+      "en": "1956",
+      "hi": "1956",
+      "te": "1956"
+    },
+    "evidence": {
+      "en": "It was formed on 1 November 1956 under the States Reorganisation Act, which unified the country's Malayalam-speaking regions into a single state.",
+      "hi": "नवंबर 1956 में तिरुकोच्चि के साथ मलाबार को भी जोड़ा गया और इस तरह वर्तमान केरल की स्थापना हुई।",
+      "te": "రాష్ట్రాల పునర్వ్యవస్థీకరణ చట్టాన్ని అనుసరించి 1956 నవంబరు 1 న కేరళ పూర్తి స్థాయి రాష్ట్రంగా అవతరించింది."
+    },
+    "gold_docs": {
+      "en": "en_0060",
+      "hi": "hi_0060",
+      "te": "te_0060"
+    }
+  },
+  {
+    "qid": "t0006_q1",
+    "topic_id": "t0006",
+    "topic_title": "Golconda",
+    "type": "factoid",
+    "q": {
+      "en": "Which major city is Golconda located near?",
+      "hi": "गोलकोंडा किस प्रमुख शहर के पास स्थित है?",
+      "te": "గోల్కొండ ఏ ప్రధాన నగరానికి సమీపంలో ఉంది?"
+    },
+    "a": {
+      "en": "Hyderabad",
+      "hi": "हैदराबाद",
+      "te": "హైదరాబాద్"
+    },
+    "evidence": {
+      "en": "Golconda (IPA: [ɡoːlkoɳɖɐ]) or Muhammadnagar is a fortified citadel and ruined city located on the western outskirts of Hyderabad, Telangana, India.",
+      "hi": "गोलकोंडा किला या गोलकोण्डा दक्षिणी भारत में, हैदराबाद नगर से पाँच मील पश्चिम स्थित एक दुर्ग तथा ध्वस्त नगर है।",
+      "te": "తెలంగాణ రాష్ట్రం రాజధాని హైదరాబాదుకు 16 కి.మీ. దూరములో ఉంది."
+    },
+    "gold_docs": {
+      "en": "en_0006",
+      "hi": "hi_0006",
+      "te": "te_0006"
+    }
+  },
+  {
+    "qid": "t0006_q2",
+    "topic_id": "t0006",
+    "topic_title": "Golconda",
+    "type": "descriptive",
+    "q": {
+      "en": "How was the original Golconda Fort constructed?",
+      "hi": "गोलकोंडा किले का मूल निर्माण कैसे किया गया था?",
+      "te": "గోల్కొండ కోటను మొదట ఎలా నిర్మించారు?"
+    },
+    "a": {
+      "en": "It was originally built as a small mud fort.",
+      "hi": "इसे शुरू में मिट्टी के किले के रूप में बनाया गया था।",
+      "te": "దీనిని మొదట మట్టి కట్టడంగా నిర్మించారు."
+    },
+    "evidence": {
+      "en": "It was originally a small mud fort built by Pratāparudra of the Kakatiya dynasty.",
+      "hi": "इस पवित्र स्थान के चारों ओर मिट्टी के किले का निर्माण करने वाले शासक काकतीय राजा को जानकारी दी गई।",
+      "te": "వెంటనే ఆ పవిత్ర స్థలములో రాజుగారు ఒక మట్టి కట్టడమును నిర్మించారు."
+    },
+    "gold_docs": {
+      "en": "en_0006",
+      "hi": "hi_0006",
+      "te": "te_0006"
+    }
+  },
+  {
+    "qid": "t0046_q1",
+    "topic_id": "t0046",
+    "topic_title": "Indian cuisine",
+    "type": "factoid",
+    "q": {
+      "en": "Which spice is commonly used in Indian cuisine?",
+      "hi": "भारतीय भोजन में किस सुगंधित मसाले का उपयोग किया जाता है?",
+      "te": "భారతీయ వంటకాలలో ఉపయోగించే ముఖ్యమైన సుగంధ ద్రవ్యం ఏది?"
+    },
+    "a": {
+      "en": "Cardamom",
+      "hi": "इलायची",
+      "te": "యాలుకలు"
+    },
+    "evidence": {
+      "en": "By 3000 BCE, turmeric, cardamom, black pepper and mustard were harvested in India.",
+      "hi": "भारतीय भोजन में बहुत सारे सामग्रीयों का उपयोग होता है, जैसे की दालचीनी, काली मिर्च, लौंग, इलायची का प्रयोग होता है।",
+      "te": "ముఖ్యమైన సుంధ ద్రవ్యాలు పసుపు, లవంగము, యాలుకలు, శొంఠి, దాల్చిన చెక్క, గులాబి రేకులు, నల్ల మిరియాలు, తెల్ల నువ్వులు, గసగసాలు, పలావు ఆకు, కంకుమ పూవ్వు, జల్-జీరా, యెండు కొబ్బరి, కర్పూరం మొదలైనవి."
+    },
+    "gold_docs": {
+      "en": "en_0046",
+      "hi": "hi_0046",
+      "te": "te_0046"
+    }
+  },
+  {
+    "qid": "t0046_q2",
+    "topic_id": "t0046",
+    "topic_title": "Indian cuisine",
+    "type": "descriptive",
+    "q": {
+      "en": "How is Indian cuisine organized across the country?",
+      "hi": "भारतीय भोजन देश के विभिन्न क्षेत्रों में किस प्रकार विभाजित है?",
+      "te": "భారతదేశంలో ప్రాంతాలవారీగా భారతీయ వంటకాలు ఎలా విభజించబడ్డాయి?"
+    },
+    "a": {
+      "en": "It consists of diverse regional cuisines.",
+      "hi": "इसमें विभिन्न क्षेत्रों के विविध प्रकार के व्यंजन शामिल हैं।",
+      "te": "ఇది వివిధ ప్రాంతీయ వంటకాలుగా విభజించబడింది."
+    },
+    "evidence": {
+      "en": "Indian cuisine is not a single homogeneous entity, but consists of the regional cuisines native to the Indian subcontinent.",
+      "hi": "जैसे भारत में विभिन्न प्रकार की विविधता है, वैैसे ही भारतीय भोजन में भी अत्यन्त विविधता है।",
+      "te": "భారతీయ వంటలను ఈ కింది ప్రాంతీయ రకములుగా విభజించవచ్చును."
+    },
+    "gold_docs": {
+      "en": "en_0046",
+      "hi": "hi_0046",
+      "te": "te_0046"
+    }
+  },
+  {
+    "qid": "t0061_q1",
+    "topic_id": "t0061",
+    "topic_title": "Tamil Nadu",
+    "type": "factoid",
+    "q": {
+      "en": "What is the capital of Tamil Nadu?",
+      "hi": "तमिलनाडु की राजधानी क्या है?",
+      "te": "తమిళనాడు రాజధాని ఏది?"
+    },
+    "a": {
+      "en": "Chennai",
+      "hi": "चेन्नई",
+      "te": "చెన్నై"
+    },
+    "evidence": {
+      "en": "Chennai is the state's largest city and capital.",
+      "hi": "इसकी राजधानी चेन्नई है।",
+      "te": "దీని రాజధాని, అతిపెద్ద నగరం చెన్నై."
+    },
+    "gold_docs": {
+      "en": "en_0061",
+      "hi": "hi_0061",
+      "te": "te_0061"
+    }
+  },
+  {
+    "qid": "t0061_q2",
+    "topic_id": "t0061",
+    "topic_title": "Tamil Nadu",
+    "type": "descriptive",
+    "q": {
+      "en": "How is Tamil Nadu geographically situated within India?",
+      "hi": "भारत में तमिलनाडु भौगोलिक रूप से कहाँ स्थित है?",
+      "te": "భారతదేశంలో తమిళనాడు భౌగోళికంగా ఎక్కడ ఉంది?"
+    },
+    "a": {
+      "en": "It is located in the southernmost part of India.",
+      "hi": "यह भारत के सबसे दक्षिणी भाग में स्थित है।",
+      "te": "ఇది భారతదేశంలోని దక్షిణ ప్రాంతంలో ఉంది."
+    },
+    "evidence": {
+      "en": "Tamil Nadu is the southernmost state of India.",
+      "hi": "तमिल नाडु (तमिल: தமிழ்நாடு, अंग्रेज़ी: Tamil Nadu) भारत का सबसे दक्षिणी राज्य है।",
+      "te": "తమిళనాడు దక్షిణ భారతదేశంలో ఒక రాష్ట్రం."
+    },
+    "gold_docs": {
+      "en": "en_0061",
+      "hi": "hi_0061",
+      "te": "te_0061"
+    }
+  }
+]

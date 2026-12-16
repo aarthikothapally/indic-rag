@@ -1,0 +1,99 @@
+{
+    "items": [
+      {
+        "topic_id": "t0038",
+        "type": "factoid",
+        "q": {
+          "en": "Who composed the Ramayana?",
+          "hi": "रामायण की रचना किसने की थी?",
+          "te": "రామాయణాన్ని రచించినవారు ఎవరు?"
+        },
+        "a": {
+          "en": "Valmiki",
+          "hi": "वाल्मीकि",
+          "te": "వాల్మీకి"
+        },
+        "evidence": {
+          "en": "There are two major regional recensions, the northern (N) and the southern (S), which inherited a common oral source from the original composition by Valmiki but evolved profound verbal differences because oral transmission continued along two separate regional pathways for a long period before they were eventually fixed in writing.",
+          "hi": "रामायण (संस्कृत : रामायणम् = राम + आयनम् ; शाब्दिक अर्थ : 'राम की जीवन-यात्रा'), वाल्मीकि द्वारा रचित संस्कृत महाकाव्य है जिसमें श्रीराम की गाथा है।",
+          "te": "రామాయణం భారతీయ వాఙ్మయంలో ఆదికావ్యంగాను, దానిని సంస్కృతంలో రచించిన వాల్మీకి మహాముని ఆదికవిగాను సుప్రసిద్ధం."
+        }
+      },
+      {
+        "topic_id": "t0038",
+        "type": "descriptive",
+        "q": {
+          "en": "How has the Ramayana influenced Indian culture?",
+          "hi": "रामायण ने भारतीय संस्कृति और साहित्य को कैसे प्रभावित किया है?",
+          "te": "రామాయణం భారతీయ సంస్కృతిని ఎలా ప్రభావితం చేసింది?"
+        },
+        "a": {
+          "en": "It strongly influenced Sanskrit poetry, Hindu life, and culture.",
+          "hi": "इसने संस्कृत और अन्य भारतीय भाषाओं के साहित्य पर गहरा प्रभाव डाला है।",
+          "te": "ఇది భారతదేశ చరిత్ర, సంస్కృతి, నడవడిక, నమ్మకాలు మరియు ఆచారాలపై గొప్ప ప్రభావం చూపింది."
+        },
+        "evidence": {
+          "en": "The Ramayana strongly influenced the later Sanskrit poetry and Hindu life and culture.",
+          "hi": "उसके बाद की संस्कृत एवं अन्य भारतीय भाषाओं के साहित्य पर इस महाकाव्य का बहुत प्रभाव है तथा रामकथा को लेकर अनेक 'रामायण' रचे गये।",
+          "te": "24,000 శ్లోకాలతో కూడిన రామాయణం భారతదేశంలో, హిందూ ధర్మం చరిత్ర, సంస్కృతి, నడవడిక, నమ్మకాలు, ఆచారాలపై అనితరమైన ప్రభావం కలిగిఉంది."
+        }
+      },
+      {
+        "topic_id": "t0010",
+        "type": "factoid",
+        "q": {
+          "en": "When was Mahatma Gandhi born?",
+          "hi": "महात्मा गांधी का जन्म कब हुआ था?",
+          "te": "మహాత్మా గాంధీ ఎప్పుడు జన్మించారు?"
+        },
+        "a": {
+          "en": "2 October 1869",
+          "hi": "२ अक्टूबर १८६९",
+          "te": "1869 అక్టోబరు 2"
+        },
+        "evidence": {
+          "en": "Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world.",
+          "hi": "मोहनदास करमचन्द गान्धी का जन्म पश्चिमी भारत में वर्तमान गुजरात के एक तटीय नगर पोरबंदर नामक स्थान पर २ अक्टूबर सन् १८६९ को हुआ था।",
+          "te": "\"మోహన్ దాస్ కరంచంద్ గాంధీ\" 1869 అక్టోబరు 2 వ తేదీన (శుక్ల నామ సంవత్సరం బాధ్రపద బహుళ ద్వాదశి శనివారం) గుజరాత్ లోని పోర్ బందర్ లో ఒక సామాన్య సాంప్రదాయక కుటుంబములో జన్మించాడు."
+        }
+      },
+      {
+        "topic_id": "t0010",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Gandhi fight against injustice?",
+          "hi": "गांधी जी ने अन्याय के विरुद्ध संघर्ष कैसे किया?",
+          "te": "గాంధీ అన్యాయానికి వ్యతిరేకంగా ఎలా పోరాడారు?"
+        },
+        "a": {
+          "en": "He used nonviolent resistance and civil disobedience.",
+          "hi": "उन्होंने अहिंसा पर आधारित सत्याग्रह के माध्यम से संघर्ष किया।",
+          "te": "ఆయన సహాయ నిరాకరణ మరియు సత్యాగ్రహ పద్ధతులను ఉపయోగించి పోరాడారు."
+        },
+        "evidence": {
+          "en": "After two uncertain years in India, where he was unable to start a successful law practice, Gandhi moved to South Africa in 1893 to represent an Indian merchant in a lawsuit.",
+          "hi": "वे सत्याग्रह (व्यापक सविनय अवज्ञा) के माध्यम से अत्याचार के प्रतिकार करने के समर्थक अग्रणी नेता थे, उनकी इस अवधारणा की नींव सम्पूर्ण अहिंसा के सिद्धान्त पर रखी गयी थी जिसने भारत सहित पूरे विश्व में जनता के नागरिक अधिकारों एवं स्वतन्त्रता के प्रति आन्दोलन के लिये प्रेरित किया।",
+          "te": "సహాయ నిరాకరణ, సత్యాగ్రహము అతని ఆయుధాలు."
+        }
+      },
+      {
+        "topic_id": "t0056",
+        "type": "factoid",
+        "q": {
+          "en": "Which Indian state has Bengaluru as its capital?",
+          "hi": "बेंगलुरु किस भारतीय राज्य की राजधानी है?",
+          "te": "బెంగళూరు ఏ భారతీయ రాష్ట్రానికి రాజధాని?"
+        },
+        "a": {
+          "en": "Karnataka",
+          "hi": "कर्नाटक",
+          "te": "కర్ణాటక"
+        },
+        "evidence": {
+          "en": "Bengaluru, also known as Bangalore (its official name until 1 November 2014), is the capital and largest city of the southern Indian state of Karnataka.",
+          "hi": "बेंगलुरु (कन्नड़: ಬೆಂಗಳೂರು, अंग्रेज़ी: Bengaluru), जिसका पूर्व नाम बंगलूर या बंगलौर भी अनाधिकारिक रूप से प्रचलित हैं, भारत के कर्नाटक राज्य की राजधानी है और भारत का तीसरा सबसे बड़ा नगर और पाँचवा सबसे बड़ा महानगरीय क्षेत्र है।",
+          "te": "ఇది కర్ణాటక రాష్ట్రానికి రాజధాని."
+        }
+      }
+    ]
+  }

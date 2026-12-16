@@ -1,0 +1,118 @@
+{
+    "items": [
+      {
+        "topic_id": "t0088",
+        "type": "factoid",
+        "q": {
+          "en": "Who founded the Maurya Empire?",
+          "hi": "मौर्य साम्राज्य की स्थापना किसने की थी?",
+          "te": "మౌర్య సామ్రాజ్యాన్ని స్థాపించినది ఎవరు?"
+        },
+        "a": {
+          "en": "Chandragupta Maurya.",
+          "hi": "चन्द्रगुप्त मौर्य।",
+          "te": "చంద్రగుప్త మౌర్యుడు."
+        },
+        "evidence": {
+          "en": "Chandragupta Maurya (reigned c. 320 BCE – c. 298 BCE) was the founder and the first emperor of the Maurya Empire, based in Magadha (present-day Bihar) in the Indian subcontinent.",
+          "hi": "इन्होंने मौर्य राजवंश की स्थापना की थी।",
+          "te": "చంద్రగుప్త మౌర్యుడు (మౌర్యుడు) (సంస్కృతం: चन्द्रगुप्त मौर्य) మౌర్య సామ్రాజ్య స్థాపకుడు."
+        }
+      },
+      {
+        "topic_id": "t0088",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Chandragupta Maurya establish his empire?",
+          "hi": "चन्द्रगुप्त मौर्य ने अपना साम्राज्य कैसे स्थापित किया?",
+          "te": "చంద్రగుప్త మౌర్యుడు తన సామ్రాజ్యాన్ని ఎలా స్థాపించాడు?"
+        },
+        "a": {
+          "en": "With the assistance and guidance of his mentor Chanakya.",
+          "hi": "अपने गुरु चाणक्य की सहायता और मार्गदर्शन से।",
+          "te": "తన ముఖ్యమంత్రి చాణక్యుడి సలహాతో."
+        },
+        "evidence": {
+          "en": "According to the play Mudrarakshasa, Chandragupta was assisted by his mentor Chanakya, who later became his minister.",
+          "hi": "चन्द्रगुप्त ने अपने गुरु चाणक्य (जिसे कौटिल्य और विष्णु गुप्त के नाम से भी जाना जाता है,जो चन्द्र गुप्त के प्रधानमन्त्री भी थे) के साथ, एक नया साम्राज्य बनाया, राज्यचक्र के सिद्धान्तों को लागू किया, एक बड़ी सेना का निर्माण किया और अपने साम्राज्य की सीमाओं का विस्तार करना जारी रखा।",
+          "te": "వివిధ ఇతిహాసాల ఆధారంగా చంద్రగుప్తుడు తన ముఖ్యమంత్రి చాణక్య (కౌటిల్య అని కూడా పిలుస్తారు) సలహాతో ఒక కొత్తసామ్రాజ్యాన్ని సృష్టించి రాజ్యపాలనా నియమాలను సృష్టించాడు."
+        }
+      },
+      {
+        "topic_id": "t0026",
+        "type": "numeric",
+        "q": {
+          "en": "In which year was the Red Fort recognized as a UNESCO World Heritage Site?",
+          "hi": "लाल किले को यूनेस्को विश्व धरोहर स्थल कब घोषित किया गया?",
+          "te": "ఎర్ర కోటకు యునెస్కో ప్రపంచ వారసత్వ ప్రదేశంగా గుర్తింపు ఏ సంవత్సరంలో లభించింది?"
+        },
+        "a": {
+          "en": "2007.",
+          "hi": "2007 में।",
+          "te": "2007లో."
+        },
+        "evidence": {
+          "en": "The Red Fort, as part of the Red Fort Complex, was recognised as a UNESCO World Heritage Site in 2007.",
+          "hi": "2007 में इसे यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+          "te": "ఎర్ర కోట, ఎర్ర కోట సముదాయంలో భాగంగా, 2007లో యునెస్కో ప్రపంచ వారసత్వ ప్రదేశంగా గుర్తింపు పొందింది."
+        }
+      },
+      {
+        "topic_id": "t0026",
+        "type": "descriptive",
+        "q": {
+          "en": "Why did Emperor Shah Jahan commission the construction of the Red Fort?",
+          "hi": "सम्राट शाहजहाँ ने लाल किले का निर्माण क्यों करवाया?",
+          "te": "చక్రవర్తి షాజహాన్ ఎర్ర కోటను ఎందుకు నిర్మించాడు?"
+        },
+        "a": {
+          "en": "To shift the Mughal capital from Agra to Delhi.",
+          "hi": "मुगल राजधानी को आगरा से दिल्ली स्थानांतरित करने के लिए।",
+          "te": "మొఘల్ రాజధానిని ఆగ్రా నుండి ఢిల్లీకి మార్చడానికి."
+        },
+        "evidence": {
+          "en": "Serving as the main residence of the Mughal emperors, it was commissioned by Emperor Shah Jahan on the 12th of May 1639; the fort was constructed following his decision to shift the Mughal capital from Agra to Delhi.",
+          "hi": "आपको बता दें कि शाहजहां, इस किले को उनके द्वारा बनवाए गए सभी किलों में बेहद आर्कषक और सुंदर बनाना चाहते थे, इसलिए उन्होंने 1638 ईसवी में ही अपनी राजधानी आगरा को दिल्ली शिफ्ट कर लिया था, और फिर तल्लीनता से इस किले के निर्माण में ध्यान देकर इसे भव्य और आर्कषक रुप दिया था।",
+          "te": "చక్రవర్తి షాజహాన్ తన రాజధానిని ఆగ్రా నుండి ఢిల్లీకి మార్చాలని నిర్ణయించుకున్న తర్వాత, 1639 మే 12న ఎర్ర కోట నిర్మాణాన్ని ప్రారంభించాడు."
+        }
+      },
+      {
+        "topic_id": "t0063",
+        "type": "numeric",
+        "q": {
+          "en": "For approximately how many years did Portugal rule Goa?",
+          "hi": "पुर्तगालियों ने गोवा पर लगभग कितने वर्षों तक शासन किया?",
+          "te": "పోర్చుగీసువారు గోవాను సుమారు ఎన్ని సంవత్సరాలు పాలించారు?"
+        },
+        "a": {
+          "en": "Approximately 451 years.",
+          "hi": "लगभग 450 साल।",
+          "te": "సుమారు 450 సంవత్సరాలు."
+        },
+        "evidence": {
+          "en": "Goa became an overseas territory of the Portuguese Empire and part of what was then known as Portuguese India, remaining under Portuguese rule for approximately 451 years until its annexation by India in December 1961.",
+          "hi": "पुर्तगालियों ने गोवा पर लगभग 450 सालों तक शासन किया और 19 दिसंबर 1961 में यह भारतीय प्रशासन को सौंपा गया।",
+          "te": "450 ఏండ్ల తరువాత, 1961లో భారత ప్రభుత్వం సైనికచర్య ద్వారా గోవాను తన అధీనంలోకి తీసుకొన్నది."
+        }
+      },
+      {
+        "topic_id": "t0063",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Goa become part of India?",
+          "hi": "गोवा भारतीय प्रशासन के अधीन कैसे आया?",
+          "te": "గోవా భారతదేశంలో ఎలా భాగమైంది?"
+        },
+        "a": {
+          "en": "India annexed Goa in December 1961.",
+          "hi": "19 दिसंबर 1961 को इसे भारतीय प्रशासन को सौंप दिया गया।",
+          "te": "భారత సైనిక చర్య ద్వారా గోవాను తన ఆధీనంలోకి తీసుకుంది."
+        },
+        "evidence": {
+          "en": "Goa became an overseas territory of the Portuguese Empire and part of what was then known as Portuguese India, remaining under Portuguese rule for approximately 451 years until its annexation by India in December 1961.",
+          "hi": "पुर्तगालियों ने गोवा पर लगभग 450 सालों तक शासन किया और 19 दिसंबर 1961 में यह भारतीय प्रशासन को सौंपा गया।",
+          "te": "450 ఏండ్ల తరువాత, 1961లో భారత ప్రభుత్వం సైనికచర్య ద్వారా గోవాను తన అధీనంలోకి తీసుకొన్నది."
+        }
+      }
+    ]
+  }

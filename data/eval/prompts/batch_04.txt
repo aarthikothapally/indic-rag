@@ -1,0 +1,149 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0074 #####
+
+=== English excerpt (title: Diabetes) ===
+Diabetes mellitus, commonly known as diabetes, is a group of common endocrine diseases characterized by sustained high blood sugar levels. Diabetes tends to progress in severity, and is due to either a reduced production of the hormone insulin by the pancreas or unresponsiveness of bodily cells to insulin's effects. Classic symptoms include the three Ps: polydipsia (excessive thirst), polyuria (excessive urination), and polyphagia (excessive hunger), together with weight loss and blurred vision. If left untreated, the disease can lead to many health complications, including disorders of the cardiovascular system, eye, kidney, and nerves.
+The major types of diabetes are type 1 and type 2. The most common type is type 2. The most common treatment for type 1 is insulin replacement therapy (insulin injections), while anti-diabetic medications (such as metformin and semaglutide or tirzepatide) and lifestyle modifications can be used to manage type 2. Gestational diabetes, a form that sometimes arises during pregnancy, normally resolves shortly after delivery. Type 1 diabetes is an autoimmune condition in which the body's immune system attacks the beta cells (β-cell) in the pancreas, preventing the production of insulin. This condition typically is present from birth or develops early in life. Type 2 diabetes occurs when the body becomes resistant to insulin and thus glucose remains in the bloodstream instead of being absorbed by the cells. Additionally, diabetes can result from other specific causes, such as genetic conditions (monogenic diabetes syndromes like neonatal diabetes and maturity-onset diabetes of the young), diseases affecting the pancreas (such as pancreatitis), or the use of certain medications and chemicals (such as glucocorticoids or other specific drugs, including those used after organ transplantation). 
+
+The number of people worldwide diagnosed as living with diabetes has increased sharply in recent decades, from 200 million in 1990 to 828 million in 2024. Diabetes accounts for some two million deaths each year, and more than half of those affected are unaware of their condition. It affects one in seven of the adult human population, with type 2 diabetes accounting for more than 95% of cases. These numbers have already risen beyond earlier projections of 783 million adults by 2045. The prevalence of the disease continues to increase, most dramatically in low-middle income nations, where it is now the seventh leading cause of death. Rates are similar in women and men. The global expenditure on diabetes-related healthcare is an estimated US$760 billion a year.
+
+Signs and symptoms
+ Common symptoms of diabetes include increased thirst, frequent urination, extreme hunger, and unexplained weight loss. Several other non-specific signs and symptoms may also occur, including fatigue, blurred vision, sweet smelling urine/semen and genital itchiness due to Candida infection. About half of affected individuals may also be asymptomatic. Type 1 
+
+=== Hindi excerpt (title: मधुमेह) ===
+मधुमेह चयापचय संबंधी बीमारियों का एक समूह है जिसमें लंबे समय तक रक्त में शर्करा का स्तर उच्च होता है। उच्च रक्त शर्करा के लक्षणों में अक्सर पेशाब आना होता है, प्यास की बढ़ोतरी होती है, और भूख में वृद्धि होती है। यदि अनुपचारित छोड़ दिया जाता है, मधुमेह कई जटिलताओं का कारण बन सकता है। तीव्र जटिलताओं में मधुमेह केटोएसिडोसिस, नॉनकेटोटिक हाइपरोस्मोलर कोमा, या मौत शामिल हो सकती है। गंभीर दीर्घकालिक जटिलताओं में हृदय रोग, स्ट्रोक, क्रोनिक किडनी की विफलता, पैर अल्सर और आंखों को नुकसान शामिल है। 
+मधुमेह के कारण है या तो अग्न्याशय  पर्याप्त इंसुलिन का उत्पादन नहीं करता या शरीर की कोशिकायें इंसुलिन को ठीक से जवाब नहीं करती।  मधुमेह के चार मुख्य प्रकार हैं:
+
+टाइप 1 डीएम पर्याप्त इंसुलिन का उत्पादन करने के लिए अग्न्याशय की विफलता का परिणाम है। इस रूप को पहले "इंसुलिन-आश्रित मधुमेह मेलाईटस" (आईडीडीएम) या "किशोर मधुमेह" के रूप में जाना जाता था। इसका कारण अज्ञात है।
+ टाइप 2 डीएम इंसुलिन प्रतिरोध से शुरू होता है, एक हालत जिसमें कोशिका इंसुलिन को ठीक से जवाब देने में विफल होती है। जैसे-जैसे रोग की प्रगति होती है, इंसुलिन की कमी भी विकसित हो सकती है।  इस फॉर्म को पहले "गैर इंसुलिन-आश्रित मधुमेह मेलेतुस" (एनआईडीडीएम) या "वयस्क-शुरुआत मधुमेह" के रूप में जाना जाता था। इसका सबसे आम कारण अत्यधिक शरीर का  वजन होना और पर्याप्त व्यायाम न करना है।
+गर्भावधि मधुमेह इसका तीसरा मुख्य रूप है और तब होता है जब मधुमेह के पिछले इतिहास के बिना गर्भवती महिलाओं को उच्च रक्त शर्करा के स्तर का विकास होता है।
+सेकेंडरी डायबिटीज इस प्रकार की डायबिटीज इलाज करने मात्र से ही सही हो सकती है।
+
+कारण व भेद
+आयुर्वेद के अनुसार प्रमेह २० प्रकार के होते हैं जिसमे से १० प्रकार कफ की विकृति से , ६ पित्त की विकृति से एवम  वात दोष की विकृति से उत्पन्न होते हैं । जुवेनाइल डायबिटीस ( juvenile diabetes ) या बच्चों में पाई जाने वाली जन्मजात प्रमेह का कारण माता - पिता द्वारा किये गये निषिद्ध कर्मों का परिणाम भी हो सकती है , यह वर्णन भी आयुर्वेद के ग्रंथों में पाया जाता है । परंतु प्रमेह का मुख्य कारण है- दैनिक जीवन शैली में व्यायाम की कमी और गुरु , स्निग्ध और कवर्ध भोजन का आवश्यकता से अधिक सेवन ।  उत्पत्ति के आधार पर यह रोग दो प्रकार का होता है- सहज प्रमेह ( बिना किसी बाहरी कारण के उत्पन्न हो ) तथा अपथ्यनिमित्तज ( ग़लत खानपान के कारण उत्पन्न)। आयुर्वेद के अनुसार यह एक त्रिदोषज व्याधि है जिसके वातज , पित्तज या कँफज प्रमेह आदि भेद होते है । आम तौर पर इसे दोष की प्रधानता के अनुसार यह कफज़ , पित्तज , वातज , कफपित्तज , वातकफज , पित्तवातज भी हो सकता है । इसके अलावा यह रोग तीनों दोषों के प्रादुर्भाव से उत्पन्न वात - पित्त - कफज भी हो सकता है ।
+सुश्रुत के अनुसार दोष की प्रधानता इस रोग की अभिवृद्धि की निर्धारक हैं । कफ प्रधान दोष में रोगी को अधिक नींद का आना , भूख का ना लगना , अपच , वमन , खाँसी और बहती नाक का होना , ये सभी लक्षण दिखाई पड़ते हैं । पित्तज दोष में पेशाब में जलन , शरीर में ताप , अधिक प्यास लगना , अम्लता , चक्कर आना , अनिद्रा , हृदय में जलन जबकि वातज में ऊपर की ओर वात का वेग , शरीर में कंपन , शुष्कता , हृदय में जकड़न , श्वास लेने में कष्ट का अनुभव इत्यादि लक्षण पाए जाते है ।
+
+संकेत और लक्षण
+मधुमेह  के लक्षण
+मधुमेह के सबसे आम संकेतो में शामिल है :
+
+बहुत ज्यादा और बार बार प्यास लगना
+बार बार पेशाब आना
+लगातार भ
+
+=== Telugu excerpt (title: మధుమేహం) ===
+మధుమేహం లేదా చక్కెర వ్యాధిని వైద్య పరిభాషలో డయాబెటిస్ మెల్లిటస్ అని వ్యవహరిస్తారు. డయాబెటిస్ అని కూడా అనబడే ఈ వ్యాధి, ఇన్స్యులిన్ హార్మోన్ స్థాయి తగ్గడం వల్ల కలిగే అనియంత్రిత మెటబాలిజం, రక్తంలో అధిక గ్లూకోజ్ స్థాయి వంటి లక్షణాలతో కూడిన ఒక రుగ్మత . అతిమూత్రం (పాలీయూరియా), దాహం ఎక్కువగా వేయడం (పాలీడిప్సియా), మందగించిన చూపు, కారణం లేకుండా బరువు తగ్గడం, బద్ధకం దీని ముఖ్య లక్షణాలు. మధుమేహం లేదా చక్కెర వ్యాధిని సాధారణంగా రక్తంలో మితి మీరిన చక్కెర స్థాయిని బట్టి గుర్తిస్తారు. ప్రపంచ ఆరోగ్య సంస్థ గణాంకాల ప్రకారం భారత దేశం, చైనా, అమెరికా సంయుక్త రాష్ట్రాలలో అత్యధికంగా ఈ వ్యాధి ప్రబలి ఉన్నది . ఈ వ్యాధిని పూర్తిగా తగ్గించే మందులు లేవు. జీవితాంతం తగిన జాగ్రత్తలు తీసుకొన్నట్లయితే దీన్ని అదుపులో ఉంచుకోవడం సాధ్యం.
+ప్రపంచ ఆరోగ్య సంస్థ గుర్తించిన మూడు డయాబెటిస్ మెల్లిటస్ రకాలు: వివిధ రకాల కారణాల వల్ల కలిగే డయాబెటిస్ మెల్లిటస్ టైప్ 1, డయాబెటిస్ మెల్లిటస్ టైప్ 2, జెస్టేషనల్ డయాబెటిస్ (గర్భిణీలలో వచ్చే డయాబెటిస్) . అయినా, అన్ని రకాల మధుమేహాలకు మూల కారణం క్లోమ గ్రంధిలోని బీటా కణాలు పెరిగిన గ్లూకోస్ స్థాయిని అరికట్టడానికి సరిపడినంత ఇన్సులిన్‌ను ఉత్పత్తి చేయలేకపోవడమే . మొదటి రకం డయాబెటిస్ సాధారణంగా బీటా కణాలను మన శరీరం స్వయంగా నాశనం చేయడం (ఆటోఇమ్యూనిటీ) వల్ల కలుగుతుంది. రెండవ రకం డయాబెటిస్‌లో ఇన్సులిన్ నిరోధకత వస్తుంది. దీనివల్ల అధికంగా ఇన్సులిన్ కావలసి వస్తుంది, బీటా కణాలు ఈ డిమాండ్ తట్టుకోలేనప్పుడు డయాబెటిస్ కలుగుతుంది. జెస్టేషనల్ డయాబెటిస్‌లో కూడా ఇన్సులిన్ నిరోధకత అగుపిస్తుంది.
+జెస్టేషనల్ డయాబెటిస్ సర్వసాధారణంగా ప్రసవం తర్వాత తగ్గిపోతుంది, కానీ మొదటి రకం, రెండవ రకం మధుమేహాలు మాత్రం దీర్ఘకాలికంగా ఉంటాయి. 1921లో ఇన్సులిన్ అందుబాటులోకి రావడంతో అన్ని రకాలను నియంత్రించడం సాధ్యమయ్యింది. ఆహార అలవాట్ల మార్పు కూడా భాగమయినప్పటికీ, ఇన్సులిన్ ఉత్పత్తి లేని మొదటి రకాన్ని నియంత్రించడానికి ఇన్సులిన్ ఇంజెక్షన్ ఇవ్వటం తప్పనిసరి మార్గం. రెండవ రకం ఆహార అలవాట్ల మార్పు, ఆంటీడయాబెటిక్ మందుల వాడకం వల్ల, అప్పుడప్పుడు ఇన్సులిన్ వాడకం వల్ల నియంత్రించవచ్చు. ఇంతకుమునుపు ఇన్సులిన్ పందుల క్లోమాల నుండి తీయబడేది, ప్రస్తుతము చాలా వరకు ఇన్సులిన్ ఉత్పత్తి జెనెటిక్ ఇంజనీరింగ్ ద్వారా జరుగుతుంది. ఈ జెనెటిక్ ఇంజనీరింగ్ పద్ధతులవల్ల ఉత్పత్తి చేయబడే ఇన్సులిన్ మానవ సహజ ఇన్సులిన్‌కు పూర్తి కాపీగా గాని, వివిధ ఆన్‌సెట్ అఫ్ యాక్షన్, యాక్షన్ చూపబడే సమయం ఉండే విధంగా తయారుచేయబడుతున్నాయి. ఇన్సులిన్‌ను ఇన్సులిన్ పంపు‌ల ద్వారా నిర్విరామంగా అవసరానికి తగిన విధంగా సరఫరా చేయవచ్చు.
+డయాబెటిస్ వల్ల అనేక కాంప్లికేషన్స్ వస్తాయి. త్వరగా, తీవ్రంగా (అక్యూట్) వచ్చే కాంప్లికేషన్స్‌ హైపోగ్లైసీమియా, కీటో అసిడోసిస్ లేదా నాన్‌కీటోటిక్ హైపర్‌ఆస్మొలార్ కోమా వ్యాధిని సరిగా నియంత్రించుకోకపోతే రావచ్చు. తీవ్రమైన దీర్ఘకాలిక కాంప్లికేషన్స్‌గా హృద్రోగాలు (రెట్టింపు ఆపద), దీర్ఘకాలిక మూత్రపిండాల బలహీనత, డయాబెటిక్ రెటినోపతి (రెటీనా చెడిపోవడం తద్వారా అంధత్వము కలుగుతుంది), డయాబెటిక్ న్యూరోపతి (చాలా రకాలైన నాడీ కణాలు చెడిపోవడం), సూక్షనాళికలు చెడిపోవడం వల్ల కలిగే పురుషత్వ లోపం, గాయాలు త్వరగా మానకపోవడం ముఖ్యమైనవి. గాయాలు సరిగా మానకపోవడం వల్ల ముఖ్యంగా కాళ్ళలో గాంగ్రీన్ రావడం వల్ల ఒక్కోసారి అవిటితనం కూడా రావచ్చు. డయాబెటిస్‌పై సరైన నియంత్రణ, రక్తపోటును అదుపులో ఉంచుకోవడం, దైనందిన విషయాలలో మార్పులు చేసుకోవడం వల్ల (సిగరెట్లు మానివేయడం లాంటివి), ఆరోగ్యకరమైన 
+
+##### TOPIC t0009 #####
+
+=== English excerpt (title: Vijayanagara Empire) ===
+The Vijayanagara Empire, also known as the Karnāta Empire, was a late medieval Hindu empire that ruled much of Southern India. It was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty.
+The empire rose to prominence following the disruption caused by the Delhi Sultanate incursions into the Deccan during the early 14th century. At its territorial peak under Krishnadevaraya (r. 1509–1529), it held primacy across the peninsula, pushing the  Deccan sultanates north of the Tungabhadra–Krishna doab and annexing coastal Gajapati territories up to the Krishna River. At its greatest extent, its domain encompassed moddern Karnataka, Andhra Pradesh, Tamil Nadu, Goa, southern Kerala and some parts of Telangana and southern Maharashtra.
+The empire survived until 1646, though its central authority diminished sharply following its defeat by allied Deccan Sultanates at the Battle of Talikota in 1565. The empire took its name from the capital city of Vijayanagara (near modern Hampi), whose extensive ruins are designated a UNESCO World Heritage Site. Chronicles by foreign visitors—including Domingo Paes, Fernão Nunes, Niccolò de' Conti, and Abdur Razzak—along with indigenous epigraphy and archeological excavations, form the primary documentary record of the empire.
+Its architectural legacy is visible across India, characterized by a synthesis of earlier Chalukya, Hoysala, Pandya, and Chola forms in monumental temple complexes. They feature tall gateway towers (rajagopurams), and pillared halls (mandapas). State-sponsored irrigation canals and reservoirs supported intense agriculture and urban growth. Court patronage also stimulated literary production in Kannada, Telugu, Tamil, and Sanskrit with topics such as astronomy, mathematics, medicine, fiction, musicology, historiography and theater gaining popularity. Carnatic music developed into its classical structural framework during this era. 
+
+Name
+'Vijayanagara' translates as 'City of Victory'. Contemporary inscriptions and literature frequently referred to the kingdom as 'Karnata Rajya' ('Karnata Kingdom'),  as seen in Krishnadevaraya's Sanskrit drama Jambavati Kalyanam and Ramarajabhushana's Telugu work Vasu Charitamu. Early Portuguese and European chroniclers commonly designated the realm the "The Kingdom of Narsinga", an epithet derived from the Saluva ruler Narasimha Deva Raya or Narasimha Raya II.
+
+History
+Background and origin theories
+Prior to the raise of Vijayanagara, the major Hindu kingdoms of the Deccan and peninsular India—the Seunas (Yadava Empire) of Devagiri, the Kakatiya dynasty of Warangal, the Pandyan Empire of Madurai, and the Hoysalas of Belur—were subjected to repeated raids and territorial annexations by the Delhi Sultanate during the reigns of Alauddin Khalji (his general Malik Kafur) and Muhammad bin Tughluq. In the Tungabhadra basin, local commanders established the short-lived Kampili kingdom in the 1320s, which fell to Tughluq forces around 1327–1328
+
+=== Hindi excerpt (title: विजयनगर साम्राज्य) ===
+विजयनगर साम्राज्य (संस्कृत: विजयनगरसाम्राज्यम् ) (जिसे कर्णाट साम्राज्य और पुर्तगालियों द्वारा 'बिसनेगर साम्राज्य' भी कहा जाता था) भारत के डेक्कन(दक्खन) क्षेत्र में स्थित था।  यह 1336 में संगमा  राजवंश के दो भाई हरिहर राय और बुक्का राय, द्वारा स्थापित किया गया था।
+विजयनगर साम्राज्य (1336-1646) मध्यकालीन का एक साम्राज्य था। इसके राजाओं ने 310 वर्ष तक राज किया। इसका वास्तविक नाम कर्नाटक साम्राज्य था। इसकी स्थापना हरिहर और बुक्का राय नामक दो भाइयों ने की थी। पुर्तगाली इस साम्राज्य को बिसनागा राज्य के नाम से जानते थे।
+लगभग सवा दो सौ वर्ष के उत्कर्ष के बाद सन 1565 में इस राज्य की भारी पराजय हुई और राजधानी विजयनगर को जला दिया गया। उसके पश्चात क्षीण रूप में यह 70 वर्ष और चला। राजधानी विजयनगर के अवशेष आधुनिक कर्नाटक राज्य में हम्पी शहर के निकट पाये गये हैं और यह एक विश्व विरासत स्थल है। पुरातात्त्विक खोज से इस साम्राज्य की शक्ति तथा धन-सम्पदा का पता चलता है।
+
+परिचय
+दक्षिण भारत के नरेश मुगल सल्तनत के दक्षिण प्रवाह को रोकने में बहुत सीमा तक असफल रहे। मुग़ल उस भूभाग में अधिक काल तक अपनी विजयपताका फहराने में समर्थ रहे। यही कारण है कि दक्षिणपथ के इतिहास में विजयनगर राज्य को विशेष स्थान दिया गया है।
+दक्षिण भारत की कृष्णा नदी की सहायक तुंगभद्रा को इस बात का गर्व है कि विजयनगर उसकी गोद में पला। और विजयनगर को साम्राज्य में बदलने में योगदान है भारत के देशभक्त रक्षक कृष्ण देव राय का। उन्होंने नदी के किनारे प्रधान नगरी हंपी पर महज 300 सैनिकों के साथ हमला किया और बेहतरीन रणनीति के साथ सफल हुए। विजयनगर के पूर्वी दिशा के पड़ोसी राज्य के होयसल नरेशों का प्रधान स्थान था हंपी । इस हमले के बाद वह किसी भी हाल में विजयनगर का उदय नहीं देखना चाह रहे थे। क्योंकि विजयनगर के पूर्वगामी पड़ोसी राज्य होयसल नरेशों का प्रधान स्थान यहीं था। लेकिन होयसल यह सोचकर निश्चिंत थे की विजयनगर से होयसल राज्यों का मार्ग दुर्गम है इसलिए उत्तर के महान सम्राट धनानंद भी दक्षिण में विजय करने का संकल्प पूरा न कर सके।
+द्वारसमुद्र के शासक वीर वल्लाल तृतीय ने दिल्ली सुल्तान द्वारा नियुक्त कम्पिलि के शासक मलिक मुहम्म्द के विरुद्ध लड़ाई छेड़ दी। ऐसी परिस्थिति में दिल्ली के सुल्तान ने मलिक मुहम्मद की सहायता के लिए दो (हिन्दू) कर्मचारियों को नियुक्त किया जिनके नाम हरिहर तथा बुक्क थे उस समय कृष्णदेव राया ने वीर वल्लाल को समझाने की कोशिश की मगर सफल नहीं हुए। बाद में वे दिल्ली सुल्तान से मिल कर अपने दोनों भाइयों को शामिल करते हुए कृष्ण देव राय के स्वतंत्र विजयनगर राज्य पर हमला किया मगर तीनों सेनाओं को पराजय का मुख देखना पड़ा । सन् 1336 ई. में कृष्ण देव राय के आचार्य  हरिहर ने वैदिक रीति से शंकर प्रथम का राज्याभिषेक संपन्न किया और तुंगभद्रा नदी के किनारे विजयनगर नामक नगर का निर्माण किया।
+
+विजयनगर राज्य में विभिन्न तरह के मन्त्रालय बनाए गये जिसमें शासन मन्त्रालय भी था जिसका इस्तेमाल तब होता था जब राजा सही फैसला न ले पाए। विजयनगर में प्रतापी एवं शक्तिशाली नरेशों की कमी न थी। युद्धप्रिय होने के अतिरिक्त, सभी हिन्दू संस्कृति के रक्षक थे। स्वयं कवि तथा विद्वानों के आश्रयदाता थे। कृष्ण देव राय संगम नामक चरवाहे के पुत्र थे उनको उनके राज्य से निकाल दिया गया था । अतएव उन्होने संगम सम्राट् के नाम से शासन  किया। विजयनगर राज्य के संस्थापक शंकर प्रथभ ने थोड़े समय के पश्चात् अपने वरिष्ठ तथा योग्य बन्धु महादेव राय को राज्य का उ
+
+=== Telugu excerpt (title: విజయనగర సామ్రాజ్యం) ===
+విజయనగర సామ్రాజ్యాన్ని (కర్ణాట సామ్రాజ్యం అని,  పోర్చుగీసువారు బిస్నెగర్ రాజ్యం కూడా పిలుస్తారు). ఇది దక్షిణ భారతదేశంలోని దక్కను పీఠభూమి ప్రాంతంలో ఉంది. దీనిని 1336 లో సంగమ రాజవంశానికి చెందిన మొదటి హరిహర రాయుడు, సోదరుడు మొదటి బుక్క రాయుడు స్థాపించారు. పౌరాణికంగా వీరు యాదవ వంశానికి చెందిన చంద్రవంశ క్షత్రియులుఅయితే  ఐతిహాసికంగా కర్ణాటక నాయక్ వంశానికి చెందినవారు. 11 వ శతాబ్దం చివరి నాటికి ఇస్లామికు దండయాత్రలను నివారించడానికి దక్షిణాది శక్తుల ప్రయత్నాల పరాకాష్ఠగా ఈ సామ్రాజ్యం ప్రాముఖ్యతను సంతరించుకుంది. ఇది 1646 వరకు కొనసాగినప్పటికీ 1565 లో తళ్ళికోట యుద్ధంలో దక్కను సుల్తానేట్ల సంయుక్త సైన్యాలుతో జరిగిన పోరాటంలో ఓటమి తరువాత దాని శక్తి క్షీణించింది. ఈ సామ్రాజ్యం దాని రాజధాని విజయనగరం పేరు మీద ఉంది. దీని శిథిలాలు ప్రస్తుత హంపి పరిసరాలలో ఉన్నాయి. హంపి ప్రపంచ వారసత్వ సంపదగా గుర్తించబడింది. డొమింగో పేసు, ఫెర్నావో నూన్సు, నికోలో డా కాంటి వంటి మధ్యయుగ ఐరోపా ప్రయాణికుల రచనలు, స్థానిక భాషలలోని సాహిత్యం దాని చరిత్ర గురించి కీలకమైన సమాచారాన్ని అందిస్తాయి. విజయనగరం వద్ద జరిపిన పురావస్తు త్రవ్వకాలలో సామ్రాజ్యం శక్తి, సంపద వెల్లడయ్యాయి.
+దక్షిణ భారతదేశంలో విస్తరించిన సామ్రాజ్యం వారసత్వసంబంధిత అనేక స్మారక చిహ్నాలను కలిగి ఉంది. వీటిలో బాగా తెలిసినది హంపి వద్ద ఉన్న నిర్మాణ సమూహం. దక్షిణ, మధ్య భారతదేశంలో వివిధ ఆలయ నిర్మాణ సంప్రదాయాలు విజయనగర నిర్మాణకళా శైలిలో నిర్మితమయ్యాయి. ఈ సంశ్లేషణ హిందూ దేవాలయాల నిర్మాణ ఆవిష్కరణలకు ప్రేరణనిచ్చింది. విజయనగరపాలన సమర్థవంతమైన పరిపాలన, శక్తివంతమైన విదేశీ వాణిజ్యం, నీటిపారుదల, నీటి నిర్వహణ వ్యవస్థ వంటి కొత్త సాంకేతిక పరిజ్ఞానాన్ని తీసుకువచ్చింది. సామ్రాజ్యం ప్రోత్సాహంతో కన్నడ, తెలుగు, తమిళం, సంస్కృతంలో లలిత కళలు, సాహిత్యం కొత్త ఎత్తులకు చేరుకోగలిగింది. ప్రస్తుత రూపంలో కర్ణాటక సంగీతం ఉద్భవించింది. విజయనగర సామ్రాజ్యం దక్షిణ భారత చరిత్రలో హిందూ మత ప్రచారం చేయడం ద్వారా దక్షిణ భరతదేశాన్ని సమైక్యపరచి ప్రాంతీయతను అధిగమించింది.
+
+పేరు వెనుక చరిత్ర
+విజయనగర సామ్రాజ్యానికి మరొక పేరు కర్ణాట రాజ్య (కర్ణాట సామ్రాజ్యం). దీనిని కొన్ని శాసనాలు,  విజయనగర కాలంలోని సాహిత్య రచనలు, సంస్కృత రచన జాంబవతి కళ్యాణం, కృష్ణదేవరాయ, తెలుగు రచన వాసు చరితములు సాక్ష్యంగా ఉన్నాయి.
+
+ఆనెగొంది
+విజయనగర సామ్రాజ్యాన్ని హరిహర (హక్క), బుక్క అనే అన్నదమ్ములు 1336 లో స్థాపించారు. వారి రాజధాని మొదట ఆనెగొంది. ఇది ప్రస్తుతము తుంగభద్ర ఉత్తర తీరమున ఒక చిన్న పల్లె. సామ్రాజ్యము బుక్కరాయని పరిపాలనలో అభివృద్ధి చెందిన తరువాత రాజధానిని తుంగభద్ర దక్షిణ తీరమునగల విజయనగరమునకు తరలించారు. ఈ సామ్రాజ్యం 1082 నుండి 1660 వరకు వర్ధిల్లింది. చివరి శతాబ్దాన్ని దీనికి క్షీణదశగా చెప్పుకోవచ్చు. సుల్తానుల సమాఖ్య వీరిని తళ్ళికోట యుద్ధంలో దారుణంగా ఓడించింది. సుల్తానుల సైన్యం రాజధానిని ఆరునెలల పాటు కొల్లగొట్టి, నేలమట్టం చేసింది. ఈ సామ్రాజ్యపు స్థాపన వివరాలూ, దాని చరిత్రలో ఎక్కువ భాగం అస్పష్టంగా ఉన్నాయి; కానీ దాని శక్తీ, ఆర్ధిక పుష్టిని పోర్చుగీసు యాత్రికులైన డోమింగో పేస్‌, నూనిజ్‌ వంటి వారే కాక మరి కొందరు కూడా నిర్ధారించారు.
+రాయలవారి రెండో రాజధాని పెనుగొండ. ప్రస్తుతం గంగావతి, ఆనెగొందిలో రాయల వంశానికి చెందిన 17వ తరం వారున్నారు. ఆనెగొందిలో ఏ ఇంట్లో పెళ్లి జరిగినా రాయల వారి ఇంటి నుంచే తాళిబొట్టు వెళుతుంది. ముస్లింలు సైతం ఏ పండుగ వచ్చినా నమాజ్ చేసిన తర్వాత నేరుగా రాయలవారి ఇంటికే వెళ్లి వారికి శుభాకాంక్షలు చెప్పిన తర్వ
+
+##### TOPIC t0090 #####
+
+=== English excerpt (title: Shivaji) ===
+Shivaji I (Shivaji Shahaji Bhonsale, Marathi pronunciation: [ʃiˈʋaːdʑiː ˈbʱos(ə)le]; c. 19 February 1630 – 3 April 1680) was an Indian ruler and a member of the Bhonsle dynasty. Shivaji inherited a fiefdom (Marathi: Jagir) from his father who served as a retainer for the Sultanate of Bijapur, which later formed the genesis of the Maratha Kingdom. In 1674, he was formally crowned the Chhatrapati of his realm at Raigad Fort.
+Shivaji offered passage and his service to the Mughal emperor Aurangzeb to invade the declining Sultanate of Bijapur. After Aurangzeb's departure for the north due to a war of succession, Shivaji conquered territories ceded by Bijapur in the name of the Mughals. Following his defeat at the hands of Jai Singh I in the Battle of Purandar, Shivaji entered into vassalage with the Mughal empire, assuming the role of a Mughal chief. During this time Shivaji also wrote a series of letters apologising to Mughal emperor Aurangzeb for his actions and requested additional honors for his services. He was later conferred with the title of Raja by the emperor. He undertook military expeditions on behalf of the Mughal Empire for a brief duration.
+In 1674, Shivaji was crowned as the king despite opposition from local Brahmins. Shivaji employed people of all castes and religions, including Muslims and Europeans, in his administration and armed forces. Over the course of his life, Shivaji engaged in both alliances and hostilities with the Mughal Empire, the Sultanate of Golconda, the Sultanate of Bijapur and the European colonial powers. Shivaji's military forces expanded the Maratha sphere of influence, capturing and building forts, and forming a Maratha navy.
+Shivaji's legacy was revived by Jyotirao Phule about two centuries after his death. Later on, he came to be glorified by Indian nationalists such as Bal Gangadhar Tilak, and appropriated by Hindutva activists.
+
+Early life
+Shivaji was born in the hill-fort of Shivneri near Junnar, which is now in Pune district. Scholars disagree on his date of birth; the Government of Maharashtra lists 19 February as a holiday commemorating Shivaji's birth (Shivaji Jayanti). Shivaji was named after a local deity, the Goddess Shivai Devi.
+Shivaji belonged to a Maratha family of the Bhonsle clan. Shivaji's father, Shahaji Bhonsle, was a Maratha general who served the Deccan Sultanates. His mother was Jijabai, the daughter of Lakhuji Jadhavrao of Sindhkhed, a Mughal-aligned sardar claiming descent from a Yadava royal family of Devagiri. His paternal grandfather Maloji (1552–1597) was an influential general of Ahmadnagar Sultanate, and was awarded the epithet of "Raja". He was given deshmukhi rights of Pune, Supe, Chakan, and Indapur to provide for military expenses. He was also given Shivneri fort for his family's residence (c. 1590).
+At the time of Shivaji's birth, power in the Deccan was shared by three Islamic sultanates: Bijapur, Ahmednagar and Golkonda; and the Mughal Empire. Shahaji often changed his lo
+
+=== Hindi excerpt (title: शिवाजी) ===
+छत्रपति शिवाजीराजे भोसले  (१६३० -१६८० ई.) भारत के एक महान  राजा एवं रणनीतिकार थे जिन्होंने १६७४ ई. में पश्चिम भारत में हिन्दवी स्वराज या मराठा साम्राज्य की नींव रखी। इसके लिए उन्होंने मुगल साम्राज्य के शासक औरंगज़ेब से संघर्ष किया। सन् १६७४ में रायगढ़ में उनका राज्याभिषेक हुआ और वह "छत्रपति" बने।
+छत्रपती शिवाजी महाराज ने अपनी अनुशासित सेना एवं सुसंगठित प्रशासनिक इकाइयों की सहायता से एक योग्य एवं प्रगतिशील प्रशासन प्रदान किया। उन्होंने समर-विद्या में अनेक नवाचार किए तथा छापामार युध गोरिल्ला युद्धनीति Guerilla Warfare) की नई शैली (शिवसूत्र) विकसित की। गोरिल्ला युद्धनीति/छापामार युद्धनीति के जनक मराठा ही थे। उन्होंने प्राचीन हिन्दू राजनीतिक प्रथाओं तथा दरबारी शिष्टाचारों को पुनर्जीवित किया और मराठी एवं संस्कृत को राजकाज की भाषा बनाया। वे भारतीय स्वाधीनता संग्राम में नायक के रूप में स्मरण किए जाने लगे। बाल गंगाधर तिलक ने राष्ट्रीयता की भावना के विकास के लिए शिवाजीराजे जन्मोत्सव की शुरुआत की
+मालोजीराजे भोसले (१५५२-१५९७) अहमदनगर सल्तनत के एक प्रभावशाली जनरल थे, पुणे चाकण और इंदापुर के देशमुख थे। मालोजीराजे के बेटे शहाजीराजे भी बीजापुर सुल्तान के दरबार में बहुत प्रभावशाली राजनेता थे। शहाजी राजे अपने पत्नी जिजाबाई से शिवाजी का जन्म हुआ।
+
+आरम्भिक जीवन
+शिवाजी का जन्म १९ फरवरी, १६३० को शिवनेरी दुर्ग में हुआ था। उनके पिता शाहजीराजे भोंसले एक शक्तिशाली सामंत राजा एवं कूर्मि कुल में जन्मे थे। उनकी माता जिजाबाई जाधवराव कुल में उत्पन्न असाधारण प्रतिभाशाली महिला थीं। शिवाजी के बड़े भाई का नाम सम्भाजीराजे था जो अधिकतर समय अपने पिता शहाजीराजे भोसले के साथ ही रहते थे। शहाजीराजे कि दूसरी पत्नी तुकाबाई मोहिते थीं। उनसे एक पुत्र हुआ जिसका नाम व्यंकोजीराजे था। शिवाजी महाराज के चरित्र पर माता-पिता का बहुत प्रभाव पड़ा। उनका बचपन उनकी माता के मार्गदर्शन में बीता। उन्होंने राजनीति एवं युद्ध की शिक्षा ली थी। वे उस युग के वातावरण और घटनाओं को भली प्रकार समझने लगे थे। उनके हृदय में स्वाधीनता की लौ प्रज्ज्वलित हो गयी थी। उन्होंने कुछ स्वामिभक्त साथियों का संगठन किया। शिवाजी की माता जीजाबाई बड़ी ही धार्मिक प्रवृत्ति की थी| उनका इनके जीवन पर अत्यधिक अच्छा प्रभाव पड़ा|
+
+वैवाहिक जीवन
+शिवाजी का विवाह सन् १४ मई १६४० में सइबाई निंबाळकर (सई भोसले) के साथ लाल महल, पुणे में हुआ था। सई भोसले शिवाजी की पहली और प्रमुख पत्नी थीं। वह अपने पति के उत्तराधिकारी सम्भाजी की मां थीं। शिवाजी ने कुल ८ विवाह किए थे। वैवाहिक राजनीति के जरिए उन्होंने सभी मराठा सरदारों को एक छत्र के नीचे लाने में सफलता प्राप्त की।
+शिवाजी की पत्नियाँ:
+
+सईबाई निंबालकर – (सम्भाजी, रानूबाई, सखूबाई, अंबिकाबाई)
+सोयराबाई मोहिते– (राजाराम, दीपाबाई )
+सकवरबाई गायकवाड – (कमलाबाई)
+सगुणाबाई शिर्के – (राजकुवरबाई)
+पुतलाबाई पालकर
+काशीबाई जाधव
+लक्ष्मीबाई विचारे
+गुंवांताबाई इंगले
+
+सैनिक वर्चस्व का आरम्भ
+उस समय बीजापुर का राज्य आपसी संघर्ष तथा विदेशी आक्रमण काल के दौर से गुजर रहा था। ऐसे साम्राज्य के सुल्तान की सेवा करने के बदले उन्होंने मावलों को बीजापुर के खिलाफ़ संगठित करने लगे। मावल प्रदेश पश्चिम घाट से जुड़ा है और कोई १५० किलोमीटर लम्बा और ३० किलोमीटर चौड़ा है। वे संघर्षपूर्ण जीवन व्यतीत करने के कारण कुशल योद्धा माने जाते हैं। इस प्रदेश में मराठा और सभी जाति के लोग रहते हैं। शिवाजी महाराज इन सभी जाति के लोगों को लेकर मावलों (मावळा) ना
+
+=== Telugu excerpt (title: ఛత్రపతి శివాజీ) ===
+ఛత్రపతి శివాజీగా ఖ్యాతి పొందిన శివాజీ రాజే భోంస్లే (1627 ఫిబ్రవరి 19 - 1680 ఏప్రిల్ 3) పశ్చిమ భారతదేశాన మరాఠా సామ్రాజ్యాన్ని నెలకొల్పి మొఘల్ సామ్రాజ్యాన్ని ఎదిరించాడు.తెలుగు సంవత్సరం, 1674 సంవత్సరం, హిందూ నెల జ్యేష్ఠ శుద్ధ త్రయోదశి నాడు ఛత్రపతి శివాజీ పట్టాభిషేక వార్షికోత్సవం జరిగిన సందర్భంగా హిందూ సామ్రాజ్య దివాస్ జరుపుకుంటారు.
+
+ఉపోద్ఘాతం
+శివాజీ తండ్రి అయిన షాహాజీ నిజాంషాహీల ప్రతినిధిగా ఉంటూ మొఘల్ రాజులను వ్యతిరేకిస్తూ యుద్ధాల్లో పాల్గొనేవాడు. నిజాంషాహీలపైన షాజహాన్ దండయాత్ర చేసినపుడు షాహాజి సైనికులను బలోపేతం చేయడంలో కీలక పాత్ర వహించాడు. తన ఆదేశాలను ధిక్కరించినందుకు లఖూజీ జాదవ్‌రావ్ అనే మరాఠా యోధుణ్ణి నిజాంషాహీ ప్రభువు హత్య చేయించాడు. ఇది నచ్చని షాహాజీ నిజాంషాహీ ప్రభువు పైన తిరుగుబాటు బావుటా ఎగురవేసి స్వతంత్ర మరాఠా సామ్రాజ్యానికి నాంది పలికాడు.
+
+బాల్యం
+శివాజీ సా.శ. 1630 ఫిబ్రవరి 19వ సంవత్సరం వైశాఖమాసపు శుక్లపక్ష తదియనాడు పూణే జిల్లాలోని జున్నార్ పట్టణం దగ్గర శివనేరి కోటలో షాహాజీ, జిజియాబాయి దంపతులకు జన్మించాడు. వీరు మహారాష్ట్రలోని వ్యవసాయం చేసుకునే భోస్లే కులానికి చందినవారు. శివాజీ తల్లి జిజియాబాయి యాదవ క్షత్రియ వంశమునకు చెందిన ఆడ పడుచు. (దేవగిరి మరాఠా యాదవ రాజుల వంశము). శివాజీకి ముందు పుట్టిన అందరూ మృతి చెందగా ఆమె పూజించే దేవత అయిన శివై పార్వతి పేరు శివాజీకు పెట్టింది.
+షాహాజీ నిజాంలను ఓడించి గెలుచుకున్న ప్రాంతాల్లో సామ్రాజ్యాన్ని నెలకొల్పడానికి ప్రయత్నిస్తుండగా, మొఘలులు ఆదిల్షాతో కలసి షాహాజీని ఓడించారు. ఆదిల్షాతో సంధి ప్రకారం షాహాజి ప్రస్తుత బెంగుళూరు ప్రాంతాన్ని జాగీరుగా పొంది, పూణే వదిలి వెల్లవలసి వచ్చింది. షాహాజీ పూణేలో తనకున్న జాగీరును వదులుకోవలసిన అవసరం లేకుండా ఒప్పందం కుదుర్చుకొన్నాడు.
+
+సామ్రాజ్య అంకురార్పణ
+షాహాజీ పూణేలో తన జాగీరు వ్యవహారాలను తన భార్యకు అప్పగించి యువకుడయిన శివాజీకి రాజనీతి వ్యవహారాలు నేర్పడానికి కొందరు ముఖ్య అనుచరులతో కలసి ఒక విభాగాన్ని ఏర్పాటు చేసి తాను బెంగుళూరు జాగీరుకు వెళ్ళాడు.శివాజీ తల్లి అతనికి పుట్టిన భూమి పైన, ప్రజల పైన ప్రేమ కలుగునట్లు విద్యాబుద్ధులు నేర్పింది. చిన్నప్పటినుండి భారత రామాయణ బలి చక్రవర్తి గాథలు చెప్పి వీర లక్షణాలు మొలకింప చేసింది. పరమత సహనం, స్త్రీల పట్ల గౌరవం తన తల్లివద్దనే నేర్చుకున్నాడు. తన తండ్రి పొందిన పరాజయాలను క్షుణ్ణంగా అధ్యయనం చేసి అనతి కాలంలో శివాజీ యుద్ధ తంత్రాలలో నిష్ణాతుడయ్యాడు. సకల విద్యలు తెలుసుకొన్న శివాజీ మరాఠా సామ్రాజ్య స్థాపనే లక్ష్యంగా తన వ్యూహాలు మొదలు పెట్టాడు.
+
+సుల్తానులతో యుద్ధాలు
+17 ఏళ్ళ వయసులో శివాజీ మొట్టమొదటి యుద్ధం చేసి బిజాపూర్ సామ్రాజ్యానికి చెందిన తోర్నా కోటను సొంతం చేసుకున్నాడు. మరో మూడేళ్ళలో కొండన, రాజ్‌ఘడ్ కోటలను సొంతం చేసుకొని పూణే ప్రాంతాన్నంతా తన స్వాధీనంలోకి తెచ్చుకున్నాడు.
+శివాజీ తమ కోటలను సొంత చేసుకోవడం చూసి ఆదిల్షా మోసపూరితంగా శివాజీ తండ్రి అయిన షాహాజీని బందీ చేసాడు. తర్వాత శివాజీని, బెంగుళూరులో ఉన్న శివాజీ అన్న అయిన శంభాజీని పట్టుకోవడానికి రెండు సైన్యాలను పంపగా అన్నదమ్ములిరువురు ఆ సైన్యాలను ఓడించి తమ తండ్రిని బంధ విముక్తుడిని చేయించుకున్నారు. అప్పుడు ఆదిల్షా యుద్ధ భయంకరుడుగా పేరు పొందిన అఫ్జల్ ఖాన్‌ను శివాజీ పైకి యుద్ధానికి పంపించాడు.
+
+ప్రతాప్‌ఘడ్ యుద్ధం
+శివాజీ మెరుపుదాడులు, గెరిల్లా యుద్ధ పద్ధతులు తెలుసుకొన్న అఫ్జల్ ఖాన్ అతడిని ఓడించడానికి యుద్ధభూమి మాత్రమే ఏకైక మార్గమని తలచి శివాజీని రెచ్చకొట్టడానికి శివాజీ ఇష్ట దైవమయిన భవానీ దేవి దేవాలయాలను కూల్చాడు. ఇది

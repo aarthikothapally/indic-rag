@@ -1,0 +1,147 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0001 #####
+
+=== English excerpt (title: Andhra Pradesh) ===
+Andhra Pradesh is a state on the east coast of southern India. The seventh largest Indian state by area and the tenth largest by population, it is bound by the Bay of Bengal to the east, and shares borders with the states of Odisha to the northeast, Chhattisgarh to the north, Telangana to northwest, Karnataka to the west, and Tamil Nadu to the south. Telugu, one of the classical languages of India, is the most widely spoken language in the state and serves as its official language. Amaravati is the state capital, and Visakhapatnam is the largest city.
+Archaeological excavations have unearthed stone tools used by early hominins and later Neolithic settlements. The Andhras are mentioned in the Aitareya Brahmana (c. 800 BCE) of the Rigveda. In the 4th century BCE, Megasthenes described the Andhras living in the Godavari and Krishna River deltas, and the region later came under the control of the Mauryan Empire. The Satavahana dynasty ruled over most of the Deccan from the 1st to 3rd century CE, with their capital at Dhanyakataka. Subsequent major dynasties that ruled the region include the Vishnukundinas, Andhra Ikshvakus, Pallavas, Eastern Chalukyas, Cholas, Kakatiyas, Vijayanagara Empire, and Qutb Shahis. European colonisation began in the 17th century, with the British controlling much of the state as a part of the Madras Presidency for two centuries. After the Indian independence in 1947, Andhra State was carved out of Madras State in 1953. In 1956, it merged with the Telugu-speaking regions of the former Hyderabad State to form Andhra Pradesh. A new state of Telangana was bifurcated from it in 2014.
+The Eastern Ghats separate the coastal plains from the Deccan Plateau. Major rivers include Godavari, Krishna, Tungabhadra, and Penna, which flow eastwards towards the Bay of Bengal. The state has significant reserves of limestone, bauxite, and a major proportion of India's baryte reserves. As of September 2020, agriculture and related activities employed 62.2% of the population, with rice as the staple crop. Fisheries is a major contributor to the economy, with the state accounting for 30% of the country's fish production in 2022-23. The Satish Dhawan Space Centre in Sriharikota serves as India's primary satellite launch centre.
+Andhra Pradesh has a diverse culture and is home to art forms like Kuchipudi, an Indian classical dance, and Carnatic music. It is the birthplace of the Amaravati school of art that influenced South and Southeast Asian art. The state is home to a number of pilgrimage centres including the Venkateswara temple in Tirumala and natural attractions. Unique geographical indications from the state include Bandar laddu, Banganapalle mango, Dharmavaram silk sari, Kondapalli toys, and Tirupati laddu.
+
+Etymology
+The Andhras are mentioned in the Aitareya Brahmana of the Rigveda (c. 800–500 BCE) as descendants of the sage Vishvamitra. They are referred to as non-Aryans living on the fringes of Aryan settlements. In Puranic literature, t
+
+=== Hindi excerpt (title: आन्ध्र प्रदेश) ===
+आंध्र प्रदेश (तेलुगू: ఆంధ్ర ప్రదేశ్, अंग्रेज़ी: Andhra Pradesh) भारत के दक्षिण-पूर्वी तट पर स्थित राज्य है। क्षेत्र के अनुसार यह भारत का सातवा सबसे बड़ा और जनसंख्या की दृष्टि से जनसंख्या के आधार पर भारत के राज्य और संघ क्षेत्र! पांचवा सबसे बड़ा राज्य है। सबसे बड़ा शहर विशाखपट्नम है। भारत के सभी राज्यों में सबसे लंबा समुद्र तट आन्ध्र प्रदेश में (1600 कि॰मी॰) होते हुए, दूसरे स्थान पर इस राज्य का समुद्र तट (972 कि॰मी॰) है।
+आन्ध्र प्रदेश 12°41' तथा 22°उ॰ अक्षांश और 77° तथा 84°40'पू॰ देशांतर रेखांश के बीच है और उत्तर में तेलंगाना, छत्तीसगढ़ और उड़ीसा, पूर्व में बंगाल की खाड़ी, दक्षिण में तमिल नाडु और पश्चिम में कर्नाटक से घिरा हुआ है। ऐतिहासिक रूप से आन्ध्र प्रदेश को "भारत का धान का कटोरा" कहा जाता है। यहां की फसल का 77% से ज़्यादा हिस्सा चावल है। इस राज्य में दो प्रमुख नदियां, गोदावरी और कृष्णा बहती हैं। पुदुचेरी (पांडीचेरी) राज्य के यानम जिले का छोटा अंतःक्षेत्र (12 वर्ग मील (30 वर्ग कि॰मी॰)) इस राज्य के उत्तरी-पूर्व में स्थित गोदावरी डेल्टा में है।
+ऐतिहासिक दृष्टि से राज्य में शामिल क्षेत्र आन्ध्रपथ, आन्ध्रदेस, आन्ध्रवाणी और आन्ध्र विषय के रूप में जाना जाता था। आन्ध्र राज्य से आन्ध्र प्रदेश का गठन 1 नवम्बर 1956 को किया गया।
+फरवरी 2014 को भारतीय संसद ने अलग तेलंगाना राज्य को मंजूरी दे दी। तेलंगाना राज्य में दस जिले तथा शेष आन्ध्र प्रदेश (सीमांन्ध्र) में 13 जिले होंगे। दस साल तक हैदराबाद दोनों राज्यों की संयुक्त राजधानी होगी। नया राज्य सीमांन्ध्र दो-तीन महीने में अस्तित्व में आजाएगा अब लोकसभा/राज्यसभा का 25/12सिट आन्ध्र में और लोकसभा/राज्यसभा17/8 सिट तेलंगाना में होगा। इसी माह आन्ध्र प्रदेश में राष्ट्रपति शासन भी लागू हो गया जो कि राज्य के बटवारे तक लागू रहेगा। 
+
+इतिहास
+ऐतरेय ब्राह्मण (ई.पू.800) और महाभारत जैसे संस्कृत महाकाव्यों में आन्ध्र शासन का उल्लेख किया गया था। भरत के नाट्यशास्त्र (ई.पू. पहली सदी) में भी "आन्ध्र" जाति का उल्लेख किया गया है।भट्टीप्रोलु में पाए गए शिलालेखों में तेलुगू भाषा की जड़ें खोजी गई हैं।
+चंद्रगुप्त मौर्य (ई.पू. 322-297) के न्यायालय का दौरा करने वाले मेगस्थनीस ने उल्लेख किया है कि आन्ध्र देश में 3 गढ़ वाले नगर और 100,000 पैदल सेना, 200 घुड़सवार फ़ौज और 1000 हाथियों की सेना थी। बौद्ध पुस्तकों से प्रकट होता है कि उस समय आन्ध्रवासियों ने गोदावरी क्षेत्र में अपने राज्यों की स्थापना की थी। अपने 13वें शिलालेख में अशोक ने हवाला दिया है कि आन्ध्रवासी उसके अधीनस्थ थे।
+शिलालेखीय प्रमाण दर्शाते हैं कि तटवर्ती आन्ध्र में कुबेरका द्वारा शासित एक प्रारंभिक राज्य था, जिसकी राजधानी प्रतिपालपुरा (भट्टीप्रोलु) थी। यह शायद भारत का सबसे पुराना राज्य है। लगता है इसी समय धान्यकटकम/धरणीकोटा (वर्तमान अमरावती) महत्वपूर्ण स्थान रहे हैं, जिसका गौतम बुद्ध ने भी दौरा किया था। प्राचीन तिब्बती विद्वान तारानाथ के अनुसार: "अपने ज्ञानोदय के अगले वर्ष चैत्र मास की पूर्णिमा को बुद्ध ने धान्यकटक के महान स्तूप के पास 'महान नक्षत्र' (कालचक्र) मंडलों का सूत्रपात किया।"
+
+मौर्यों ने ई.पू. चौथी शताब्दी में अपने शासन को आन्ध्र तक फैलाया। मौर्य वंश के पतन के बाद ई.पू. तीसरी शताब्दी में आन्ध्र शातवाहन स्वतंत्र हुए. 220 ई.सदी में शातवाहन के ह्रास के बाद, ईक्ष्वाकु राजवंश, पल्लव, आनंद गोत्रिका, विष्णुकुंडीना, पूर्वी चालुक्य और चोला ने तेलुगू भूमि पर शासन किया। तेलुगू भा
+
+=== Telugu excerpt (title: ఆంధ్రప్రదేశ్) ===
+ఆంధ్రప్రదేశ్ భారతదేశంలోని ఆగ్నేయ తీర ప్రాంతంలోని ఒక రాష్ట్రం. ఈ రాష్ట్రం 12°37', 19°54' ఉత్తర అక్షాంశాల మధ్య, 76°46', 84°46' తూర్పు రేఖాంశాల మధ్య వ్యాపించి ఉంది. భారత ప్రామాణిక రేఖాంశమైన 82°30' తూర్పు రేఖాంశం రాష్ట్రంలోని కాకినాడ మీదుగా పోతుంది. రాష్ట్రానికి వాయవ్యంగా తెలంగాణ, ఉత్తరాన ఛత్తీస్‌గఢ్, ఈశాన్యంలో ఒడిషా, దక్షిణాన తమిళనాడు, పశ్చిమాన కర్ణాటక, తూర్పున బంగాళాఖాతం ఉన్నాయి. కేంద్రపాలితప్రాంత భూభాగం పుదుచ్చేరికి చెందిన యానాం రాష్ట్రం హద్దులలో ఉంది.
+162,970 km2 (62,920 mi2) విస్తీర్ణంతో ఇది ఎనిమిదవ అతిపెద్ద రాష్ట్రం. భారతదేశంలో గుజరాత్ తరువాత 974 km (605 mi)తో రెండవ పొడవైన తీరప్రాంతం కలిగివుంది. కోహినూర్ లాంటి ప్రపంచ ప్రఖ్యాత వజ్రాలు రాష్ట్రంలోని కోళ్లూరు గనిలో లభించాయి. భారతదేశ ప్రాచీన భాషలలో ఒకటైన తెలుగు దీని అధికార భాష.
+తిరుమల వెంకటేశ్వర ఆలయం ప్రపంచంలో అత్యధికంగా సందర్శించే పుణ్యక్షేత్రాలలో ఒకటి. పంచారామ క్షేత్రాలు, శ్రీశైల క్షేత్రం, కోదండ రామాలయం వంటి అనేక పుణ్యక్షేత్రాలు, అమరావతి స్తూపంతో పాటు ఇంకా పలు ప్రదేశాలలో బౌద్ధ చైత్యాలు, స్తూపాలు, విశాఖపట్నం సముద్ర తీరం, అరకు లోయ, హార్స్‌లీ కొండలు, కోనసీమ డెల్టా లాంటి సహజ ఆకర్షణలు ఉన్నాయి.
+
+పేరు వ్యుత్పత్తి
+సామాన్య శక పూర్వం (సా.శ.పూ.) 8 వ శతాబ్దపు ఋగ్వేద కృతి ఐతరేయ బ్రాహ్మణ లో ఆంధ్రస్ అనే వ్యక్తుల సమూహం ప్రస్తావించబడింది. ఆంధ్రులు ఉత్తర భారతదేశంలో యమునా నది ఒడ్డున నుండి దక్షిణ భారతదేశానికి వలస వచ్చినట్లుగా తెలుస్తుంది. ఈ ప్రాంతంలోని ప్రజలు విశ్వామిత్ర సంతతి వారని, అస్సాక జనపదం (సా.శ.పూ. 700-300) ఆగ్నేయ భారతదేశంలోని గోదావరి, కృష్ణ నదుల మధ్య ఉన్న ఆంధ్రుల పురాతన రాజ్యమని రామాయణ, మహాభారత పురాణాల ద్వారా తెలుస్తుంది. ఆంధ్రదేశానికి, భారతదేశానికి తొలి రాజులైన ఆంధ్రులు అని పిలవబడిన శాతవాహనులను ఆంధ్ర, ఆంధ్ర జాతీయ, ఆంధ్రభృత్య పురాణాలలో అనటం వలన కూడా ఈ ప్రాంతానికి ఈ పేరు వచ్చిందని తెలుస్తుంది. వారు వారి నాణేలు లేదా శాసనాలలో ఆంధ్రులమని చెప్పుకోలేదు. వారి జాతి కారణంగా లేదా వారి భూభాగం ఆంధ్ర ప్రాంతాన్ని కలిగి ఉన్నందున వారిని ఆంధ్రులు అని పిలిచిన అవకాశం ఉంది.
+
+చరిత్ర
+భారత స్వాతంత్ర్య పూర్వకాలపు చరిత్ర
+అస్సాకా మహాజనపదం పదహారు వేల మహాజనపదాలలో ఒకటి. దీనిలో ప్రస్తుత ఆంధ్ర, మహారాష్ట్ర, తెలంగాణలు ఉన్నాయి. సా.శ.పూ. 5వ శతాబ్దంలో ప్రతీపాలపురం రాజధానిగా కుబేరక అను రాజు పాలన చేస్తున్నాడని భట్టిప్రోలు స్తూపం త్రవ్వకాలలో ఆధారాలు లభించాయి. అమరావతి, ధాన్యకటకం, వడ్డమాను వంటి ప్రదేశాల పురావస్తు ఆధారాలు ఆంధ్ర ప్రాంతం మౌర్య సామ్రాజ్యంలో భాగమని సూచిస్తున్నాయి. మహావీరుడు, గౌతమ బుద్ధుడు ధాన్యకటకాన్ని సందర్శించారనడానికి ఆధారాలున్నాయి. అశోక చక్రవర్తి మరణం (సా.శ.పూ. 232) తరువాత, మౌర్య పాలన సా.శ.పూ. 200 ప్రాంతంలో బలహీనపడింది. ఆంధ్ర ప్రాంతంలో అనేక చిన్న రాజ్యాలు ఏర్పడ్డాయి.
+శాతవాహనులు సా.శ.పూ. 3 వ శతాబ్దం నుండి సామాన్య శకం (సా.శ.) 2 వ శతాబ్దం వరకు దక్కన్ ప్రాంతంలో ఆధిపత్యం చెలాయించారు. శాతవాహనులు ధరణికోటని తమ రాజధానిగా చేసుకున్నారు. వారు సామ్రాజ్యాన్ని మరాఠా దేశం హద్దులు దాటి విస్తరించారు. బౌద్ధ గ్రంథాల ప్రకారం మహాయాన తత్వవేత్త నాగార్జున సా.శ. 2-3 వ శతాబ్దాలలో నివసించాడు. తరువాత ఆంధ్ర ఇక్ష్వాకులు, విజయపురి రాజధానిగా, సా.శ. 2 వ శతాబ్దం చివరి అర్ధ భాగంలో కృష్ణా నది లోయలో పాలించారు. మొదట శాతవాహన రాజుల క్రింద కార్యనిర్వాహక అధికారులుగా ఉన్న పల్లవులు, సా.శ. 2 వ శతాబ్దానికి ముందు గుర్తించబడిన రాజకీయ శక్తి కాదు. సా.శ. 7 వ శతాబ్దం మొదటి త్రైమాసికంల
+
+##### TOPIC t0108 #####
+
+=== English excerpt (title: Khajuraho Group of Monuments) ===
+The Khajuraho Group of Monuments are a group of Hindu and Digambara Jain temples in Chhatarpur district, Madhya Pradesh, India. They are about 46 km (28.6 mi) from Chhatarpur city, the district headquarters, 283 km (177 mi) from Gwalior, 175 kilometres (109 mi) southeast of Jhansi, 10 kilometres (6.2 mi) from Khajwa and 9 kilometres (5.6 mi) from Rajnagar. The temples are famous for their Nagara-style architectural symbolism and a few erotic sculptures. 
+Most Khajuraho temples were built between 885 CE and 1000 CE by the Chandela dynasty. Historical records note that the Khajuraho temple site had 85 temples by the 12th century, spread over 20 square kilometres (7.7 mi2). Of these, only about 25 temples have survived, spread over six square kilometres (2.3 mi2). Of the surviving temples, the Kandariya Mahadeva Temple is decorated with a profusion of sculptures with intricate details, symbolism, and expressiveness of ancient Indian art. The temple complex was forgotten and overgrown by the jungle until 1838 when Captain T.S. Burt, a British engineer, visited the complex and reported his findings in the Journal of the Asiatic Society of Bengal.
+When these monuments were built, the boys in the place lived in hermitages, by being brahmacharyas (bachelors) until they attained manhood and these sculptures helped them to learn about the worldly role of 'householder'. The Khajuraho group of temples were built together but were dedicated to two religions, Hinduism and Jainism, suggesting a tradition of acceptance and respect for diverse religious views among Hindus and Jains in the region. Because of their outstanding architecture, diversity of temple forms, and testimony to the Chandela civilization, the monuments at Khajuraho were inscribed on the UNESCO World Heritage List in 1986.
+
+Etymology
+The name Khajuraho, or Kharjuravāhaka, is derived from ancient Sanskrit (kharjura, खर्जूर means date palm, and vāhaka, वाहक means "one who carries" or bearer). Local legends state that the temples had two golden date-palm trees as their gate (missing when they were rediscovered). Desai states that Kharjuravāhaka also means scorpion bearer, which is another symbolic name for deity Shiva (who wears snakes and scorpion garlands in his fierce form).
+Cunningham's nomenclature and systematic documentation work in the 1850s and 1860s have been widely adopted and continue to be in use. He grouped the temples into the Western group around Lakshmana, Eastern group around Javeri, and Southern group around Duladeva.
+
+Location
+The Khajuraho monuments are located in the Indian state of Madhya Pradesh, in Chhatarpur district, about 620 kilometres (385 mi) southeast of New Delhi. The temples are located near a small town also known as Khajuraho, with a population of about 24,481 people (2011 Census).
+Khajuraho is served by Civil Aerodrome Khajuraho (IATA Code: HJR), with services to Delhi, Agra, Varanasi and Mumbai. The site is also linked by the Indian Railways service, with the 
+
+=== Hindi excerpt (title: खजुराहो स्मारक समूह) ===
+खजुराहो स्मारक समूह हिन्दू और जैन स्मारकों का एक समूह है जिसके स्मारक भारतीय राज्य मध्य प्रदेश के छतरपुर क्षेत्र में देखने को मिलते है। ये स्मारक दक्षिण-पूर्व झांसी से लगभग १७५ किलोमीटर की दूरी पर स्थित है। यह स्मारक समूह यूनेस्को विश्व धरोहर में भारत का एक धरोहर क्षेत्र गिना जाता है। यहाँ के मन्दिर जो कि नगारा वास्तुकला से स्थापित किये गए जिसमें ज्यादातर मूर्तियाँ कामुक कला की है अर्थात् अधिकतर मूर्तियाँ नग्न अवस्था में स्थापित है।
+खहुराहो के ज्यादातर मन्दिर चन्देल राजवंश के समय ९५० और १०५० ईस्वी के मध्य बनाए गए थे। एक ऐतिहासिक रिकॉर्ड के अनुसार खजुराहो में कुल ८५ मन्दिर है जो कि १२वीं शताब्दी में स्थापित किये गए जो २० वर्ग किलोमीटर के घेराव में फैले हुए है। वर्तमान में इनमें से, केवल २५ मन्दिर ही बचे हैं जो ६ वर्ग किलोमीटर में फैले हुए हैं। विभिन्न जीवित मन्दिरों में से, कन्दारिया महादेव मंदिर जो प्राचीन भारतीय कला के जटिल विवरण, प्रतीकवाद और अभिव्यक्ति के साथ प्रचुरता से सजाया गया है।
+खजुराहो स्मारक समूह के मन्दिरों को एक साथ बनाया गया था, लेकिन इस क्षेत्र में हिन्दू और जैन के बीच विभिन्न धार्मिक विचारों के लिए स्वीकृति और सम्मान की परंपरा का सुझाव देते हुए, दो धर्मों, हिन्दू धर्म और जैन धर्म को समर्पित किया गया था।
+
+स्थिति
+खजुराहो स्मारक समूह के मन्दिर भारतीय राज्य मध्य प्रदेश के छतरपुर ज़िले में स्थित है छतरपुर जो कि राष्ट्रीय राजधानी दिल्ली से तकरीबन ६२० किलोमीटर दूर है। छतरपुर में ये मन्दिर एक छोटे कस्बे जो कि खजुराहो कस्बे के नाम से ही जाना जाता है , जिसकी २००१ की जनगणना के अनुसार जनसंख्या तकरीबन २०,००० है।
+खजुराहो में हवाई अड्डा भी है जिसका (आईएटीए कोड :HJR/एचजेआर) है जो दिल्ली ,आगरा ,वाराणसी और मुम्बई के लिए आने - जाने की सेवा देता है। यह धरोहर स्थल भारतीय रेलवे से भी जुड़ा हुआ है अर्थात यहाँ नजदीक ही रेलवे जंक्शन है जो कि मन्दिर से लगभग ६ किलोमीटर की दूरी पर है।
+समूह के स्मारक राष्ट्रीय राजमार्ग ७५ से पूरब-पश्चिम से १० किलोमीटर दूर है और मुख्य छतरपुर शहर से लगभग ५० किलोमीटर की दूरी पर ये स्मारक स्थापित है ,जबकि यह राजमार्ग राष्ट्रीय राजमार्ग ८६ से मध्य प्रदेश की राजधानी भोपाल से जोड़ता है।
+लगभग १०वीं शताब्दी में राजस्थान राज्य के बारां ज़िले में एक मन्दिर बनाया जो भांड देव मन्दिर के नाम से प्रसिद्ध है। इसका निर्माण लगभग खजुराहो स्मारक जैसी शैली का है इस कारण बाद में इसे छोटा खजुराहो कहा गया।
+
+इतिहास
+खजुराहो स्मारक समूह के मन्दिरों का निर्माण चन्देल राजवंश  के समय हुआ था। उस समय यहाँ चन्देल राजवंश अपने पैर जमा रहा था जो बाद में बुंदेलखंड के नाम से विश्वविख्यात हुआ। इनमें अधिकतर मन्दिरों का निर्माण भारतीय हिन्दू राजा यशोवर्मन और धंग के शासन काल में हुआ था,यशोवर्मन जो कि एक चन्देल राजवंश का हिन्दू शासक था। यशोवर्मन की विरासत का उत्कृष्ट नमूना लक्ष्मण मन्दिर है जबकि धंग विश्वनाथ मन्दिर के लिए प्रसिद्ध हुए।:22  वर्तमान में सबसे लोकप्रिय मन्दिर कन्दारिया महादेव मन्दिर है जिसका निर्माण चन्देल राजवंश के शासक विद्याधर ने करवाया था। इन मन्दिरों के अभिलेखों पर कुछ तथ्य मिले है जिनसे पता चलता है कि इन मन्दिरों का निर्माण ९७० से १०३० ईसा पूर्व में पूरा हुआ था।
+खजुराहो के मन्दिर मध्यकालीन महोबा शहर से लगभग ३५ मील दूर बनाये गए हैं, महोबा जो कि उस समय कालिंजर क्षेत्र में चन्देल राजवंश की राजधानी थी। प्राचीन और मध्ययुगीन साहित्य में, उनके राज्य को जिझा
+
+=== Telugu excerpt (title: ఖజురహో నిర్మాణ సమూహాలు) ===
+ఖజురహో (ఆంగ్లం : Khajuraho) మధ్యప్రదేశ్ రాష్ట్రం, ఛత్తర్ పూర్ జిల్లాలోని ఒక గ్రామం. ఢిల్లీకు 620 కి.మీ. దూరంలో గల ప్రాంతం.
+ఇక్కడి నిర్మాణ సమూహాలు యునెస్కో వారిచే ప్రపంచ వారసత్వ ప్రదేశంగా గుర్తింపబడ్డాయి. 
+ఈ దేవాలయాలు, హిందూ, జైన దేవాలయాల సమూహం. దీనికి ఆ పేరు సంస్కృతం భాషనుండి మూలంగా వచ్చింది. సంస్కృతంలో ఖజూర్ అనగా ఖర్జూరము. ఇండియాలో  ఆగ్రా తర్వాత ఎక్కువ మంది సందర్శించే క్షేత్రం ఖజురాహో .’’ఇండో ఆర్యన్ కళకు’’ అద్దం పట్టే శిల్ప వైభవం ఇక్కడే చూస్తాం .దేవాలయ శిల్పకళకు అపూర్వ శిల్పాలకు ప్రపంచం లోనే గొప్ప ప్రదేశం ఖజురహో. తొమ్మిదో శతాబ్దం నుండి పదకొండవ శతాబ్ది లోపు నిర్మితమైన దేవాలయ సముదాయం. ఇది చండేలా రాజ వంశీకుల అద్వితీయ కళా తృష్ణ కు శిల్పుల  కళా సృష్టికి దర్పణం. 85దేవాలయాలలో ఇప్పుడు మిగిలింది కేవలం 25మాత్రమే. ఖజురహో సాగర్ ఒడ్డున ఖజురహో గ్రామం ఎనిమిది వేల జనాభా తో ఉంది. మధ్యప్రదేశ్ లో చత్తర్ పూర్ జిల్లాలో ఖజురహో ఉంది. నర్మదా, చంబల్ నదుల పరివాహక ప్రాంతం. ఉత్తర దక్షిణ భారత దేశాలను వేరు చేసే వింధ్య పర్వత శ్రేణులలో ఉన్న ఈ ప్రదేశం శిల్ప కళ కు కాణాచి గా వెలసిల్లింది. సాత్నా రైల్వే స్టేషన్ దీనికి దగ్గరగా ఉంటుంది. వాతావరణం ఉష్ణ మండల శీతోష్ణ స్తితి. పూర్వకాలంలో వర్షపు నీటిని నిలవ చేయటానికి 60 తటాకాలు వుండేవి.  ఇప్పుడు మూడు తటాకాలు మాత్రమే ఉన్నాయి. అవే ఖజురహో సాగర్ ,శివ సాగర్ ,ప్రేమ సాగర్ లు .ఇక్కడ ఇప్పపూల చెట్లు విపరీతం. వీటిని సాగు చేసి పెంచుతారు. ఇవి సారా పరిశ్రమకు తోడ్పడి ఆదాయం పెంచేవి .
+16వ శతాబ్దికి ఖజురహో వైభవం అంతా హారతి కర్పూరం అయి పోయింది .1838వరకు దీని గురించి బయటి ప్రపంచానికి తెలియ లేదు. బ్రిటిష్ సర్వేయర్  టి. ఎస్. బర్ట్ పల్లకీ లో వెలుతూ వుంటే అది ఒరిగి పడిపోతే బాగు చేయిస్తూ ఈ కళా ఖండాలను చూసి ఆశ్చర్య పడ్డాడు. "భారత దేశం లోని అన్ని దేవాలయాల వైభవం ఇక్కడే దర్శించ వచ్చు" అని రిపోర్టు రాశాడు. దంగాకు చెందిన 1002 నాటి  శిలా శాసనాన్ని కాపీ చేసి పెట్టుకొన్నాడు. ఇది విశ్వనాధ దేవాలయంలో ఉంది. అలెగ్జాండర్ కన్నింగ్ హాం ఖజురాహో అంటే ‘’ఖర్జూర వనం’’ అని అర్ధం చెప్పాడు .’’ఖర్జూర వాటిక ‘’అనే వారు ఆనాడు. అది ఉచ్చస్తితి లో ఉన్నప్పుడు ఇక్కడ ఖర్జూరం విపరీతం గా పండేది .దీనికి సాక్ష్యం గా రెండు బంగారు ఖర్జూరాలు సిటీ గేట్ల వద్ద త్రవ్వకాలలో లభించాయి. ఈ ఆలయాలపై బూతు బొమ్మలు అధికం. వాటిని విడిగా చూడకుండా మొత్తం శిల్పాలను కలిపి ఒకే దృష్టి తో చూడాలని చరిత్రకారులన్నారు. 1864లో కన్నింగ్ హాం దర్శించి 872 విగ్రహాలున్నాయని, అందులో గోడలకు వెలుపల 646 ఉన్నాయని రిపోర్ట్ రాశాడు. అవన్నీ చెల్లా చెదరుగా పడి కుప్పలు గా ఉండిపోయాయని ఆ శిలాశిల్ప నిధి అపూర్వమనీ చెప్పాడు .
+మహాత్మా గాంధి ఈ ఆలయాలను చూసి ‘’చాలా జుగుప్సా కరమైన శిల్పాలనీ వీటిని వెంటనే తొలగించేయాలని ‘’హితవు పలికాడు. దానికి స్పందించిన గురుదేవులు రవీంద్ర నాథ్ ఠాగూర్ ‘’ఖజురహో జాతీయ నిధి అని దాన్ని కూల్చేయ మనటం అవివేకమని అలా చేస్తే మన పూర్వీకులు మరీ శృంగార జీవులు అనే అభిప్రాయం ఏర్పడుతుంది ‘’అని గాంధీకే ‘’క్లాస్ ‘’పీకాడు. ఖజురహో పద్నాలుగో శతాబ్దపు చండేలా వంశ రాజుల మతాత్మక రాజధాని అన్నారు ఆరబ్ యాత్రికుడు’’ ఐబాన్ బుటూటా’’దీన్ని1335 లో చూసి దీన్ని ‘’కజర్రా ‘’అనే వారని ఇక్కడ యోగులు బారు గడ్డాలతో జటాజూటాలతో ఉండేవారని నిరాహారం  వలన వారి శరీరాలు పాలిపోయి పసుపు రంగులోకి మారాయని రాశాడు .ఇప్పుడున్న ఖజురహో సాగర్ 800మీటర్లు పడమటి దేవాలయాలకు దూరంగా  ఉండేది. అప్పుడిది ఖజురహో నగరానికి గుండె కాయగా వర్ధిల్లిందని చెప్పాడు. ఇప్పటికీ శివరాత్రి నాడు వేలాది  భక్తు
+
+##### TOPIC t0084 #####
+
+=== English excerpt (title: United Nations) ===
+The United Nations (UN) is an international intergovernmental organization established by the signing of the Charter of the United Nations on 26 June 1945 with the articulated mission of maintaining international peace and security, developing friendly relations among nations, achieving international cooperation, promoting respect for fundamental human rights and freedoms for all ("without distinction as to race, sex, language, or religion"), and serving as a center for harmonizing the actions of states in achieving these common goals. With 193 member states, the UN is the largest international organization in the world.
+The United Nations headquarters is located in New York City, with several other major offices of the United Nations found at Geneva, Nairobi, Vienna, and The Hague. The UN comprises six principal organizations: the General Assembly, the Security Council, the Economic and Social Council, the International Court of Justice, the Secretariat, and the Trusteeship Council, which together with several specialized agencies and related agencies, make up the UN System. There is a total of 193 member states, representing nearly all of the world's sovereign states, as well as two observer states, the Holy See and the State of Palestine.
+The UN currently operates 11 peacekeeping missions, by order of inception, in the Middle East, Kashmir, Cyprus, the Golan Heights, Lebanon, the Western Sahara, Kosovo, the Democratic Republic of the Congo, Sudan, South Sudan, and the Central African Republic. The UN has been recognized as a global leader of peace and human development, with many officials and agencies having been awarded the Nobel Peace Prize, but it has also been criticized for perceived ineffectiveness, bias, and corruption.
+
+Purposes and objectives
+The Preamble of the Charter begins, "We the peoples of the United Nations determined to save succeeding generations from the scourge of war, which twice in our lifetime has brought untold sorrow to mankind, … have resolved to combine our efforts to accomplish these aims." The first purpose of the UN set out in Article 1 is, "To maintain international peace and security, and to that end: to take effective collective measures for the prevention and removal of threats to the peace, and for the suppression of acts of aggression or other breaches of the peace, and to bring about by peaceful means, and in conformity with the principles of justice and international law, adjustment or settlement of international disputes or situations which might lead to a breach of the peace."
+The strategy of the Secretary-General of the United Nations António Guterres is captured in Our Common Agenda. The United Nations is limited to non-interventionism in matters of domestic jurisdiction of any state according to the Charter of the United Nations Article 2(7), except for the United Nations Security Council powers under Chapter VII.
+
+Peace and security
+The UN, after approval by the Security Council, sends peacekeepers
+
+=== Hindi excerpt (title: संयुक्त राष्ट्र) ===
+संयुक्त राष्ट्र एक अंतरराष्ट्रीय संगठन है, संक्षिप्त रूप से इसे कई समाचार पत्र संरा भी लिखते हैं। जिसके उद्देश्य में उल्लेख है कि यह अंतरराष्ट्रीय कानून को सुविधाजनक बनाने के सहयोग, अंतरराष्ट्रीय सुरक्षा, आर्थिक विकास, सामाजिक प्रगति, मानव अधिकार और विश्व शान्ति के लिए कार्यरत है। संयुक्त राष्ट्र की स्थापना 25 अक्टूबर 1945 को संयुक्त राष्ट्र अधिकारपत्र पर 50 देशों के हस्ताक्षर होने के साथ हुई।
+द्वितीय विश्वयुद्ध के विजेता देशों ने मिलकर संयुक्त राष्ट्र को अन्तरराष्ट्रीय संघर्ष में हस्तक्षेप करने के उद्देश्य से स्थापित किया था। वे चाहते थे कि भविष्य में फिर कभी द्वितीय विश्वयुद्ध की तरह के युद्ध न उभर आए। संयुक्त राष्ट्र की संरचना में सुरक्षा परिषद वाले सबसे शक्तिशाली देश (संयुक्त राज्य अमेरिका, फ़्रांस, रूस और यूनाइटेड किंगडम) द्वितीय विश्वयुद्ध में बहुत बहुत राष्ट्र थे।
+वर्तमान में संयुक्त राष्ट्र में 193 राष्ट्र हैं, विश्व के लगभग सारे अन्तरराष्ट्रीय मान्यता प्राप्त राष्ट्र शामिल हैं। इस संस्था की संरचना में महासभा, सुरक्षा परिषद, आर्थिक व सामाजिक परिषद, सचिवालय, अन्तरराष्ट्रीय न्यायालय और संयुक्त राष्ट्र न्यास परिषद सम्मिलित है।
+
+इतिहास
+प्रथम विश्वयुद्ध के बाद 1929 में राष्ट्र संघ का गठन किया गया था। राष्ट्र संघ बहुत हद तक प्रभावहीन था और संयुक्त राष्ट्र का उसकी जगह होने का यह बहुत बड़ा लाभ है कि संयुक्त राष्ट्र अपने सदस्य देशों की सेनाओं को शान्ति संभालने के लिए तैनात कर सकता है।
+संयुक्त राष्ट्र के बारे में विचार पहली बार द्वितीय विश्वयुद्ध के दौरान उभरे थे। द्वितीय विश्व युद्ध में विजयी होने वाले देशों ने मिलकर प्रयास किया कि वे इस संस्था की संरचना, सदस्यता आदि के बारे में कुछ निर्णय कर पायें।
+24 अप्रैल 1945 को, द्वितीय विश्वयुद्ध के समाप्त होने के बाद, अमेरिका के सैन फ्रैंसिस्को में अन्तरराष्ट्रीय संस्थाओं की संयुक्त राष्ट्र सम्मेलन हुई और यहाँ सारे 40 उपस्थित देशों ने संयुक्त राष्ट्र संविधा पर हस्ताक्षर किया। पोलैण्ड इस सम्मेलन में उपस्थित तो नहीं था, पर उसके हस्ताक्षर के लिए विशेष स्थान रखा गया था और बाद में पोलैण्ड ने भी हस्ताक्षर कर दिया। सुरक्षा परिषद के पाँच स्थायी देशों के हस्ताक्षर के बाद संयुक्त राष्ट्र अस्तित्व में आया।
+
+सदस्य वर्ग
+2006 तक संयुक्त राष्ट्र में 192 सदस्य देश है। विश्व के लगभग सभी मान्यता प्राप्त देश  सदस्य है। कुछ विषेश उपवाद तइवान (जिसका स्थान चीन को 1971 में दे दिया गया था), वैटिकन, फ़िलिस्तीन (जिसको पर्यवेक्षक का स्थान प्राप्त है) , तथा और कुछ देश। सबसे नए सदस्य देश है दक्षिणी सूडान, जिसको 11 जुलाई, 2011 को सदस्य बनाया गया।
+
+मुख्यालय
+संयुक्त राष्ट्र का मुख्यालय अमेरिका के न्यूयॉर्क नगर में पचासी लाख डॉलर में खरीदी गयी भूसंपत्ति पर स्थापित है। इस इमारत की स्थापना का प्रबन्ध एक अन्तरराष्ट्रीय शिल्पकारों के समूह द्वारा हुआ। इस मुख्यालय के अलावा और अहम संस्थाएँ जिनेवा, कोपनहेगन आदि में भी है। 
+यह संस्थाएँ संयुक्त राष्ट्र से स्वतन्त्र तो नहीं हैं, परन्तु उनको बहुत हद तक स्वतन्त्रताएँ दी गयी हैं।
+
+भाषाएँ
+संयुक्त राष्ट्र ने 6 भाषाओं को "राजभाषा" के तौर पर स्वीकृत किया है (अरबी, चीनी, अंग्रेजी, फ़्रांसीसी, रूसी और स्पेनी), परन्तु इन में से केवल दो भाषाओं को संचालन भाषा माना जाता है (अंग्रेजी और फ़्रांसीसी)।
+स्थापना के समय, केवल चार राजभाषाएँ स्वीकृत की गई थी (चीनी, अंग्रेजी, फ़्रांसीसी, रूसी) और 1973 में अरबी और स्पेनी क
+
+=== Telugu excerpt (title: ఐక్యరాజ్య సమితి) ===
+ఐక్యరాజ్య సమితి (ఐరాస) అంతర్జాతీయ చట్టం, భద్రత, ఆర్థిక అభివృద్ధి, సామాజిక అభివృద్ధి, మానవ హక్కులపై సమష్టి కృషి చేసేందుకు ప్రపంచ దేశాలు ఏర్పాటు చేసుకున్న ఒక అంతర్జాతీయ సంస్థ. మొదటి ప్రపంచ యుద్ధం తరువాత ఏర్పాటు చేసిన నానాజాతి సమితి (లీగ్ ఆఫ్ నేషన్స్) రెండవ ప్రపంచ యుద్ధాన్ని నివారించుటలో విఫలమగుటచే దానికి ప్రత్యామ్నాయముగా 1945లో ఐక్యరాజ్య సమితి స్థాపించబడింది. ప్రస్తుతము 193 దేశాలు ఐక్యరాజ్య సమితిలో సభ్యదేశాలుగా ఉన్నాయి. ఐక్యరాజ్య సమితిలో ప్రధానంగా 6 అంగాలు ఉన్నాయి. సర్వప్రతినిధి సభలో ఐక్యరాజ్య సమితిలో ప్రవేశించిన అన్ని దేశాలకు సభ్యత్వం ఉండగా, భద్రతామండలిలో 15 దేశాలకు మాత్రమే సభ్యత్వం ఉంటుంది. అందులో 10 దేశాలు రెండేళ్ళకోసారి ఎన్నిక ద్వారా సభ్యత్వం పొందగా, మరో 5 దేశాలు శాశ్వత సభ్య దేశాలు. అవి: అమెరికా, రష్యా, బ్రిటన్, చైనా , ఫ్రాన్స్. ప్రధాన కార్యాలయం న్యూయార్క్ నగరంలో ఉంది. దీని ప్రస్తుత ప్రధాన కార్యదర్శి ఆంటానియో గుట్టెర్స్. ఐక్యరాజ్య సమితి స్థాపించబడిన అక్టోబరు 24వ తేదీని ప్రతి సంవత్సరం ఐక్యరాజ్య సమితి దినోత్సవం గా పాటిస్తారు. 
+యునైటెడ్ నేషన్స్ అనే పదాన్ని మొదటిగా అమెరికా అధ్యక్షుడు ప్రాంక్లిన్ డి, రూజ్వెల్డ్ సూచించారు.
+ఐక్యరాజ్య సమితి రాజ్యాంగ ప్రవేశిక ముసాయిదాను జాన్ క్రిస్టియన్ రూపొందించారు, ఈయన దక్షిణా ఆఫ్రికాకు చెందిన వారు.
+
+సమితి ఆవిర్భావం
+రెండవ ప్రపంచ యుద్ధం జరుగుతున్న సమయంలోనే 1941 ఆగస్టులో అమెరికా అధ్యక్షుడు థియోడార్ రూజ్‌వెల్ట్ , బ్రిటిష్ ప్రధాని విన్‌స్టన్ చర్చిల్ అట్లాంటిక్ సముద్రంలో ఒక ఓడలో సమావేశమై కుదుర్చుకొన్న ఒప్పందాన్ని అట్లాంటిక్ ఛార్టర్ అంటారు. ప్రాదేశిక సమగ్రత కాపాడడం, యుద్ధభయాన్ని తొలగించడం, శాంతిని నెలకొల్పడం, నిరాయుధీకరణ వంటి ఎనిమిది అంశాలు ఈ ఒప్పందంలో ఉన్నాయి. ఈ ఒప్పందమే తరువాత ఐక్య రాజ్య సమితి సిద్ధాంతాలకు మౌలిక సూత్రాలుగా గుర్తింపు పొందినది.
+తరువాత 1944లో వాషింగ్టన్ లోని డంబార్టన్ ఓక్స్ వద్ద జరిగిన సమావేశంలో అమెరికా, బ్రిటన్, రష్యా ప్రతినిధులు ఐ.రా.స. ప్రకటన పత్రం ముసాయిదాను తయారు చేశారు. 1945 ఫిబ్రవరిలో యాల్టా సమావేశంలో అమెరికా, బ్రిటన్, రష్యా నేతలు ప్రపంచ శాంతి పరిరక్షణ కోసం ఒక అంతర్జాతీయ సంస్థను స్థాపించాలని తీర్మానం చేశారు. శాన్ ఫ్రాన్సిస్కో నగరంలో 1945 ఏప్రిల్ 25నుండి జూన్ 26 వరకు జరిగిన అంతర్జాతీయ సమావేశంలో 51 దేశాల ప్రతినిధులు పాల్గొని ఐక్య రాజ్య సమితి ఛార్టర్‌పై సంతకాలు చేశారు. 1945 అక్టోబరు 24న న్యూయార్క్ నగరంలో ఐక్య రాజ్య సమితి లాంఛనంగా ప్రారంభమైంది.
+
+సమితి ఆశయాలు
+యుద్ధాలు జరగకుండా చూడటం,
+అంతర్జాతీయ తగాదాలను శాంతియుతంగా పరిష్కరించడం,
+దేశాల మధ్య స్నేహసంబంధాలను పెంపొందించడం,
+అంతర్జాతీయ బాధ్యతలను అన్ని దేశాలు గౌరవించేటట్లు చేయడం,
+సాంఘిక అభివృద్ధి సాధించి, మానవ జీవితాలను సుఖమయం చేయడం.
+
+సమితి ప్రధాన అంగాలు
+ఐక్యరాజ్య సమితికి 6 ప్రధానాంగాలు ఉన్నాయి.
+
+సర్వ ప్రతినిధి సభ
+ఈ సభలో సభ్యదేశాలన్నింటికీ ప్రాతినిధ్యం ఉంటుంది. ప్రతి దేశానికి సమానంగా ఒక్క ఓటు ఉంటుంది. సమావేశాలకు ప్రతి సభ్యదేశం గరిష్ఠంగా 5 గురు సభ్యులను పంపవచ్చు. ఈ సభ సంవత్సరానికి ఒక పర్యాయం, సాధారణంగా సెప్టెంబరు మాసంలో, సమావేశమౌతుంది. సమావేశానికి అధ్యక్షుడిగా సభ్యదేశాలు ఎన్నిక చేస్తాయి. కొత్త సభ్యదేశాలకు ప్రవేశం కల్పించడానికి, భద్రతామండలిలో తాత్కాలిక సభ్యదేశాలను ఎన్నిక చేయుటలో ఈ సభకే అధికారముంది. సమితి ఆశయాలకు, లక్ష్యాలకు వ్యతిరేకంగా వ్యవహరించే సభ్యదేశాలను తొలగించే అధికారం కూడా ఈ సభకు ఉంది. అన్ని రంగాలలో అంతర్జాతీయ సహకారాన్ని పెంపొందించడం దీని కర్తవ్యం. ఈ సభ మూడిం

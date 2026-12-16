@@ -1,0 +1,99 @@
+{
+    "items": [
+      {
+        "topic_id": "t0074",
+        "type": "factoid",
+        "q": {
+          "en": "Which hormone is insufficiently produced in the pancreas in diabetes?",
+          "hi": "मधुमेह में अग्न्याशय द्वारा किस हार्मोन का पर्याप्त उत्पादन नहीं होता है?",
+          "te": "మధుమేహంలో క్లోమ గ్రంథి తగినంతగా ఉత్పత్తి చేయలేని హార్మోన్ ఏది?"
+        },
+        "a": {
+          "en": "Insulin.",
+          "hi": "इंसुलिन।",
+          "te": "ఇన్సులిన్."
+        },
+        "evidence": {
+          "en": "Diabetes tends to progress in severity, and is due to either a reduced production of the hormone insulin by the pancreas or unresponsiveness of bodily cells to insulin's effects.",
+          "hi": "मधुमेह के कारण है या तो अग्न्याशय  पर्याप्त इंसुलिन का उत्पादन नहीं करता या शरीर की कोशिकायें इंसुलिन को ठीक से जवाब नहीं करती।",
+          "te": "అయినా, అన్ని రకాల మధుమేహాలకు మూల కారణం క్లోమ గ్రంధిలోని బీటా కణాలు పెరిగిన గ్లూకోస్ స్థాయిని అరికట్టడానికి సరిపడినంత ఇన్సులిన్‌ను ఉత్పత్తి చేయలేకపోవడమే ."
+        }
+      },
+      {
+        "topic_id": "t0074",
+        "type": "descriptive",
+        "q": {
+          "en": "How does type 2 diabetes develop?",
+          "hi": "टाइप 2 मधुमेह कैसे विकसित होता है?",
+          "te": "టైప్ 2 మధుమేహం ఎలా అభివృద్ధి చెందుతుంది?"
+        },
+        "a": {
+          "en": "It develops when the body becomes resistant to insulin, preventing glucose from being absorbed by cells.",
+          "hi": "यह इंसुलिन प्रतिरोध के कारण विकसित होता है, जिसमें कोशिकाएँ इंसुलिन के प्रति ठीक से प्रतिक्रिया नहीं करतीं।",
+          "te": "ఇన్సులిన్ నిరోధకత ఏర్పడటం వల్ల ఇది అభివృద్ధి చెందుతుంది."
+        },
+        "evidence": {
+          "en": "Type 2 diabetes occurs when the body becomes resistant to insulin and thus glucose remains in the bloodstream instead of being absorbed by the cells.",
+          "hi": "टाइप 2 डीएम इंसुलिन प्रतिरोध से शुरू होता है, एक हालत जिसमें कोशिका इंसुलिन को ठीक से जवाब देने में विफल होती है।",
+          "te": "రెండవ రకం డయాబెటిస్‌లో ఇన్సులిన్ నిరోధకత వస్తుంది."
+        }
+      },
+      {
+        "topic_id": "t0009",
+        "type": "numeric",
+        "q": {
+          "en": "In which year was the Vijayanagara Empire established?",
+          "hi": "विजयनगर साम्राज्य की स्थापना किस वर्ष हुई थी?",
+          "te": "విజయనగర సామ్రాజ్యం ఏ సంవత్సరంలో స్థాపించబడింది?"
+        },
+        "a": {
+          "en": "1336.",
+          "hi": "1336 में।",
+          "te": "1336లో."
+        },
+        "evidence": {
+          "en": "It was established in 1336 by the brothers Harihara I and Bukka Raya I of the Sangama dynasty.",
+          "hi": "यह 1336 में संगमा  राजवंश के दो भाई हरिहर राय और बुक्का राय, द्वारा स्थापित किया गया था।",
+          "te": "దీనిని 1336 లో సంగమ రాజవంశానికి చెందిన మొదటి హరిహర రాయుడు, సోదరుడు మొదటి బుక్క రాయుడు స్థాపించారు."
+        }
+      },
+      {
+        "topic_id": "t0009",
+        "type": "descriptive",
+        "q": {
+          "en": "How did the Battle of Talikota affect the Vijayanagara Empire?",
+          "hi": "तालीकोटा के युद्ध ने विजयनगर साम्राज्य को कैसे प्रभावित किया?",
+          "te": "తళ్ళికోట యుద్ధం విజయనగర సామ్రాజ్యాన్ని ఎలా ప్రభావితం చేసింది?"
+        },
+        "a": {
+          "en": "The defeat weakened the empire's central authority and reduced its power.",
+          "hi": "इस पराजय से साम्राज्य की केंद्रीय सत्ता कमजोर हो गई।",
+          "te": "ఈ ఓటమి తరువాత సామ్రాజ్య శక్తి క్షీణించింది."
+        },
+        "evidence": {
+          "en": "The empire survived until 1646, though its central authority diminished sharply following its defeat by allied Deccan Sultanates at the Battle of Talikota in 1565.",
+          "hi": "लगभग सवा दो सौ वर्ष के उत्कर्ष के बाद सन 1565 में इस राज्य की भारी पराजय हुई और राजधानी विजयनगर को जला दिया गया।",
+          "te": "ఇది 1646 వరకు కొనసాగినప్పటికీ 1565 లో తళ్ళికోట యుద్ధంలో దక్కను సుల్తానేట్ల సంయుక్త సైన్యాలుతో జరిగిన పోరాటంలో ఓటమి తరువాత దాని శక్తి క్షీణించింది."
+        }
+      },
+      {
+        "topic_id": "t0090",
+        "type": "numeric",
+        "q": {
+          "en": "In which year was Shivaji crowned as Chhatrapati?",
+          "hi": "शिवाजी का छत्रपति के रूप में राज्याभिषेक किस वर्ष हुआ था?",
+          "te": "శివాజీకి ఛత్రపతిగా పట్టాభిషేకం జరిగిన సంవత్సరం ఏది?"
+        },
+        "a": {
+          "en": "1674.",
+          "hi": "1674 में।",
+          "te": "1674లో."
+        },
+        "evidence": {
+          "en": "In 1674, he was formally crowned the Chhatrapati of his realm at Raigad Fort.",
+          "hi": "सन् १६७४ में रायगढ़ में उनका राज्याभिषेक हुआ और वह \"छत्रपति\" बने।",
+          "te": "తెలుగు సంవత్సరం, 1674 సంవత్సరం, హిందూ నెల జ్యేష్ఠ శుద్ధ త్రయోదశి నాడు ఛత్రపతి శివాజీ పట్టాభిషేక వార్షికోత్సవం జరిగిన సందర్భంగా హిందూ సామ్రాజ్య దివాస్ జరుపుకుంటారు."
+        }
+      }
+    ]
+  }

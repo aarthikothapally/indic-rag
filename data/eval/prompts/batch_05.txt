@@ -1,0 +1,195 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0016 #####
+
+=== English excerpt (title: Constitution of India) ===
+The Constitution of India is the supreme legal document of India, and the longest written national constitution in the world. The document lays down the framework that demarcates fundamental political code, structure, procedures, powers, and duties of government institutions and sets out fundamental rights, directive principles, and the duties of citizens.
+It espouses constitutional supremacy (not parliamentary supremacy found in the United Kingdom, since it was created by a constituent assembly rather than Parliament) and was adopted with a declaration in its preamble. The Indian Constitution does not contain a provision to limit the powers of the parliament to amend the constitution. However, the Supreme Court in Kesavananda Bharati v. State of Kerala held that there were certain features of the Constitution so integral to its functioning and existence that they could never be cut out of the constitution (known as the 'Basic Structure' Doctrine).
+The Government of India Act 1935, mainly drafted by Samuel Hoare, provided the basis for the constitution of India. The Constituent Assembly of India adopted the constitution on 26 November 1949 and became effective on 26 January 1950. It became the country's fundamental governing document, and the Dominion of India became the Republic of India. To ensure constitutional autochthony, its framers repealed prior acts of the British parliament, in Article 395. India celebrates its constitution on 26 January as Republic Day.
+The constitution declares India a sovereign, socialist, secular, and democratic republic, assures its citizens justice, equality, and liberty, and endeavours to promote fraternity. The original 1950 constitution is preserved in a nitrogen-filled case at the Parliament Library Building in New Delhi.
+
+Background
+In 1928, the All Parties Conference convened a committee in Lucknow to prepare the Constitution of India, which was known as the Nehru Report.
+With the exception of scattered French and Portuguese exclaves, India was under the British rule from 1858 to 1947. From 1947 to 1950, the same legislation continued to be implemented as India was a dominion of United Kingdom for these three years, as most of the princely states were convinced by Jawaharlal Nehru, Sardar Patel and Louis Mountbatten to sign the articles of integration with India, and the British Government continued to be responsible for the external security of the country. Thus, the constitution of India repealed the Indian Independence Act 1947 and Government of India Act 1935 when it became effective on 26 January 1950. India ceased to be a dominion of the British Crown and became a sovereign, democratic republic with the constitution. Articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392, 393, and 394 of the constitution came into force on 26 November 1949, and the remaining articles became effective on 26 January 1950 which is celebrated every year in India as Republic Day.
+
+Previous legislation
+The Indian
+
+=== Hindi excerpt (title: भारत का संविधान) ===
+भारत का संविधान, भारत का सर्वोच्च विधान है जो संविधान सभा द्वारा 26 नवम्बर 1949 को पारित हुआ तथा 26 जनवरी 1950 से प्रभावी हुआ। यह दिन (26 नवम्बर) भारत के संविधान दिवस के रूप में घोषित किया गया है। जबकि 26 जनवरी का दिन भारत में गणतन्त्र दिवस के रूप में मनाया जाता है।
+ 
+भारत के संविधान का मूल आधार भारत सरकार अधिनियम १९३५(1935) को माना जाता है। भारत का संविधान विश्व के किसी भी गणतान्त्रिक देश का सबसे लम्बा लिखित संविधान है।
+
+संविधान सभा
+भारतीय संविधान सभा के लिए जुलाई 1946 में निर्वाचन हुए थे। संविधान सभा की पहली बैठक दिसम्बर 1946 को हुई थी। इसके तत्काल बाद देश दो भागों - भारत और पाकिस्तान में बँट गया था। संविधान सभा भी दो हिस्सो में बँट गई - भारत की संविधान सभा और पाकिस्तान की संविधान सभा।
+भारतीय संविधान लिखने वाली सभा में 299 सदस्य थे  जिसके अध्यक्ष  डॉ. राजेन्द्र प्रसाद थे। संविधान  सभा ने 26 नवम्बर 1949 में अपना काम पूरा कर लिया और 26 जनवरी 1950 को यह संविधान लागू हुआ। इसी दिन की याद में भारत में हर वर्ष 26 जनवरी को गणतंत्र दिवस के रूप में मनाते हैं। भारतीय संविधान को पूर्ण रूप से तैयार करने में 2 वर्ष, 11 माह, 18 दिन का समय लगा था।
+
+संक्षिप्त परिचय
+भारतीय संविधान में वर्तमान समय में भी केवल 470 अनुच्छेद, तथा 12 अनुसूचियाँ हैं और ये 25 भागों में विभाजित है। परन्तु इसके निर्माण के समय मूल संविधान में 395 अनुच्छेद जो 22 भागों में विभाजित थे इसमें केवल 8 अनुसूचियाँ थीं। संविधान में सरकार के संसदीय स्‍वरूप की व्‍यवस्‍था की गई है जिसकी संरचना कुछ अपवादों के अतिरिक्त संघीय है। केन्‍द्रीय कार्यपालिका का सांविधानिक प्रमुख राष्‍ट्रपति है। भारत के संविधान की धारा 79 के अनुसार, केन्‍द्रीय संसद की परिषद् में राष्‍ट्रपति तथा दो सदन है जिन्‍हें राज्‍यों की पर प्रधानमन्त्री होगा, राष्‍ट्रपति इस मंत्रिपरिषद की सलाह के अनुसार अपने कार्यों का निष्‍पादन करेगा। इस प्रकार वास्‍तविक कार्यकारी शक्ति मन्त्रिपरिषद में निहित है जिसका प्रमुख प्रधानमन्त्री है जो वर्तमान में  नरेन्द्र मोदी हैं। मन्त्रिपरिषद सामूहिक रूप से लोगों के सदन (लोक सभा) के प्रति उत्तरदायी है। प्रत्‍येक राज्‍य में एक विधानसभा है। उत्तर प्रदेश, बिहार, महाराष्ट्र, कर्नाटक,आन्ध्रप्रदेश और तेलंगाना में एक ऊपरी सदन है जिसे विधानपरिषद कहा जाता है। राज्‍यपाल राज्‍य का प्रमुख है। प्रत्‍येक राज्‍य का एक राज्‍यपाल होगा तथा राज्‍य की कार्यकारी शक्ति उसमें निहित होगी। मन्त्रिपरिषद, जिसका प्रमुख मुख्‍यमन्त्री है, राज्‍यपाल को उसके कार्यकारी कार्यों के निष्‍पादन में सलाह देती है। राज्‍य की मन्त्रिपरिषद से राज्‍य की विधान सभा के प्रति उत्तरदायी है।
+संविधान की सातवीं अनुसूची में संसद तथा राज्‍य विधायिकाओं के बीच विधायी शक्तियों का वितरण किया गया है। तथा इसी अनुसूची में सरकारों द्वारा शुल्क एवं कर लगाने के अधिकारों का उल्लेख है। इसके अंतर्गत तीन सूचियां हैं। संघ सूची, राज्य सूची एवं समवर्ती सूची। अवशिष्‍ट शक्तियाँ संसद में विहित हैं। केन्‍द्रीय प्रशासित भू-भागों को संघराज्‍य क्षेत्र कहा जाता है।
+
+भारतीय संविधान के भाग
+भारतीय संविधान 22 भागों में विभजित है तथा इसमे 395 अनुच्छेद एवं 12 अनुसूचियाँ हैं।
+
+इतिहास
+द्वितीय विश्वयुद्ध की समाप्ति के बाद जुलाई 1945 में ब्रिटेन ने भारत संबन्धी अपनी नई नीति की घोषणा की तथा भारत की संविधान सभा के निर्माण के लिए एक कैबिनेट मिशन भारत भेजा जिसमें 3 मंत्री थे। १५ अगस्त १९४७ को भारत के
+
+=== Telugu excerpt (title: భారత రాజ్యాంగం) ===
+భారత రాజ్యాంగం - భారత దేశానికి సర్వోత్కృష్ఠ చట్టం. భారత రాజ్యాంగం ద్వారా భారత దేశానికి గణతంత్ర ప్రతిపత్తి వచ్చింది. 1950 జనవరి 26న భారత రాజ్యాంగాన్ని అమలుపరిచిన తరువాత స్వతంత్ర భారతదేశం సర్వసత్తాక, ప్రజాస్వామ్య, గణతంత్ర రాజ్యంగా అవతరించింది. ప్రతి సంవత్సరం ఆ రోజును గణతంత్ర దినంగా జరుపుకుంటారు. భారత ప్రభుత్వ నిర్మాణం ఎలా ఉండాలి, పరిపాలన ఎలా జరగాలి అనే విషయాలను రాజ్యాంగం నిర్దేశించింది. శాసన వ్యవస్థ, కార్యనిర్వాహక వ్యవస్థ, న్యాయ వ్యవస్థల ఏర్పాటు, ఆయా వ్యవస్థల అధికారాలు, బాధ్యతలు, వాటి మధ్య సమన్వయం ఎలా ఉండాలో కూడా నిర్దేశిస్తోంది.
+
+రాజ్యాంగ పరిషత్
+భారత రాజ్యాంగాన్ని తయారు చెయ్యడానికి ఒక రాజ్యాంగ సభ లేక రాజ్యాంగ పరిషత్ ను ఏర్పాటు చేసారు. ఈ సభలో సభ్యులను పరోక్ష ఎన్నిక ద్వారా ఎన్నుకున్నారు. సభ్యుల కూర్పు ఇలా ఉన్నది: 
+
+రాష్ట్ర శాసనసభల ద్వారా ఎన్నికైన సభ్యులు: 292
+భారత్ సంస్థానాల నుండి ఎన్నికైన సభ్యులు: 93
+ఛీఫ్ కమిషనర్ ప్రావిన్సుల ప్రతినిధులు: 4
+ఈ విధంగా మొత్తం సభ్యుల సంఖ్య 389 అయింది. అయితే, మౌంట్‌బాటెన్ యొక్క 1947 జూన్ నాటి దేశ విభజన ప్రణాళిక కారణంగా ఈ సభ్యుల సంఖ్య 299కి తగ్గిపోయింది. రాజ్యాంగ సభ మొదటి సమావేశం ఢిల్లీలో ఇప్పటి పార్లమెంటు భవనపు సెంట్రల్ హాలులో 1946, డిసెంబర్ 9 న జరిగింది. మొత్తం 211 మంది సభ్యులు ఈ సమావేశానికి హాజరయ్యారు. అందులో 9 మంది మహిళలు. సచ్చిదానంద సిన్హా సభకు అధ్యక్షునిగా ఎన్నుకున్నారు. జవహర్‌లాల్ నెహ్రూ, మౌలానా అబుల్ కలాం ఆజాద్, సర్దార్ పటేల్, ఆచార్య జె.బి.కృపలానీ, డా.రాజేంద్ర ప్రసాద్, సరోజినీ నాయుడు, రాజాజీ, బి.ఆర్.అంబేద్కర్, టంగుటూరి ప్రకాశం పంతులు, పట్టాభి సీతారామయ్య మొదలైన వారు ఈ సభలో సభ్యులు.
+1947 ఆగష్టు 14 రాత్రి రాజ్యాంగ సభ సమావేశమై, కచ్చితంగా అర్ధరాత్రి సమయానికి స్వతంత్ర భారత శాసన సభగా అవతరించింది. రాజ్యాంగం రాతప్రతిని తయారు చెయ్యడం కొరకు 1947 ఆగష్టు 29 న రాజ్యాంగ సభ ఒక డ్రాఫ్టు కమిటీని ఏర్పాటు చేసింది. బి.ఆర్.అంబేద్కర్ ఈ కమిటీకి అధ్యక్షుడు.
+
+రాజ్యాంగ సభ విశేషాలు
+స్వతంత్ర భారత రాజ్యాంగ నిర్మాణానికి రాజ్యాంగ సభకు పట్టిన కాలం: 2 సంవత్సరాల, 11 నెలల, 18 రోజులు.
+రాజ్యాంగ సభ 11 సార్లు, 165 రోజుల పాటు సమావేశమైంది. ఇందులో 114 రోజులు రాజ్యాంగం రాతప్రతిపై వెచ్చించింది.
+రాజ్యాంగ రాతప్రతిని తయారుచేసే క్రమంలో రాజ్యాంగ సభ ముందుకు 7,635 సవరణ ప్రతిపాదనలు వచ్చాయి. వీటిలో 2,473 ప్రతిపాదనలను పరిశీలించి, చర్చించి, పరిష్కరించింది.
+భారత రాజ్యాంగాన్ని 1949 నవంబర్ 26న సభలో ఆమోదించారు. 1950 జనవరి 24న సభ్యులు ఈ ప్రతిపై సంతకాలు పెట్టారు. మొత్తం 284 మంది సభ్యులు సంతకాలు చేసారు.
+రాజ్యాంగంపై సంతకాలు చేసే రోజున బయట చిరుజల్లు పడుతూ ఉంది. దీన్ని శుభశకునంగా భావించారు.
+1950 జనవరి 26న భారత రాజ్యాంగం అమల్లోకి వచ్చింది. ఆ రోజున రాజ్యాంగ సభ రద్దయి, భారత్ తాత్కాలిక పార్లమెంటుగా మారింది. 1952లో జరిగిన మొదటి సాధారణ ఎన్నికల తరువాత కొత్త పార్లమెంటు ఏర్పడే వరకు ఈ తాత్కాలిక పార్లమెంటు ఉనికిలో ఉంది.
+
+రాజ్యాంగ విశేషాలు
+భారత రాజ్యాంగం ప్రపంచంలోని అతి పెద్ద లిఖిత రాజ్యాంగాలలో ఒకటి. అవతారిక, 448 అధికరణాలు, 12 షెడ్యూళ్ళతో కూడిన గ్రంథం ఇది. 
+రాజ్యాంగం భారత ప్రభుత్వ వ్యవస్థ, రాష్ట్రాలు, రాష్ట్రాల నిర్మాణం, కేంద్ర రాష్ట్ర సంబంధాలు, కేంద్ర రాష్ట్రాల విధులు, అధికారాలు, స్థానిక సంస్థలు, ఎన్నికలు మొదలైన విషయాలను నిర్వచించింది. పౌరులకు, భారత రాజకీయ వ్యవస్థకు సంబంధించి కింది వాటిని సూత్రీకరించింది:
+
+ప్రజలందరికీ స్వేచ్ఛ, సమానత్వం, సౌభ్రాతృత్వం
+పార్లమెంటరీ ప్రజాస్వామ్య వ్యవస్థ
+బలమైన క
+
+##### TOPIC t0032 #####
+
+=== English excerpt (title: Western Ghats) ===
+The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India. Covering an area of 160,000 km2 (62,000 sq mi), it traverses the Indian states of Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu. The range forms an almost continuous chain of mountains along the western edge of the Deccan Plateau from the Tapti River to Swamithoppe in Kanyakumari district at the southern tip of the Indian peninsula. The Western Ghats meet with the Eastern Ghats at Nilgiris before continuing south.
+Geologic evidence indicates that the mountains were formed during the break-up of the supercontinent of Gondwana. The mountains arose along the west coast of India somewhere in the Late Jurassic and Early Cretaceous periods when India separated from the African continent. The mountains are roughly divided into three parts: the northern section with an elevation ranging from 900 to 1,500 m (3,000 to 4,900 ft), the middle section starting south of Goa with a lower elevation of less than 900 m (3,000 ft), and the southern section where the elevation rises again. The Western Ghats have several peaks above 2,000 m (6,600 ft), with Anamudi being the highest at 2,695 m (8,842 ft). The average elevation is around 1,200 m (3,900 ft).
+The Western Ghats form one of the major drainage basins of India, feeding many perennial river systems that drain almost 40% of the land area of the country. Because of the higher elevation of the Deccan Plateau on the west, most rivers flow eastwards towards the Bay of Bengal, resulting in chiselled eastern slopes and steeper western slopes facing the Arabian Sea. The Western Ghats play an important role in determining the climate and seasons in India. They block the rain-bearing monsoon winds flowing eastward from the Arabian Sea, resulting in rainfall along the western coast. By the time the air rises above the mountains it is dry, forming a rain shadow region with very little rainfall on the leeward side towards the interior of the Deccan Plateau.
+The Western Ghats region is a biodiversity hotspot as it harbours a large number of species of flora and fauna, most of which are endemic to this region. The Western Ghats also influence the monsoon of South Asia, as their high montane forests and topography affect regional rainfall patterns and contribute to the ecological diversity of the Indian peninsula. At least 325 globally threatened species occur in the Western Ghats. The region was declared a UNESCO World Heritage Site in 2012.
+
+Etymology
+The name Western Ghats derives from the word ghat and the cardinal direction in which it is located with respect to the Indian mainland. Ghat, a term used in the Indian subcontinent, depending on the context, could either refer to a range of stepped hills such as the Eastern Ghats and Western Ghats, or a series of steps leading down to a body of water or wharf. As per linguist Thomas Burrow, the word Ghat was derived from similar wo
+
+=== Hindi excerpt (title: पश्चिमी घाट) ===
+भारत के पश्चिमी तट पर स्थित पर्वत श्रृंखला को पश्चिमी घाट या सह्याद्रि कहते हैं। दक्‍कनी पठार के पश्चिमी किनारे के साथ-साथ यह पर्वतीय श्रृंखला उत्‍तर से दक्षिण की तरफ 1600 किलोमीटर लम्‍बी है। विश्‍व में जैविकीय विवधता के लिए यह बहुत महत्‍वपूर्ण है और इस दृष्टि से विश्‍व में इसका 8वां स्थान है। यह गुजरात और महाराष्ट्र की सीमा से शुरू होती है और महाराष्ट्र, गोवा, कर्नाटक, तमिलनाडु तथा केरल से होते हुए कन्याकुमारी में समाप्‍त हो जाती है। वर्ष 2012 में यूनेस्को ने पश्चिमी घाट क्षेत्र के 39 स्‍थानों को विश्व धरोहर स्‍थल घोषित किया है।"
+
+पश्चिमी घाट का संस्कृत नाम सह्याद्रि पर्वत है। यह पर्वतश्रेणी महाराष्ट्र में कुंदाइबारी दर्रे से आरंभ होकर, तट के समांतर, सागरतट से ३० किमी से लेकर १०० किमी के अंतर से लगभग ४,००० फुट तक ऊँची दक्षिण की ओर जाती है। यह श्रेणी कोंकण के निम्न प्रदेश एवं लगभग २,००० फुट ऊँचे दकन के पठार को एक दूसरे से विभक्त करती है। इसपर कई इतिहासप्रसिद्ध किले बने हैं। कुंदाईबारी दर्रा भरुच तथा दकन पठार के बीच व्यापार का मुख्य मार्ग है। इससे कई बड़ी बड़ी नदियाँ निकलकर पूर्व की ओर बहती हैं। इसमें थाल घाट, भोर घाट, पाल घाट तीन प्रसिद्ध दर्रे हैं। थाल घाट से होकर बंबई-आगरा-मार्ग जाता है। कलसूबाई चोटी सबसे ऊँची (५,४२७ फुट) चोटी है। भोर घाट से बंबई-पूना मार्ग गुजरता है। इन दर्रो के अलावा जरसोपा, कोल्लुर, होसंगादी, आगुंबी, बूँध, मंजराबाद  एवं विसाली आदि दर्रे हैं। अंत में दक्षिण में जाकर यह श्रेणी पूर्वी घाट पहाड़ से नीलगिरि के पठार के रूप में मिल जाती है। इसी पठार पर पहाड़ी सैरगाह ओत्तकमंदु स्थित है, जो सागरतल से ७,००० फुट की ऊँचाई पर बसा है। नीलगिरि पठार के दक्षिण में प्रसिद्ध दर्रा पालघाट है। यह दर्रा २५ किमी चौड़ा तथा सगरतल से १,००० फुट ऊँचा है। केरल-मद्रास का संबंध इसी दर्रे से है। इस दर्रे के दक्षिण में यह श्रेणी पुन: ऊँची हाकर अन्नाईमलाई पहाड़ी के रूप में चलती है। पाल घाट के दक्षिण में श्रेणी की पूर्वी पश्चिमी दोनों ढालें खड़ी हैं। पश्चिमी घाट में सुंदर सुंदर दृश्य देखने को मिलती हैं। जंगलों में शिकार भी खेला जाता है। प्राचीन समय से यातायात की बाधा के कारण इस श्रेणी के पूर्व एवं पश्चिम के भागों के लोगों की बोली, रहन सहन आदि में बड़ा अंतर है। यहाँ कई जंगली जातियाँ भी रहती हैं।पश्चिमी घाट डेक्कन पठार के पहाड़ी गलती और क्षीण किनारे हैं। भूगर्भीय सबूत बताते हैं कि वे लगभग 150 मिलियन वर्ष पहले गोंडवाना के महाद्वीप के टूटने के दौरान गठित हुए थे। भूगर्भीय सबूत बताते हैं कि मेडागास्कर से तोड़ने के बाद भारत का पश्चिमी तट 100 से 80 मीरा के आसपास कहीं भी आया था। ब्रेक-अप के बाद, भारत का पश्चिमी तट ऊंचाई में कुछ 1,000 मीटर (3,300 फीट) अचानक चट्टान के रूप में दिखाई देगा। बेसल्ट 3 किमी (2 मील) की मोटाई तक पहुंचने वाली पहाड़ियों में पाया जाने वाला प्रमुख चट्टान है। पाए गए अन्य रॉक प्रकारों में क्रोनोलाइट्स, ग्रेनाइट गनीस, खोंडालाइट्स, लेप्टाइनाइट्स, क्रिस्टलीय चूना पत्थर, लौह अयस्क, डोलराइट्स और एनर्थोसाइट्स की अलग-अलग घटनाओं के साथ मेटामोर्फिक गनीस होते हैं। दक्षिणी पहाड़ियों में अवशिष्ट पार्श्व और बॉक्साइट अयस्क भी पाए जाते हैं। पश्चिमी घाट की सबसे ऊंची चोटी अनैमुड़ी (2695 मीटर) है
+
+प्रमुख पर्वत शिखर
+प्रमुख दर्रे
+थाल घाट: नाशिक—मुंबई
+भोर घाट: मुंबई—पुणे
+पाल घाट: कोच्चि—चेन्नई मार्ग
+सेनकोट्टा दर्रा: तिरुअनंतपुरम—मदुरै मार्ग।
+
+प्रमुख आंकड़े
+इन पहाड़ियों क
+
+=== Telugu excerpt (title: పడమటి కనుమలు) ===
+పడమటి కనుమలు భారతదేశపు పశ్చిమ తీరానికి సమాంతరంగా, కేరళ, తమిళనాడు, కర్ణాటక, గోవా, మహారాష్ట్ర, గుజరాత్ రాష్ట్రాలలో విస్తరించి ఉన్న పర్వత శ్రేణి. వీటినే సహ్యాద్రి పర్వతశ్రేణులు అని కూడా పిలుస్తారు. 1,40,000 చ.కి.మీ. విస్తీర్ణంలో ఉన్న ఈ పర్వత శ్రేణి యునెస్కో ప్రపంచ వారసత్వ ప్రదేశం. జీవ వైవిధ్యానికి సంబంధించి, ప్రపంచంలోని ఎనిమిది ప్రధానకేంద్రాల్లో ఇది ఒకటి. దీనిని కొన్నిసార్లు గ్రేట్ ఎస్కార్ప్మెంట్ ఆఫ్ ఇండియా అని పిలుస్తారు. దేశంలోని వృక్షజాలం, జంతుజాలాల్లో చాలా భాగం ఇక్కడ ఉంది. వీటిలో చాలా జాతులు భారతదేశంలో మాత్రమే కనిపిస్తాయి. యునెస్కో ప్రకారం, పడమటి కనుమలు హిమాలయాల కంటే పాతవి. వేసవి చివరలో నైరుతి దిశలో వచ్చే వర్షాన్ని మోసుకొచ్చే రుతుపవనాలను అడ్డగించడం ద్వారా ఇవి భారతీయ రుతుపవన వాతావరణ నమూనాలను ప్రభావితం చేస్తాయి. ఈ శ్రేణి దక్కన్ పీఠభూమి పశ్చిమ అంచున ఉత్తరం నుండి దక్షిణానికి వెళుతుంది. అరేబియా సముద్ర తీరం వెంట సమాంతరంగా వ్యాపించి, సన్నటి తీర మైదానాన్ని, దక్కను పీఠభూమినీ వేరు చేస్తాయి. ఈ తీరమైదాన ప్రాంతాన్ని కొంకణ్ అని అంటారు. జాతీయ ఉద్యానవనాలు, వన్యప్రాణుల అభయారణ్యాలు, రిజర్వ్ అడవులతో సహా పడమటి కనుమలలో మొత్తం ముప్పై తొమ్మిది ప్రాంతాలను 2012 లో ప్రపంచ వారసత్వ ప్రదేశాలుగా గుర్తించారు. ఈ ప్రదేశాలు కేరళలో ఇరవై, కర్ణాటకలో పది, తమిళనాడులో ఐదు, మహారాష్ట్రలో నాలుగు ఉన్నాయి.
+వీటి వాలు సముద్రం వైపు చాలా నిటారుగా, పీఠభూమి వైపు ఎక్కువ వాలుతో ఉంటాయి. ఈ కనుమల ద్వారానే దక్కన్ పీఠభూమికి కొంకణ్ మైదానాలకు రోడ్డు, రైలు మార్గాలను వేశారు.
+ఈ శ్రేణి తపతీ నదికి దక్షిణంగా గుజరాత్ లోని సోంగాధ్ పట్టణం సమీపంలో ప్రారంభమవుతుంది. మహారాష్ట్ర, గోవా, కర్ణాటక, కేరళ, తమిళనాడు రాష్ట్రాల గుండా సుమారు 1,600 కి.మీ. పొడవున విస్తరించి ఉన్నాయి. భారతదేశం యొక్క దక్షిణ కొసన, తమిళనాడులో స్వామితోప్ వద్ద మరుంతువజ్‌మలై వద్ద ముగుస్తాయి. ఈ కొండలు 1,60,000 చ.కి.మీ విస్తీర్ణంలో వ్యాపించి ఉన్నాయి. భారతదేశంలో దాదాపు 40% పరీవాహకప్రాంతాన్ని కవర్ చేసే నదులు పడమటి కనుమల్లోనే పుడుతున్నాయి. పడమటి కనుమలు నైరుతి రుతుపవనాల గాలులను దక్కన్ పీఠభూమికి రాకుండా నిరోధిస్తాయి. వీటి సగటు ఎత్తు 1,200 మీటర్లు.
+ఈ ప్రాంతం ప్రపంచంలోని పది "హాటెస్ట్ బయోడైవర్శిటీ హాట్‌స్పాట్లలో " ఒకటి. పడమటి కనుమల్లో 7,402 జాతుల పుష్పించే మొక్కలు, 1,814 జాతుల పుష్పించని మొక్కలు, 139 క్షీరద జాతులు, 508 పక్షి జాతులు, 179 ఉభయచర జాతులు, 6,000 కీటకాలు, 290 మంచినీటి చేప జాతులూ ఉన్నాయి. ఇప్పటి వరకూ కనుగొనని అనేక జాతులు పడమటి కనుమలలో ఉండవచ్చని భావిస్తున్నారు. పడమటి కనుమలలో కనీసం 325 అంతరించిపోతున్న జాతులు ఉన్నాయి.
+
+జియాలజీ
+15 కోట్ల సంవత్సరాల క్రితం గోండ్వానా సూపర్ ఖండం విడిపోయిన సమయంలో అవి ఏర్పడ్డాయని భౌగోళిక ఆధారాలు సూచిస్తున్నాయి.10 నుండి 8 కోట్ల సంవత్సరాల క్రితాల ప్రాంతంలో, మడగాస్కర్ నుండి విడిపోయిన తరువాత, భారతదేశపు పశ్చిమ తీరం ఉనికిలోకి వచ్చిందని భూభౌతిక ఆధారాలు సూచిస్తున్నాయి. విడిపోయిన తరువాత, భారతదేశపు పశ్చిమ తీరం 1,000 మీటర్ల ఎత్తైన కొండగా కనిపిస్తుంది. కొండలలో కనిపించే ప్రధాన శిల బసాల్ట్. ఇది 3 కిలోమీటర్ల మందాన ఉంటుంది. ఇతర రాతి రకాలు: చార్నోకైట్స్, గ్రానైట్ నీస్, ఖోండలైట్స్, లెప్టీనైట్స్, మెటామార్ఫిక్ నీస్‌లు, సున్నపురాయి, ఇనుప ఖనిజం, డోలరైట్స్, ఆంత్రసైట్స్. దక్షిణ కొండలలో అవశేష లాటరైట్, బాక్సైట్ ఖనిజాలు కూడా కనిపిస్తాయి.
+
+భౌగోళికం
+పడమటి కనుమలు ఉత్తరాన సాత్పురా శ్రేణి వద్ద మొదలై, గుజరాత్ నుండి తమిళనాడు వరకు విస్తరించి ఉన్నాయి. ఇవి మహారాష్ట్ర,
+
+##### TOPIC t0047 #####
+
+=== English excerpt (title: Biryani) ===
+Biryani is a mixed rice dish traditionally made with spiced meat, seafood, or vegetables. It was present in Mughal-era India, though whether it was created there is debated. It is thought to derive from a Persian rice dish, either pilau or birinj biryan. The dish makes use of slow-cooking as in Persian pilau, combined with Persian-style yoghurt-marinated meat and a spicy Indian style of cooking; it was likely developed in the Mughal court kitchens. It is also possible that biryani was brought to South India before the Mughal era, or that pilau was brought to India and biryani was developed from it before being adopted by the Mughals.  
+Biryani is one of the most popular dishes in South Asia and among the South Asian diaspora. The dish is often associated with the region's Muslim population in particular, but is nevertheless a mainstream culinary staple embraced by every demographic. Similar dishes are prepared in many other countries, often with local variations, and often brought there by South Asian diaspora populations. Biryani is the most-ordered dish on Indian online food ordering and delivery services, is used in weddings and celebrations throughout the region, and has been described as the most popular dish in India.
+
+Etymology
+The word biryani (Hindi: बिरयानी, Urdu: بریانی) is derived from biryan or beriyan (Persian: بریان), which means "to fry" or "to roast", said by Merriam-Webster probably to be related to Sanskrit: भृज्जति bhṛjjati, with the same meaning. The usage is from the Persian phrase birinj biryan (with Persian: برنج birinj, "rice"), meaning "fried rice".
+
+Origin
+Historical sources
+The Mughal text Ain-i-Akbari (written 1589–1596), from the time of the emperor Akbar, mentions two rice dishes, pilau and biryani, listing ingredients with required quantities for each:
+
+Secondly, [dishes] in which meat and rice, &c., are used ... 2. Duzdbiryán. 10 s[eer] rice, 3½ s. g'hí; 10 s. meat; ½ s. salt: this gives five dishes. 3. Qimah Paláo. Rice and meat as in the preceding; 4 s. g'hí; 1 s. peeled gram; 2 s. onions; ½ s. salt; ¼ s. fresh ginger, and pepper; cuminseed, cardamums and cloves, 1 d[han]. of each: this gives five dishes.
+The Ain-i-Akbari further names a dish of spiced mutton as a biryani, this time without mentioning rice: 
+
+Thirdly, meats with spices... Biryán. For a whole Dashmandi sheep, take 2 s[eer] salt; 1 s[eer] g'hí; 2 m[āshā] saffron, cloves, pepper, cuminseed: it is made in various ways."
+
+The Portuguese priest Sebastien Manrique described rice dishes on sale in the tent-city of the next Mughal emperor Shah Jahan as he travelled to Lahore in 1641. Manrique distinguished "Persian" pilau from "Mogol" biryani: 
+
+Among these dishes the principal and most substantial were the rich and aromatic Mogol Bringes [biryanis] and Persian pilaos of different hues". 
+The dish is mentioned, too, in letters of the emperor Aurangzeb to his son. For example:
+
+Exalted son, I remember the savour of your 'khichidi' and 'biryani' during the
+
+=== Hindi excerpt (title: बिरयानी) ===
+बिरयानी भारतीय उपमहाद्वीप का चावल के साथ सब्जियों और माँस के मिश्रण से बना एक प्रसिद्ध एवं लोकप्रिय व्यंजन है। यह महाद्वीप मे तो लोकप्रिय है हीं, दुनिया भर मे बसे अनिवासी भारतीयों के बीच भी इसकी माँग कम नही है। आम तौर पर इसके प्रमुख अवयव चावल, मसाले, मसूर दाल, माँस या सब्जियाँ होते हैं।
+
+शब्द व्युत्पत्ति (नाम के पीछे का इतिहास)
+बिरयानी शब्द मूल रूप से फ़ारसी भाषा से लिया गया है जो माध्यमिक काल मे भारत के विभिन्न भागों मे मध्य एशिया से आए हुए मुगल, अफ़ग़ान ओरब तुर्क शासकों के दरबार की अधिकारिक भाषा थी।  इसके बारे मे एक परिकल्पना यह भी है कि इसकी उत्पत्ति चावल के लिए प्रयुक्त फ़ारसी शब्द 'ब्रिंज़' से हुई है. एक दूसरे विचार के अनुसार इसका नामकरण फ़ारसी शब्द "बिरयन" अथवा "बेरियँ" से हुआ है जिसका अर्थ होता है भुनना अथवा सेकना.
+
+उत्पत्ति
+इसकी मूल उत्पत्ति का स्थान अभी भी अनिश्चित है. उत्तरी भारत के विभिन्न शहरों जैसे कि दिल्ली (मुग़ल व्यंजन), लखनऊ (अवध व्यंजन) और अन्य छोटे-छोटे राजघरानों मे इसके कई प्रकार विकसित हुए हैं. दक्षिण भारत मे, जहाँ चावल खाने का प्रमुख अंग होता है, तेलंगाना,केरल,तमिलनाडु और कर्नाटक मे इसके कई विशिष्ट प्रकारों का विकास हुआ है. आंध्र , दक्षिण भारत का एक मात्र राज्य है जिसमे बिरयानी के किसी स्थानीय प्रकार का विकास नही हुआ.
+"बिरयानी" शब्द फारसी भाषा के शब्द “Birian” से निकला है, जिसका अर्थ है “तलना या सेंकना”। फारसी खानपान में चावल और मांस का मिश्रण एक खास व्यंजन माना जाता था, जिसे बाद में अलग-अलग संस्कृतियों ने अपने हिसाब से अपनाया।
+लिज़्ज़ी कोल्लिंघम का कहना है कि शाही मुगल बावरची खानों मे बिरयानी को फ़ारसी व्यंजन पिलाफ और भारत के स्थानीय मसालेदार चावल से बने व्यंजनों के एक संगम के रूप मे विकसित किया गया था।  पर एक विचार यह भी है कि बाबर के भारत आगमन से पूर्व ही बिरयानी एक व्यंजन के रूप मे लोकप्रिय जो चुकी थी। १६ वीं सदी मे लिखा गया मुगल दस्तावेज़ आइन-ए-अकबरी बिरयानी और पुलाव मे कोई अंतर नही पाता है और इसके अनुसार बिरयानी शब्द भारत मे पहले से ही प्रचलित था।  इसी प्रकार का एक और विचार कि बिरयानी भारत मे तैमूरलंग के आक्रमण के साथ आई भी तथ्यों पर आधारित नही है क्योंकि उसके अपने मूल स्थान मे उसके दौर मे इस व्यंजन का कोई प्रमाण नही मिलता.
+प्रतिभा कर्ण के अनुसार बिरयानी दक्षिण भारतीय मूल का व्यंजन है जो अरब व्यापारियों के द्वारा लाए गये पिलाफ के विभिन्न प्रकारों पर आधारित है. उनका मानना है कि पुलाव एक फ़ौजी व्यंजन है. फौज के पास हमेशा विविधता वाले व्यंजन पकाने के लिए बर्तनो का अभाव रहता था अतः वे चावल के साथ माँस और सभी प्रकार अन्य अवयवों को एक ही बर्तन के रख कर पका देते थे. समय के साथ पकाने के विभिन्न तरीकों के आधार पर बिरयानी के कई प्रकार विकसित होते गये और पुलाव तथा बिरयानी के बीच का अंतर मनमाना ही है.
+बिरयानी रेस्तराँ की एक प्रसिद्ध शृंखला के मालिक विश्वनाथ शेनॉय के अनुसार बिरयानी की एक शाखा (उत्तर भारत वाली) तो मुगलो के साथ भारत आई और दूसरी अरब व्यापारियों के द्वारा दक्षिण भारत के कालीकट (कोज़िकोडे) के लाई गयी थी।
+
+प्रमुख अवयव
+बिरयानी के प्रमुख अवयवों मे आम तौर पर देशी घी, जायफल, जावित्री, काली मिर्च, लौंग, दालचीनी बड़ी और छोटी इलायची, तेजपत्ता, धनिया और पुदीना के पत्ते, अदरक, लहसुन और प्याज शामिल होते हैं. इसके विशिष्ट प्रकार के व्यंजन मे केसर भी प्रयोग किया जाता है. माँसाहारी प्रकार की बिरयानी मे मसालों के साथ आम तौर पर बकरी का
+
+=== Telugu excerpt (title: బిర్యాని) ===
+బిర్యాని అనే పదం పర్షియా పదమైన beryā (n) (بریان) నుండి వచ్చింది. దీని అర్థం "వేయించిన" (లేదా) "వేపుడు". దక్షిణ ఆసియాలో ఈ వంటకం చాలా ప్రసిధ్ధమైనది. పులిహోర, పొంగళి వాటి లాగ ఇది బియ్యంతో తయారుచేస్తారు. దీనికి సన్నని పాత బియ్యం కావాలి.
+
+కావలసిన పదార్ధాలు
+పాత సన్నని బియ్యం - అరకిలో
+నెయ్యి - అరకిలో
+ఉల్లిపాయలు - అరకిలో
+జీడిపప్పు - పావుకిలో
+వెల్లుల్లిపాయలు - 100 గ్రా.
+గసగసాలు - 70 గ్రా.
+ధనియాలు - 100 గ్రా.
+కొబ్బరికాయ - ఒకటి
+లవంగాలు - 20 గ్రా.
+ఏలకులు - 20 గ్రా.
+దాల్చినచెక్క - 20 గ్రా.
+కుంకుమపువ్వు
+పచ్చి మిరపకాయలు - 150 గ్రా.
+అల్లం - 50 గ్రా.
+ఆకుపత్రి - 10 గ్రా.
+
+తయారుచేయు విధానం
+బియ్యం రాళ్ళు, నూకలు లేకుండా చెరిగి శుభ్రం చేసుకోవాలి.
+అల్లం, పచ్చి మిరపకాయలు, గసగసాలు, ధనియాలు కలిపి మెత్తగా రుబ్బాలి. వెల్లుల్లిపాయలు, లవంగాలు, ఏలకులు, దాల్చినచెక్క సగంసగం చొప్పున తీసుకొని అవిగూడా మెత్తగా రుబ్బాలి. మిగతా సగం వెల్లుల్లిపాయలు తొక్క వొలుచుకొని, మామూలు ఉల్లిపాయలు సన్నగా పొడుగ్గా తరిగాలి.
+కొబ్బరికాయ కొట్టి, కోరి, ఆ కోరుని రోట్లోవేసి మెత్తగా రుబ్బాలి. వీటినుండి రెండు-మూడుసార్లు పిండి కొబ్బరిపాలు తీసి పెట్టుకోవాలి.
+ఏరి శుభ్రం చేసిన బియ్యాన్ని 2-3 సార్లు కడిగి గాలించి ఒక వెదురు బుట్టలో వోడేసి ఉంచాలి.
+పొయ్యి మీద వెడల్పాటి కళాయి గిన్నె వించి, అందులో అరకిలో నెయ్యి వేయి, మరిగాక తరిగి వుంచుకున్న ఉల్లిపాయ ముక్కలు వెయ్యాలి. ఉల్లిముక్కలు దోరగా వేగాక జీడిపప్పు, వెల్లుల్లిపాయలు, లవంగాలు, ఏలకులు, ఆకుపత్రి వగైరాలు అన్నీ నేతిలో వేసి, అవి వేగిన తర్వాత ముప్పావు లీటరు నీరుపోయాలి. సిద్ధం చేసుకున్న బియ్యం పోసి తగినంత ఉప్పు వేసి మూతపెట్టాలి.
+కాసేపు తర్వాత బియ్యం ఉడికి, నీరు ఇంకిపోయి ఉంటుంది. అప్పుడు కొబ్బరిపాలుపోసి, కుంకుమపువ్వు నలిపి అందులో వేసి, ఒక్కసారి గరిటెతో తిప్పి, మల్లీ మూతపెట్టి కాస్త మగ్గిన తర్వాత కిందనున్న మంట
+
+బిర్యానీలో రకాలు
+విజిటబుల్ బిర్యానీ
+ఎగ్ బిర్యానీ
+చికెన్ బిర్యానీ
+మటన్ బిర్యానీ
+FISH BIRYANI
+MASHUM BI
+
+వెలుపలి లింకులు

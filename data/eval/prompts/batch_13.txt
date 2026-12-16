@@ -1,0 +1,151 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0038 #####
+
+=== English excerpt (title: Ramayana) ===
+The Ramayana (; Sanskrit: रामायणम्, romanized: Rāmāyaṇam), is a Hindu smriti epic poem (also described as a Sanskrit epic) from ancient India. It is one of the two important epics of Hinduism known as the Itihasas, the other being the Mahabharata, narratives of past events (purāvṛtta), interspersed with teachings on the goals of human life. The epic narrates the life and journey of Rama, the seventh avatar of the Hindu deity Vishnu, who was the prince of Ayodhya. It is one of the largest ancient epics in world literature and consists of nearly 24,000 shlokas (verses), divided into seven kāṇḍa (chapters), where each shloka is a couplet (two individual lines).
+The Ramayana chronicles the life story of Rama, who was born to King Dasaratha and his first wife Kausalya in Ayodhya, the capital of Kosala kingdom. The epic follows his fourteen-year exile to the forest urged by his father, on the request of Rama's stepmother Kaikeyi; his travels across the forests in the Indian subcontinent with his wife Sita and brother Lakshmana; the kidnapping of Sita by Ravana, the king of Lanka; meeting with Vānaras, where Hanuman becomes Rama's biggest devotee; winning the battle against Ravaṇa; and Rama's eventual return to Ayodhya along with Sita to be crowned king amidst jubilation and celebration.
+Scholarly estimates for the primary (oral) stage of the text range from the 8th–5th to 5th–4th century BCE, "although the legends constituting it go back farther in time" and later stages extend up to the 3rd century CE. There are two major regional recensions, the northern (N) and the southern (S), which inherited a common oral source from the original composition by Valmiki but evolved profound verbal differences because oral transmission continued along two separate regional pathways for a long period before they were eventually fixed in writing. There are also many other versions of the Ramayana in Indian languages, including Buddhist and Jain adaptations.
+The Ramayana strongly influenced the later Sanskrit poetry and Hindu life and culture. Its main figures were central to the cultural consciousness of many nations, both Hindu and Buddhist. Its most significant moral influence was the importance of virtue, in the life of a citizen and in the aspirational ideals guiding the functioning of a state (from Sanskrit: रामराज्य, romanized: Rāmarājya, a utopian state where Rama is king) or a society.
+
+Etymology
+The name Rāmāyaṇa is composed of two words, Rāma and ayana "travel, journey", with the grammatical internal sandhi "joining" of the final short a in Rāma and the initial short a in ayana to the longer form ā. Rāma, the name of the main figure of the epic, has two contextual meanings. In the Atharvaveda, it means "dark-coloured or black" and is related to the word rātri "the darkness or stillness of night". The other meaning, which can be found in the Mahabharata, is "pleasing, pleasant, charming, lovely, beautiful". Thus, Rāmāyaṇa means "Rama's journey".
+
+Dating
+Scho
+
+=== Hindi excerpt (title: रामायण) ===
+रामायण (संस्कृत : रामायणम् = राम + आयनम् ; शाब्दिक अर्थ : 'राम की जीवन-यात्रा'), वाल्मीकि द्वारा रचित संस्कृत महाकाव्य है जिसमें श्रीराम की गाथा है। इसे आदिकाव्य तथा इसके रचयिता महर्षि वाल्मीकि को 'आदिकवि' भी कहा जाता है। 
+संस्कृत साहित्य परम्परा में रामायण और महाभारत को इतिहास कहा गया है और दोनों सनातन संस्कृति के सबसे प्रसिद्ध और लोकप्रिय ग्रन्थ हैं। रामायण के सात अध्याय हैं जो काण्ड के नाम से जाने जाते हैं। इसमें कुल लगभग २४,००० श्लोक हैं। उसके बाद की संस्कृत एवं अन्य भारतीय भाषाओं के साहित्य पर इस महाकाव्य का बहुत प्रभाव है तथा रामकथा को लेकर अनेक 'रामायण' रचे गये।
+
+रचनाकाल
+मान्यतानुसार रामायण का समय त्रेतायुग का माना जाता है। गोवर्धन पीठ के शंकराचार्य श्री निश्चलानन्द सरस्वती प्रभृति संतों के अनुसार श्रीराम अवतार श्वेतवाराह कल्प के सातवें वैवस्वत मन्वन्तर के चौबीसवें त्रेता युग में हुआ था जिसके अनुसार श्रीरामचंद्र का काल लगभग पौने दो करोड़ वर्ष पूर्व का है। इसके सन्दर्भ में विचार पीयूष, भुशुण्डि रामायण, पद्मपुराण, हरिवंश पुराण, वायु पुराण, संजीवनी रामायण एवं पुराणों से प्रमाण दिया जाता है।
+इस महाकाव्य के ऐतिहासिक विकास और संरचनागत परतों को जानने के लिए कई प्रयास किए गए हैं। आधुनिक विद्वान इसका रचनाकाल ७ वीं से ४ वीं शताब्दी ईसा पूर्व मानते हैं। कुछ विद्वान तो इसे तीसरी शताब्दी ई तक की रचना मानते हैं। कुछ भारतीय कहते हैं कि यह ६०० ईपू से पहले लिखा गया। उसके पीछे तर्क यह है कि महाभारत, बौद्ध धर्म के बारे में मौन है जबकि उसमें जैन, शैव, पाशुपत आदि अन्य परम्पराओं का वर्णन है। महाभारत,  रामायण के पश्चात रचित है, अतः रामायण गौतम बुद्ध के काल के पूर्व का होना चाहिये। भाषा-शैली के अनुसार भी रामायण, पाणिनि के समय से पहले का होना चाहिये।
+
+संक्षेप में रामायण-कथा
+हिन्दू शास्त्रों के अनुसार भगवान राम, विष्णु के मानव  अवतार थे। इस अवतार का उद्देश्य मृत्युलोक में मानवजाति को आदर्श जीवन के लिये मार्गदर्शन देना था। अन्ततः श्रीराम ने राक्षसों  के राजा रावण का वध किया और धर्म की पुनर्स्थापना की।
+रामायण में सात काण्ड हैं — बालकाण्ड, अयोध्याकाण्ड, अरण्यकाण्ड, किष्किन्धाकाण्ड, सुन्दरकाण्ड, लंकाकाण्ड और उत्तरकाण्ड।
+
+बालकाण्ड
+अयोध्या नगरी में दशरथ नाम के राजा हुए जिनकी कौशल्या, कैकेयी और सुमित्रा नामक पत्नियाँ थीं। सन्तान प्राप्ति हेतु अयोध्यापति दशरथ ने अपने गुरु श्री वशिष्ठ की आज्ञा से पुत्रकामेष्टि यज्ञ करवाया:१६३  जिसे कि ऋंगी ऋषि ने सम्पन्न किया। 
+
+भक्तिपूर्ण आहुतियाँ पाकर अग्निदेव प्रसन्न हुये और उन्होंने स्वयं प्रकट होकर राजा दशरथ को हविष्यपात्र (खीर, पायस) दिया जिसे कि उन्होंने अपनी तीनों पत्नियों में बाँट दिया। खीर के सेवन के परिणामस्वरूप कौशल्या के गर्भ से राम का, कैकेयी के गर्भ से भरत का तथा सुमित्रा के गर्भ से लक्ष्मण और शत्रुघ्न का जन्म हुआ।
+
+राजकुमारों के बड़े होने पर आश्रम की राक्षसों से रक्षा हेतु ऋषि विश्वामित्र राजा दशरथ से राम और लक्ष्मण को मांग कर अपने साथ ले गये। राम ने ताड़का और सुबाहु जैसे राक्षसों को मार डाला और मारीच को बिना फल वाले बाण:१८०  से मार कर समुद्र के पार भेज दिया। उधर लक्ष्मण ने राक्षसों की सारी सेना का संहार कर डाला। धनुषयज्ञ हेतु राजा जनक के निमन्त्रण मिलने पर विश्वामित्र राम और लक्ष्मण के साथ उनकी नगरी मिथिला (जनकपुर) आ गये। रास्ते में राम ने गौतम मुनि की स्त्री अहल्या का उद्धार किया। मिथिला में आकर जब राम शिवधनुष को देखकर उठा
+
+=== Telugu excerpt (title: రామాయణం) ===
+రామాయణం భారతీయ వాఙ్మయంలో ఆదికావ్యంగాను, దానిని సంస్కృతంలో రచించిన వాల్మీకి మహాముని ఆదికవిగాను సుప్రసిద్ధం. రామాయణ కావ్యం  సంస్కృతం భాషలో రచించబడింది. త్రేతాయుగం కాలంలో ఇందులోని చరిత్ర జరిగినట్లు వాల్మీకి మహర్షి పేర్కొన్నాడు. భారతదేశం లోని అన్ని భాషల యందు, అన్ని ప్రాంతాలనందు ఈ కావ్యం ఎంతో ఆదరణీయం, పూజనీయం. ఇండోనేషియా, థాయిలాండ్, కంబోడియా, మలేషియా, వియత్నాం, లావోస్ దేశాలలో కూడా రామాయణ గాథ ప్రచారంలో ఉంది. ఇండోనీషియా లోని బాలి దీవిలో రామాయణం నృత్య నాటకం బాగా ప్రసిద్ధం.
+
+రామాయణ ప్రాముఖ్యం
+24,000 శ్లోకాలతో కూడిన రామాయణం భారతదేశంలో, హిందూ ధర్మం చరిత్ర, సంస్కృతి, నడవడిక, నమ్మకాలు, ఆచారాలపై అనితరమైన ప్రభావం కలిగిఉంది. రామాయణంలో శ్రీ సీతారాముల పవిత్ర చరిత్ర వర్ణింపబడింది. తండ్రీకొడుకులు, భార్యాభర్తలు, అన్నదమ్ములు, యజమాని-సేవకులు, మిత్రులు, రాజు-ప్రజలు, భగవంతుడు-భక్తుడు - వీరందరి మధ్య గల సంబంధబాంధవ్యములు, ప్రవర్తనా విధానములు రామాయణములో చెప్పబడినవి. చాలా మంది అభిప్రాయములో రామాయణములోని పాత్రలు ఆదర్శ జీవనమునకు ప్రమాణముగా స్వీకరిస్తారు.
+వాల్మీకి రామాయణమే గాక, వేదవ్యాసుని ఆధ్యాత్మ రామాయణము, భవభూతి ఉత్తర రామచరితము పేరెన్నిక గన్నవి. ఇతర భారతీయ భాషలలో తులసీదాసు రామచరితమానస్ (అవధి), కంబర్ వ్రాసిన కంబ రామాయణము (తమిళం), రంగనాధరామాయణం, రామాయణ కల్పవృక్షము, మందరము (తెలుగు), తుంచత్తు ఎళుత్తచ్చన్ మలయాళంలో వ్రాసిన అధ్యాత్మ రామాయణం వంటి అనేక కావ్యాలు ప్రాచుర్యం పొందాయి. ఇంక రామాయణములోని పాత్రలు, సంఘటనలు, భావములు, తత్త్వాలు అంతర్గతంగా నున్న పురాణాలు, కథలు, కావ్యాలు, పాటలు అన్ని భారతీయ భాషలలోను లెక్కకు మిక్కిలిగా ఉన్నాయి. కాని వాల్మీకి రామాయణమే ప్రధాన ప్రమాణముగా సర్వత్రా అంగీకరింప బడుతున్నది. ఆదికవి వాల్మీకి ప్రార్థన సంప్రదాయంగా చాలామంది కవులు స్మరిస్తారు.
+
+కూజంతమ్ రామరామేతి మధురమ్ మధురాక్షరమ్
+ఆరుహ్య కవితా శాఖాం వందే వాల్మీకి కోకిలమ్
+కావ్యం రామాయణం సీతాయాశ్చరితమ్ మహత్
+పౌలస్త్య వధమిత్యేవ, చకార చరిత వ్రత:
+రామాయణము ప్రధానముగా సీతా రాముల పుణ్యచరితము. ఆంజనేయ భక్తి భరితము. వీరిని గూర్చిన ప్రార్థనలు ఎన్నో ప్రచారములో నున్నవి. మచ్చుకు కొన్ని.
+
+ఆపదామపహర్తారం దాతారం సర్వసంపదాం.
+లోకాభిరామం శ్రీరామం భూయో భూయో నమామ్యహం.
+దక్షిణే లక్ష్మణో యస్య వామేచ జనకాత్మజా
+పురతో మారుతిర్యస్య తం వందే రఘు నందనమ్
+గోష్పదీకృత వారాసిం మశకీకృత రాక్షసమ్
+రామాయణ మహా మాలా రత్నం వందే అనిలాత్మజమ్
+రామ నామము సకల పాప హరమనీ, మోక్షప్రథమనీ పలువురి నమ్మిక. రమంతే సర్వేజనాః గుణైతి ఇతి రామః (తన సద్గుణముల చేత అందరినీ సంతోషింపజేసేవాడు రాముడు) అని రామ శబ్దానికి వ్యుత్పత్తి చెప్పబడింది."రామ" నామములో అష్టాక్షరీ మంత్రము "ఓం నమో నారాయణాయ" నుండి 'ర' బీజాక్షరము, పంచాక్షరీ మంత్రము "ఓం నమశ్శివాయ" నుండి 'మ' బీజాక్షరము పొందుపరచబడియున్నవని ఆధ్యాత్మిక వేత్తల వివరణ. మూడు మార్లు "రామ" నామమును స్మరించినంతనే శ్రీ విష్ణు సహస్ర నామ స్తోత్రము చేసిన ఫలము లభించునని శ్రీ విష్ణు సహస్ర నామ స్తోత్రము-ఉత్తర పీఠికలో చెప్పబడింది.
+
+శ్రీ రామ రామ రామేతి రమే రామే మనోరమే
+సహస్రనామ తత్తుల్యమ్ రామనామ వరాననే
+
+వాల్మీకి - రామాయణ కావ్యావతరణం గురించిన కథ
+మహర్షి వాల్మీకి ఆదికవియే గాక వేదాంతి. దార్శనికుడు. తపస్వి. ప్రజలకు మార్గ దర్శకుడు. సంస్కర్త. కార్యాచరణ వేత్త.
+ఒక నాడు నారద మహర్షి వాల్మీకి ఆశ్రమమునకు వస్తాడు. అప్పుడు వాల్మీకి నారదుడిని ఒక ప్రశ్న అడుగుతాడు.
+కఃను అస్మిన్ సాంప్రతం లోకే గుణవాన్ కః చ వీర్యవాన్
+ధర్మజ్ఞః చ కృతజ్ఞః చ సత్యవాక్యో దృఢ వ్రతః
+ఈ కాలం లో, ఈ లోకంలో గుణవ
+
+##### TOPIC t0010 #####
+
+=== English excerpt (title: Mahatma Gandhi) ===
+Mohandas Karamchand Gandhi (2 October 1869 – 30 January 1948) was an Indian lawyer, anti-colonial nationalist, and political ethicist who employed nonviolent resistance to lead the successful campaign for India's independence from British rule, and whose legacy would later inspire movements for civil rights and freedom across the world. The honorific Mahātmā (Sanskrit: "great-souled", "venerable"), first applied to him in 1914 in South Africa, is now used throughout the world.
+Born and raised in a Hindu family in coastal Gujarat, Gandhi was trained in the law at the Inner Temple in London and was called to the bar at the age of 22. After two uncertain years in India, where he was unable to start a successful law practice, Gandhi moved to South Africa in 1893 to represent an Indian merchant in a lawsuit. He went on to live in South Africa for the next 21 years. Here, Gandhi raised a family and first employed nonviolent resistance in a campaign for civil rights. In 1915, aged 45, he returned to India and soon set about organising peasants, farmers, and urban labourers to protest against discrimination and excessive land tax.
+Assuming leadership of the Indian National Congress in 1921, Gandhi led nationwide campaigns for easing poverty, expanding women's rights, building religious and ethnic amity, ending untouchability, and, above all, achieving swaraj or self-rule. Gandhi adopted the short dhoti woven with hand-spun yarn as a mark of identification with India's rural poor. He began to live in a self-sufficient residential community, to eat simple food, and undertake long fasts as a means of both introspection and political protest. Bringing anti-colonial nationalism to the common Indians, Gandhi led them in challenging the British-imposed salt tax with the 400 km (250 mi) Dandi Salt March in 1930 and in calling for the British to quit India in 1942. He was imprisoned many times and for many years in both South Africa and India.
+Gandhi's vision of an independent India based on religious pluralism was challenged in the early 1940s by a Muslim nationalism which demanded a separate homeland for Muslims within British India. In August 1947, Britain granted independence, but the British Indian Empire was partitioned into two dominions, a Hindu-majority India and a Muslim-majority Pakistan. As many displaced Hindus, Muslims, and Sikhs made their way to their new lands, religious violence broke out, especially in Punjab and Bengal. Abstaining from the official celebration of independence, Gandhi visited the affected areas, attempting to alleviate distress. In the months following, he undertook several hunger strikes to stop the religious violence. The last of these was begun in Delhi on 12 January 1948, when Gandhi was 78. There developed a Hindu nationalist opposition to Gandhi's advocacy of nonviolence, as well as his friendship with Indian Muslims. Among these was Nathuram Godse, a militant Hindu nationalist from Pune, western India, who assassinated G
+
+=== Hindi excerpt (title: महात्मा गांधी) ===
+मोहनदास करमचन्द गांधी (२ अक्टूबर १८६९ – ३० जनवरी १९४८) जिन्हें महात्मा गांधी के नाम से भी जाना जाता है, भारत एवं भारतीय स्वतन्त्रता आन्दोलन के एक प्रमुख राजनैतिक एवं आध्यात्मिक नेता थे। वे सत्याग्रह (व्यापक सविनय अवज्ञा) के माध्यम से अत्याचार के प्रतिकार करने के समर्थक अग्रणी नेता थे, उनकी इस अवधारणा की नींव सम्पूर्ण अहिंसा के सिद्धान्त पर रखी गयी थी जिसने भारत सहित पूरे विश्व में जनता के नागरिक अधिकारों एवं स्वतन्त्रता के प्रति आन्दोलन के लिये प्रेरित किया। उन्हें संसार में साधारण जनता महात्मा गांधी के नाम से जानती है। संस्कृत भाषा में महात्मा अथवा 'महान आत्मा' एक सम्मान सूचक शब्द है। गांधी को 'महात्मा' के नाम से सर्वप्रथम 1915 में रवीन्द्रनाथ ठाकुर ने संबोधित किया था।। एक अन्य मत के अनुसार स्वामी श्रद्धानन्द ने 1915 मे महात्मा की उपाधि दी थी। तीसरा मत ये है कि रवीन्द्रनाथ ठाकुर ने 12 अप्रैल 1919 को अपने एक लेख मे उन्हें महात्मा कहकर सम्बोधित किया था। । उन्हें बापू (गुजराती भाषा में બાપુ बापू अर्थात् पिता) के नाम से भी स्मरण किया जाता है। एक मत के अनुसार गांधीजी को बापू सम्बोधित करने वाले प्रथम व्यक्ति उनके साबरमती आश्रम के शिष्य थे सुभाष चन्द्र बोस ने 6 जुलाई 1944 को रंगून रेडियो से गांधी जी के नाम जारी प्रसारण में उन्हें राष्ट्रपिता कहकर सम्बोधित करते हुए आज़ाद हिन्द फौज के सैनिकों के लिये उनका आशीर्वाद और शुभकामनाएँ माँगीं थीं। प्रत्येक वर्ष 2 अक्टूबर को उनका जन्मदिन भारत में गांधी जयन्ती के रूप में और पूरे विश्व में अंतर्राष्ट्रीय अहिंसा दिवस के रूप में मनाया जाता है।
+सबसे पहले गान्धी जी ने प्रवासी वकील के रूप में दक्षिण अफ्रीका में भारतीय समुदाय के लोगों के नागरिक अधिकारों के लिये संघर्ष हेतु सत्याग्रह करना आरम्भ किया। 1915 में उनकी भारत वापसी हुई। उसके बाद उन्होंने यहाँ के किसानों, श्रमिकों और नगरीय श्रमिकों को अत्यधिक भूमि कर और भेदभाव के विरुद्ध आवाज उठाने के लिये एकजुट किया। 1921 में भारतीय राष्ट्रीय कांग्रेस की बागडोर संभालने के बाद उन्होंने देशभर में दरिद्रता से मुक्ति दिलाने, महिलाओं के अधिकारों का विस्तार, धार्मिक एवं जातीय एकता का निर्माण व आत्मनिर्भरता के लिये अस्पृश्‍यता के विरोध में अनेकों कार्यक्रम चलाये। इन सबमें विदेशी राज से मुक्ति दिलाने वाला स्वराज की प्राप्ति वाला कार्यक्रम ही प्रमुख था। गाँधी जी ने ब्रिटिश सरकार द्वारा भारतीयों पर लगाये गये लवण कर के विरोध में 1930 में नमक सत्याग्रह और इसके बाद 1942 में अंग्रेजो भारत छोड़ो आन्दोलन से विशेष विख्याति प्राप्त की। दक्षिण अफ्रीका और भारत में विभिन्न अवसरों पर कई वर्षों तक उन्हें कारागृह में भी रहना पड़ा। गांधी जी ने सभी परिस्थितियों में अहिंसा और सत्य का पालन किया और सभी को इनका पालन करने के लिये वकालत भी की। उन्होंने साबरमती आश्रम में अपना जीवन बिताया और परम्परागत भारतीय पोशाक धोती व सूत से बनी शाल पहनी जिसे वे स्वयं चरखे पर सूत कातकर हाथ से बनाते थे। उन्होंने सादा शाकाहारी भोजन खाया और आत्मशुद्धि के लिये लम्बे-लम्बे उपवास रखे। 12 फरवरी वर्ष 1948 में महात्मा गांधी के अस्थि कलश जिन 12 तटों पर विसर्जित किए गए थे, त्रिमोहिनी संगम भी उनमें से एक है।
+
+प्रारम्भिक जीवन
+मोहनदास करमचन्द गान्धी का जन्म पश्चिमी भारत में वर्तमान गुजरात के एक तटीय नगर पोरबंदर नामक स्थान पर २ अक्टूबर सन् १८६९ को हुआ था। उनके पिता करमचन्द गान्धी सनातन धर्म की तेली (वैश्य )जाति से सम्बन्ध रखते थे और ब्रिटिश
+
+=== Telugu excerpt (title: మహాత్మా గాంధీ) ===
+మోహన్ దాస్ కరంచంద్ గాంధీ ( ) (అక్టోబరు 2, 1869 – జనవరి 30, 1948) ఆంగ్లేయుల పాలననుండి భారతదేశానికి స్వాతంత్య్రం సాధించిన నాయకులలో అగ్రగణ్యుడు. ప్రజలు అతన్ని మహాత్ముడని, జాతిపిత అని గౌరవిస్తారు. సత్యము, అహింసలు గాంధీ నమ్మే సిద్ధాంత మూలాలు. సహాయ నిరాకరణ, సత్యాగ్రహము అతని ఆయుధాలు. కొల్లాయి కట్టి, చేత కర్రబట్టి, నూలు వడకి, మురికివాడలు శుభ్రం చేసి అన్ని మతాలూ, కులాలూ ఒకటే అని చాటాడు.
+20వ శతాబ్దిలోని రాజకీయనాయకులలో అత్యధికముగా మానవాళిని ప్రభావితం చేసిన రాజకీయ నాయకునిగా అతన్ని కేబుల్ న్యూస్ నెట్వర్క్ (CNN) జరిపిన సర్వేలో ప్రజలు గుర్తించారు.
+
+బాల్యము, విద్య
+"మోహన్ దాస్ కరంచంద్ గాంధీ" 1869 అక్టోబరు 2 వ తేదీన (శుక్ల నామ సంవత్సరం బాధ్రపద బహుళ ద్వాదశి శనివారం) గుజరాత్ లోని పోర్ బందర్ లో  ఒక సామాన్య సాంప్రదాయక కుటుంబములో జన్మించాడు. అతని తండ్రి పేరు కరంచంద్ గాంధీ. తల్లి పుతలీ బాయి. వారిది ఆచారములు బాగా పాటించే సభ్య కుటుంబము. మోహన్ దాస్ కరంచంద్ గాంధీ కాస్త నిదానముగా ఉండే బాలుడు. చిన్నతనమునుండి అబద్ధాలు చెప్పే పరిస్థితులకు దూరముగా ఉండే ప్రయత్నము చేశాడు. 13 ఏండ్ల వయసులో అప్పటి ఆచారము ప్రకారము కస్తూరిబాయితో వివాహము జరిగింది. వీరికి నలుగురు పిల్లలు (హరిలాల్ గాంధీ, మణిలాల్ గాంధీ, రామదాస్ గాంధీ, దేవదాస్ గాంధీ). చదువులో గాంధీ మధ్యస్థమైన విద్యార్థి. పోర్ బందర్ లోను, రాజ్‌కోట్ లోను అతను చదువు కొనసాగింది. 19 సంవత్సరాల వయసులో (1888 లో) న్యాయశాస్త్ర విద్యాభ్యాసానికి గాంధీ ఇంగ్లాండు వెళ్ళాడు. తల్లికిచ్చిన మాట ప్రకారము అతను మాంసానికి, మద్యానికి, స్త్రీ సాంగత్యానికి దూరంగా ఉన్నాడు. అతనికి బెర్నార్డ్ షా వంటి ఫేబియన్లతో పరిచయం ఏర్పడింది. అనేక మతాల పవిత్ర గ్రంథాలను చదివాడు. ఈ కాలములోనే అతని చదువూ, వ్యక్తిత్వమూ, ఆలోచనా సరళీ రూపు దిద్దుకొన్నాయి. 1891లో అతను పట్టభద్రుడై భారతదేశానికి తిరిగివచ్చాడు. బొంబాయి లోను, రాజ్‌కోట్ లోను అతను చేపట్టిన న్యాయవాద వృత్తి అంతగా రాణించలేదు. 1893లో దక్షిణాఫ్రికా లోని నాటల్‌లో ఒక న్యాయవాద (లా) కంపెనీలో సంవత్సరము కాంట్రాక్టు లభించింది.
+
+దక్షిణ ఆఫ్రికా ప్రవాసము
+ఒక సంవత్సరము పనిమీద వెళ్ళిన గాంధీ, దక్షిణాఫ్రికాలో 21 సంవత్సరాలు (1893 నుండి 1914 వరకు) గడిపాడు. కేవలం తెల్లవాడు కానందువల్ల రైలు బండి మొదటి తరగతి లోంచి నెట్టివేయడం, హోటళ్ళలోకి రానివ్వకపోవడం వంటి జాతి వివక్షతలు అతనికి సమాజంలోని అన్యాయాలను కళ్ళకు కట్టినట్లు చూపాయి. వాటిని ఎదుర్కోవలసిన బాధ్యతను గ్రహించి, ఎదుర్కొని పోరాడే పటిమను అతను నిదానంగా పెంచుకొన్నాడు. గాంధీ నాయకత్వ పటిమ వృద్ధి చెందడానికీ, అతని ఆలోచనా సరళి పరిపక్వము కావడానికీ, రాజకీయ విధివిధానాలు రూపు దిద్దుకోవడానికీ ఇది చాలా ముఖ్యమైన సమయము. ఒక విధముగా భారతదేశంలో నాయకత్వానికి ఇక్కడే బీజాలు మొలకెత్తాయి. భారతీయుల అభిప్రాయాలను కూడగట్టటమూ, అన్యాయాల పట్ల వారిని జాగరూకులను చేయడమూ అతను చేసిన మొదటి పని. 1894లో భారతీయుల ఓటు హక్కులను కాలరాచే ఒక బిల్లును అతను తీవ్రంగా వ్యతిరేకించాడు. బిల్లు ఆగలేదుగానీ, అతను బాగా జనాదరణ సంపాదించాడు.
+
+ఇండియన్ ఒపీనియన్ అనే పత్రికను అతను ప్రచురించాడు. సత్యాగ్రహం అనే పోరాట విధానాన్ని ఈ కాలంలోనే అతను అమలు చేశాడు. ఇది అతనికి కేవలం పని సాధించుకొనే ఆయుధం కాదు. నిజాయితీ, అహింస, సౌభ్రాతృత్వము అనే సుగుణాలతో కూడిన జీవితం గడపడంలో ఇది ఒక పరిపూర్ణ భాగము. గనులలోని భారతీయ కార్మికులకు జరుగుతున్న అన్యాయాలను ప్రతిఘటించడానికి అతను మొదలుపెట్టిన సత్యాగ్రహము 7 సంవత్సరాలు సాగింది. 1913లో వేలాది కార్మికులు చెరసాలలకు వెళ్ళారు. కష్టనష్టాలకు తట్టుకొని 
+
+##### TOPIC t0056 #####
+
+=== English excerpt (title: Bengaluru) ===
+Bengaluru, also known as Bangalore (its official name until 1 November 2014), is the capital and largest city of the southern Indian state of Karnataka. As per the 2011 census, the city had a population of 8.4 million, making it the third most populous city in India and the most populous in South India. The Bengaluru metropolitan area had a population of around 8.5 million, making it the fifth most populous urban agglomeration in the country. It is located towards the southern end of the Deccan Plateau, at an altitude of 900 m (3,000 ft) above sea level. The city is known as India's "Garden City", due to its parks and greenery.
+Archaeological artefacts indicate that the human settlement in the region happened as early as 4000 BCE. The first mention of the name "Bengaluru" is from an old Kannada stone inscription from 890 CE found at the Nageshwara Temple in Begur. The region was ruled by the Western Ganga dynasty since 350 CE, and became part of the Chola Empire in the early eleventh century CE. In the late Middle Ages, it formed a part of the Hoysala kingdom and then the Vijayanagara Empire. In 1537 CE, Kempe Gowda I, a feudal ruler under the Vijayanagara Empire, established a mud fort which is considered the foundation of the modern city of Bengaluru with the earlier established areas (petes) still in existence. After the fall of the Vijayanagara Empire, Kempe Gowda declared independence, and the city was expanded by his successors. In 1638 CE, an Adil Shahi army defeated Kempe Gowda III, and the city became a jagir (feudal estate) of Shahaji. The Mughals later captured the city and sold it to Chikka Devaraja Wodeyar, the Maharaja of the Kingdom of Mysore. After the death of Krishnaraja Wodeyar II in 1759 CE, Hyder Ali seized control of the kingdom and with it, the administration of Bengaluru, which passed subsequently to his son, Tipu Sultan.
+The city was captured by the British East India Company during the Anglo-Mysore Wars, and became part of the princely state of Mysore. The administrative control of the city was returned to Krishnaraja Wodeyar III, then Maharaja of Mysore, and the old city re-developed under the dominion of the Mysore kingdom. In 1809 CE, the British formed a military garrison in the city and established the cantonment outside the old city. In the late 19th century CE, the city was composed of two distinct urban settlements, the old Pete and the new Cantonment. Following India's independence in 1947, Bengaluru became the capital of Mysore State, and remained the capital when the state was enlarged and unified in 1956 and subsequently renamed as Karnataka in 1973. The two urban settlements which had developed as independent entities, merged under a single urban administration in 1949.
+Bengaluru is one of the fastest-growing metropolises in India. As of 2024, the metropolitan area had an estimated GDP of $590.4 billion, and is one of the most productive metro areas of India. The city is a major centre for information techno
+
+=== Hindi excerpt (title: बेंगलुरु) ===
+बेंगलुरु (कन्नड़: ಬೆಂಗಳೂರು, अंग्रेज़ी: Bengaluru), जिसका पूर्व नाम बंगलूर या बंगलौर भी अनाधिकारिक रूप से प्रचलित हैं, भारत के कर्नाटक राज्य की राजधानी है और भारत का तीसरा सबसे बड़ा नगर और पाँचवा सबसे बड़ा महानगरीय क्षेत्र है। बेंगलूरु नगर की जनसंख्या 84 लाख है और इसके महानगरीय क्षेत्र की जनसंख्या 89 लाख है। दक्षिण भारत में दक्कन के पठार पर 900 मीटर की औसत ऊँचाई पर स्थित यह नगर अपने साल भर के सुहाने मौसम के लिए जाना जाता है, और लोकसंस्कृति में "भारत का उद्यान नगर" का उपनाम रखता है। भारत के महानगरों में इसकी ऊँचाई सर्वाधिक है। देश की अग्रणी सूचना प्रौद्योगिकी (IT) निर्यातक के रूप में अपनी भूमिका के कारण बेंगलुरु को व्यापक रूप से भारत की सिलिकॉन वैली या भारत की आईटी राजधानी के रूप में माना जाता है।
+
+नाम परिवर्तन
+वर्ष 2006 में बेंगलुरु के स्थानीय निकाय बृहत बेंगलुरु महानगर पालिके (बी॰ बी॰ एम॰ पी॰) ने एक प्रस्ताव के माध्यम से शहर के नाम की अंग्रेज़ी भाषा की वर्तनी को बैंगलोर (Bangalore) से बेंगलुरु (Bengaluru) में परिवर्तित करने का निवेदन राज्य सरकार को भेजा। राज्य और केंद्रीय सरकार की स्वीकृति मिलने के बाद यह बदलाव 1 नवंबर 2014  से प्रभावी हो गया है।
+
+शासन
+ऐसा माना जाता है कि 1004 ई॰ तक यह गंग वंश का भाग था। फिर इस पर 1015 ई॰ से 1116 ई॰ तक चोल शासकों ने राज्य किया। इसके बाद होयसल राजवंश का अधिकार रहा। 1357 ई॰ में यह विजयनगर में जुड़ गया। फिर शाहजी भोसले ने इस पर राज्य किया। सन् 1698 में मुगल शासक औरंगज़ेब ने इसे चिक्काराजा वोडयार को दे दिया। 1759 ई॰ में हैदर अली ने इस पर अधिकार किया। टीपू सुल्तान ने इस पर 1799 ई॰ तक राज्य किया। इसके बाद इसकी बागडोर अंग्रेजों के हाथ में चली गयी। और अब यह स्वतंत्र भारत के एक राज्य की राजधानी है।
+
+इतिहास
+ब्रिटिश राज के आगमन के पश्चात बेंगलुरु को औपनिवेशिक नाम "बैंगलोर" मिला। बेगुर के पास मिले एक शिलालेख से ऐसा प्रतीत होता है कि यह जिला 1004 ई॰ तक, गंग राजवंश का एक भाग था। इसे बेंगा-वलोरू के नाम से जाना जाता था, जिसका अर्थ प्राचीन कन्नड़ में "रखवालों का नगर" होता है। सन् 1015 से 1116 तक तमिल नाडु के चोल शासकों ने यहाँ राज किया जिसके बाद इसकी सत्ता होयसल राजवंश के हाथ चली गई।
+ऐसा माना जाता है कि आधुनिक बेंगलुरु की स्थापना सन् 1537 में विजयनगर साम्राज्य के दौरान हुई थी। नादप्रभु केम्पेगौड़ा को बेंगलुरु का निर्माता माना जाता है। विजयनगर के शासक अच्युतराय के आज्ञा से मुखिया केम्पेगौड़ा जी ने बेंगलूर में किला का निर्माण कराया था, केम्पेगौड़ा ने अपनी राजधानी येलाहंका से बेंगलुरु कर ली, यही इस नगर का नीव साबित हुआ।
+विजयनगर साम्राज्य के पतन के बाद बेंगलुरु के सत्ता की बागडोर कई बार बदली। मराठा सेनापति शाहजी भोसले के अघिकार में कुछ समय तक रहने के बाद इस पर मुग़लों ने राज किया। बाद में जब सन् 1689 में मुगल शासक औरंगज़ेब ने इसे चिक्काराजा वोडयार को दे दिया तो यह नगर मैसूर साम्राज्य का हिस्सा हो गया। कृष्णराजा वोडयार के देहान्त के बाद मैसूर के सेनापति हैदर अली ने इस पर सन् 1759 में अधिकार कर लिया। इसके बाद हैदर-अली के पुत्र टीपू सुल्तान, जिसे लोग शेर-ए-मैसूर के नाम से जानते हैं, ने यहाँ 1799 तक राज किया जिसके बाद यह अंग्रेजों के अघिकार में चला गया। यह राज्य सन् 1799 में चौथे मैसूर युद्ध में टीपू की मौत के बाद ही अंग्रेजों के हाथ लग सका। मैसूर का शासकीय नियंत्रण महाराजा के ही हाथ में छोड़ दिया गया, केवल छावनी क्षेत्र (Cantonment) अंग
+
+=== Telugu excerpt (title: బెంగళూరు) ===
+బెంగళూరు (బెంగళూరు) (కన్నడ: ಬೆಂಗಳೂರು), భారతదేశం లోని మహా నగరాలలో ఒకటి. ఇది కర్ణాటక రాష్ట్రానికి రాజధాని. బెంగళూరును "హరిత నగరం" (ఆంగ్లములో "గ్రీన్ సిటీ") అని కూడా అంటారు. ఇక్కడ వృక్షాలు అధికంగా ఉండటం వలన దానికాపేరు వచ్చింది. ప్రస్తుతము వివిధ అభివృద్ధి కార్యక్రమాల వలన పెద్ద సంఖ్యలో వృక్షాలు తొలగించటం జరుగుతుంది. తద్వారా ఈ నగరంలో కాలక్రమేణ వాతావరణంలో వేడి బాగా పెరిగిపోతోంది. ఇక్కడ అధికంగా సరస్సులుండటం వలన దీనిని "సరస్సుల నగరం" అని కూడా అంటారు. బెంగళూరు భారతదేశంలో సాఫ్ట్‌వేర్‌ కార్యకలాపాలకు కేంద్రం. అందుకే దీనిని "సిలికాన్ వ్యాలీ ఆఫ్ ఇండియా" అంటారు. ఇది మెట్రోపాలిటన్ ప్రాంతం.
+1537 వరకు పలు దక్షిణ భారత రాజ వంశీకులు బెంగళూరుని పాలించారు. విజయనగర సామ్రాజ్యంనకు చెందిన కేంపె గౌడ అను పాలేగాడు మొట్ట మొదటి సారిగా ఇక్కడ మట్టితో ఒక కోటని నిర్మించాడు. ఇతడు ఒక్కలిగ జాతికి చెందిన వ్యక్తి. అదే ఇప్పటి ఆధునిక నగరానికి పునాది. కాలక్రమేణా మరాఠీలు, మొఘల్ ల చేతుల నుండి మైసూరు రాజ్యం క్రిందకు వచ్చింది. బ్రిటీషు వారి కంటోన్మెంటుగా మైసూరు రాజ్యంలో ఒక ముఖ్య పట్టణంగా బెంగళూరు కొనసాగింది. 1947లో భారతదేశానికి స్వాతంత్ర్యం సిధ్ధించిన తర్వాత మైసూరు రాజ్యానికి కేంద్రంగా నిర్ధారింపబడి, 1956లో కొత్తగా ఏర్పడ్డ కర్ణాటక రాష్ట్రానికి రాజధానిగా విలసిల్లినది. 83 బిలియను డాలర్ల జీడీపీతో భారతదేశానికి స్థూల దేశీయోత్పత్తి సంపాదించే మొదటి 15 నగరాలలో 4వ స్థానాన్ని కైవసం చేసుకొంది.
+కళాశాలలు, పరిశోధనా సంస్థలు, భారీ పరిశ్రమలు, సాంకేతిక సంస్థలు, విమానయాన సంస్థలు, టెలికమ్యూనికేషన్స్, రక్షణా దళాలకు బెంగళూరు కేంద్రం.
+
+పుట్టుక
+కన్నడలో దీని అసలు పేరు బెంగళూరు. ఇటీవలే కర్ణాటక ప్రభుత్వం ఇక నుంచి అన్ని ప్రభుత్వ కార్యకలాపాలకు ఈ పేరునే వాడాలని నిర్ణయించింది. ఒక యుధ్ధ వీరుని జ్ఞాపకార్థం పశ్చిమ గంగ వంశీయులు 9 వ శతాబ్దంలో వీరగల్లు అనే ఒక శిలాఫలకం (ವೀರಗಲ್ಲು) చెక్కించిన దాఖలాలు ఉన్నాయి. 890 వ సంవత్సరంలో బేగూరు కోసం యుధ్ధం జరిగిందని దాని పై రాసి ఉంది.
+
+చరిత్ర
+పశ్చిమ గంగ వంశీకులు కొన్ని శతాబ్దాల పాటు పరిపాలించిన తరువాత సా.శ. 1024 సంవత్సరంలో చోళ రాజులు చేజిక్కించుకున్నారు. తరువాత 1070లో అధికారం చాళుక్య చోళుల చేతుల్లోకి మారింది. 1116లో హోయసలులు చోళ రాజులను ఓడించి ఈ నగరాన్ని తమ హస్తగతం చేసుకున్నారు.
+
+భౌగోళిక పరిస్థితులు , వాతావరణం
+బెంగళూరు కర్ణాటకలో ఆగ్నేయ దిశగా, మైసూరు పీఠభూమి మధ్య భాగంలో ఉంటుంది.
+16వ శతాబ్దంలో కెంపే గౌడ నగరంలో మంచినీటి అవసరాల కోసం అనేక సరస్సులు తవ్వించాడు. ప్రస్తుతం నగరంలో 80% నీటి అవసరాలు కావేరి జలాల వల్లనే తీరుతున్నాయి. మిగతా 20% తిప్పగొండనహళ్ళి, అర్కావతి నదిపై నిర్మించబడ్డ హేసరగట్ట రిజర్వాయర్ వల్ల తీరుతున్నాయి. బెళ్లందూరు చెరువు కూడా ఒక ముఖ్య నీటి వనరు.
+
+ఆదాయ వనరులు
+భారతదేశపు సిలికాన్ వ్యాలీగా పిలువబడే బెంగళూరు ప్రధానంగా అనేక సాఫ్ట్వేర్ సంస్థలకు నిలయం. దాదాపు ప్రపంచంలో ప్రసిద్ధి గాంచిన సాఫ్ట్వేర్ సంస్థలన్నీ ఈ నగరంలో తమ కార్యాలయాలను ఏర్పాటు చేసి ఉన్నాయి. అంతేకాక భారతదేశంలోకెల్లా అత్యంత వేగంగా అభివృద్ధి చెందుతున్న మహానగరం.
+
+రవాణా సౌకర్యాలు
+రోడ్డు
+బెంగళూరు జాతీయ రహదారి 7 పై ఉంది. కర్ణాటక రోడ్డు రవాణా సంస్థ 6,918 బస్సులను 6,352 రూట్లలో నడుపుతూ రాష్ట్రంలోని ఇతర ప్రదేశాలకు, ఇతర రాష్ట్రాలకు నడుపుతుంది. మెజెస్టిక్ బస్సు స్టాండ్ అని పిలువబడే కెంపెగౌడ బస్సు స్టేషను నుండి చాలావరకు బస్సులు నడుస్తాయి. ప్రధానంగా తమిళనాడు, ఆంధ్రప్రదేశ్ లకు నడిపే బస్సులు శాంతినగర్ బస్సు స్టేషను, మైసూరు రోడ్ లోని శాటిలైట్ బస్సు

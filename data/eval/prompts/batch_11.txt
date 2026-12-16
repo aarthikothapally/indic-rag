@@ -1,0 +1,159 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0066 #####
+
+=== English excerpt (title: Photosynthesis) ===
+Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy—typically from sunlight—into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds (complex compounds containing carbon), typically carbohydrates like sugars (mainly glucose, fructose and sucrose), starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration. Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.
+Some organisms also perform anoxygenic photosynthesis, which does not produce oxygen. Some bacteria (e.g. purple bacteria) use bacteriochlorophyll to split hydrogen sulfide as a reductant instead of water, releasing sulfur instead of oxygen, which was a dominant form of photosynthesis in the euxinic Canfield oceans during the Boring Billion. Archaea such as Halobacterium also perform a type of non-carbon-fixing anoxygenic photosynthesis, where the simpler photopigment retinal and its microbial rhodopsin derivatives are used to absorb green light and produce a proton (hydron) gradient across the cell membrane, and the subsequent ion movement powers transmembrane proton pumps to directly synthesize adenosine triphosphate (ATP), the "energy currency" of cells. Such archaeal photosynthesis might have been the earliest form of photosynthesis that evolved on Earth, as far back as the Paleoarchean, preceding that of cyanobacteria (see Purple Earth hypothesis).
+While the details may differ between species, the process always begins when light energy is absorbed by the reaction centers, proteins that contain photosynthetic pigments or chromophores. In plants, these pigments are chlorophylls (a porphyrin derivative that absorbs the red and blue spectra of light, thus reflecting green) held inside chloroplasts, abundant in leaf cells. In cyanobacteria, they are embedded in the plasma membrane. In these light-dependent reactions, some energy is used to strip electrons from suitable substances, such as water, producing oxygen gas. The hydrogen freed by the splitting of water is used in the creation of two important molecules that participate in energetic processes: reduced nicotinamide adenine dinucleotide phosphate (NADPH) and ATP.
+In plants, algae, and cyanobacteria, sugars are synthesized by a subsequent sequence of light-independent reactions called the Calvin cycle. In this process, atmospheric carbon dioxide is incorporated into already existing organic compounds, such as ribulose bisphosphate
+
+=== Hindi excerpt (title: प्रकाश-संश्लेषण) ===
+सजीव कोशिकाओं के द्वारा प्रकाशीय उर्जा को रासायनिक ऊर्जा में परिवर्तित करने की क्रिया, द्वारा सूर्य के प्रकाश की उपस्थिति में वायु से कार्बनडाइऑक्साइड तथा भूमि से जल लेकर जटिल कार्बनिक खाद्य पदार्थों जैसे कार्बोहाइड्रेट्स का निर्माण करते हैं तथा आक्सीजन गैस (O2) को जल से बाहर निकालते और वायुमंडल में मुक्त कर देते हैं।
+
+रासायनिक समीकरण
+6 CO2 +12H2O + प्रकाश + क्लोरोफिल → C6H12O6 + 6 O2 + 6 H2O + क्लोरोफिल
+कार्बन डाईआक्साइड + पानी + प्रकाश
+भाग नहीं लेता है बल्कि इस अभिक्रिया के लिये प्रकाश की उपस्थिति आवश्यक है। इस रासायनिक क्रिया में कार्बनडाइऑक्साइड के ६ अणुओं और जल के १२ अणुओं के बीच रासायनिक क्रिया होती है जिसके फलस्वरूप ग्लूकोज के एक अणु, जल के ६ अणु तथा ऑक्सीजन के ६ अणु उत्पन्न होते हैं। इस क्रिया में मुख्य उत्पाद ग्लूकोज होता है तथा ऑक्सीजन और जल उप पदार्थ के रूप में मुक्त होते हैं। इस प्रतिक्रिया में उत्पन्न जल कोशिका द्वारा अवशोषित हो जाता है और पुनः जैव-रासायनिक प्रतिक्रियाओं में लग जाता है। मुक्त ऑक्सीजन वातावरण में चली जाती है। इस मुक्त ऑक्सीजन का स्रोत जल के अणु है कार्बनडाइऑक्साइड के अणु नहीं। अभिक्रिया में सूर्य की विकिरण ऊर्जा का रूपान्तरण रासायनिक ऊर्जा में होता है। जो ग्लूकोज के अणुओं में संचित हो जाती है। प्रकाश-संश्लेषण में पौधों द्वारा प्रति वर्ष लगभग १00 टेरावाट की सौर्य ऊर्जा को रासायनिक ऊर्जा के रूप में भोज्य पदार्थ के अणुओं में बाँध दिया जाता है। इस ऊर्जा का परिमाण पूरी मानव सभ्यता के वार्षिक ऊर्जा खर्च से भी ७ गुणा अधिक है। यह ऊर्जा यहाँ स्थितिज ऊर्जा के रूप में संचित रहती है। अतः प्रकाश-संश्लेषण की क्रिया को ऊर्जा बंधन की क्रिया भी कहते हैं। इस प्रकार प्रकाश-संश्लेषण करने वाले सजीव लगभग १0,00,00,00,000 टन कार्बन को प्रति वर्ष जैव-पदार्थों में बदल देते हैं।
+
+ऐतिहासिक पृष्ठभूमि
+बहुत प्राचीन काल से यह ज्ञात है कि पौधे अपना पोषण जड़ों द्वारा प्राप्त करते हैं। १७७२ में स्टीफन हेलेस ने बताया कि पौधों की पत्तियाँ वायु से भोजन ग्रहण करती हैं तथा इस क्रिया में प्रकाश की कुछ महत्वपूर्ण क्रिया है। प्रीस्टले ने १७७२ में पहले बताया कि इस क्रिया के दौरान उत्पन्न वायु में मोमबत्ती जलाई जाये तो यह जलती रहती है। मोमबत्ती जलने के पश्चात् उत्पन्न वायु में यदि अब एक जीवित चूहा रखा जाये तो वह मर जाता है। उसने १७७५ में पुनः बताया कि पौधों द्वारा दिन के समय में निकली गैस आक्सीजन होती है। इसके पश्चात इंजन हाउस ने १७७९ में बताया कि हरे पौधे सूर्य के प्रकाश में co2 ग्रहण करते हैं तथा आक्सीजन निकालते हैं। डी. सासूर ने १८०४ में बताया पौधे दिन और रात श्वसन मे तो ऑक्सीजन ही लेते है पर प्रकाश संश्लेषण के दौरान ऑक्सीजन मुक्त करते है। अत: ऑक्सीजन पूरे दिन काम मे आती है पर कार्बन डाइ-ऑक्साइड से ऑक्सीजन केवल प्रकाश संश्लेषण मे ही बनती है। सास ने १८८७ में बताया कि हरे पौधों के co2 ग्रहण करने तथा o2 निकालने से पौधों में स्टार्च का निर्माण होता है।
+
+महत्व
+हरे पौधों में होने वाली प्रकाश संश्लेषण की क्रिया पौधों एवं अन्य जीवित प्राणियों के लिये एक बहुत ही महत्वपूर्ण क्रिया है। इस क्रिया में पौधे सूर्य के प्रकाशीय उर्जा को रासायनिक उर्जा में परिवर्तित कर देते हैं तथा CO2 पानी जैसे साधारण पदार्थों से जटिल कार्बन यौगिक कार्बोहाइड्रेट्स बन जाते हैं। इन कार्बोहाइड्रेट्स द्वारा ही मनुष्य एवं जीवित प्राणियों को भोजन प्राप्त होता है। इस प्रकार पौधे प्रकाश संश्लेषण की क
+
+=== Telugu excerpt (title: కిరణజన్య సంయోగ క్రియ) ===
+కిరణజన్య సంయోగ క్రియ అనగా మొక్కలు సూర్యకాంతి సమక్షంలో వాతావరణం లోని కార్బన్ డయాక్సైడ్ ని వినియోగించుకొని పిండిపదార్థాలనును తయారుచేసే జీవ రసాయనిక చర్య. ఈ జీవరసాయన ప్రక్రియలో మొక్కలు కాంతిశక్తిని వినియోగించుకొని కార్బన్ డయాక్సైడ్, నీరులను ఆక్సిజన్, పిండి పదార్ధాలుగా మారుస్తాయి. మొక్కల పత్రముల కణములలో గల  హరితరేణువు (క్లోరోప్లాస్టు) అనే కణాంగం
+లో జరుగును. హరితరేణువులో ఉండే పత్రహరితం అనే వర్ణద్రవ్యం కాంతిని గ్రహించడానికి ఉపయోగపడుతుంది. చర్యావిధానము క్రింది విధంగా ఉంటుంది.
+CO2 + 2 H2O + photons → (CH2O) n + H2O + O2
+కార్బన్ డై ఆక్సైడ్ + నీరు + కాంతిశక్తి → పిండిపధార్దాలు + నీరు + ఆక్సిజన్
+ఈ ప్రక్రియ భూమిమీద జరిగే జీవరసాయనచర్యలలో అతిముఖ్యమైనది. మొక్కల మీద ఆధారపడి జీవించే పరపోషకాలు అయిన జంతుజాతికి చెందిన జీవులన్నింటికీ ఈ ప్రక్రియ జీవనాధారం. అంతే కాకుండా వాతావరణంలో కార్బన్ డై ఆక్సైడ్, ఆక్సిజన్ ల సమతాస్థితిని కాపాడే కీలక ప్రాధాన్యత గల చర్య. మొక్కలు తమ ఆహారాన్ని తామే తయారుచేసుకోవడం వలన మొక్కలను స్వయంపోషకాలు [ఫోటోఆటోట్రోప్స్] అని అంటారు. మొక్కలు, శైవలాలు (ఆల్గీ), సయనో బాక్టీరియాలు కాంతిశక్తిని వినియోగించుకొని కార్బన్ డై ఆక్సైడ్ ని పిండిపధార్దంగా మార్చును. కొన్ని బాక్టీరియాలు కార్బన్ డై ఆక్సైడ్ కు బదులుగా పిండిపధార్దాలు, ఫాటీఎసిడ్స్. ఆల్కాహాల్ను వినియొగించుకొని కాంతి సమక్షంలో కిరణజన్యసంయోగక్రియ ద్వారా ఆహారాన్ని తయారుచేసుకొటాయి. కనుక వీటిని ఫోటో హెటిరోట్రోప్స్ అంటారు. కిరణజన్యసంయోగక్రియ వాతావరణంలో కార్బన్ డై ఆక్సైడ్, ఆక్సిజన్ ల సమతాస్థితిని కాపాడి అన్ని జీవరాశుల మనుగడకు సహాయపడే కీలక ప్రాధాన్యత గల చర్య. అన్ని జీవరాశులు ప్రత్యక్షంగానో, పరోక్షంగానో కిరణజన్యసంయోగక్రియ పై ఆధారపడతాయి. కిరణజన్యసంయోగక్రియ ద్వారా సంవత్సరానికి సుమారు 100టెరావాట్స్ కాంతిశక్తి వినియోగించబడును. ఇది మానవాళి వినియోగించే విద్యుత్ కన్నా ఎడు రెట్లు అధికము. కిరణజన్యసంయోగక్రియ జరిపే జీవులన్నీ సంవత్సరానికి 10, 000, 000, 000 టన్నుల కార్బన్ ను వినియోగించుకొటాయి.
+కిరణజన్యసంయోగక్రియలో కాంతి చర్య, నిష్కాంతి చర్య అను రెండు దశలు ఉంటాయి. మొధటిదశలో కాంతిశక్తి గ్రహించబడి రసాయనశక్తి ఎ.టి.పి., ఎన్.ఎ.డీ.పి.హెచ్.గా మార్చబడును. వీటిని ఉపయోగించుకొని రెండోదశలో కార్బన్ డై ఆక్సైడ్ ను పిండిపధార్ధాలుగా మార్చును. కిరణజన్యసంయోగక్రియ అన్ని జీవజాతులలో పూర్తిగా ఒకే విధంగా ఉండదు.
+కిరణజన్యసంయోగక్రియ ద్వారా మొక్కలు కార్బోహైడ్రేట్స్ ను ఎలా తయారుచేసుకుంటాయో తెలుసుకుందాం.
+
+ఆకులలో పిండిపదార్థం
+కుండీలో పెరుగుతున్న ఏదైనా మొక్కనుండి ఒక ఆకును తీసుకోండి. (మొక్కను ఎంపిక చేసేటప్పుడు మెత్తగా పలుచని ఆకులు కలిగిన మొక్కను ఎంపిక చేసుకుంటే మంచిది).
+పరీక్షనాళికలో మిథైలేటెడ్ స్పిరిట్ ను తీసుకొని అందులో ఆకును ఉంచండి. పరీక్షనాళికను నీరు కలిగిన భీకరులో ఉంచి వేడి చేయండి. వేడి చేసినపుడు ఆకులోని పత్రహరితం (Chlorophyll) తొలగించబడుతుంది. అందువల్ల ఆకు పాలిపోయినట్లుగా లేత తెలుపు రంగులోకి మారుతుంది. పత్రాన్ని పరిశీలించండి.
+ఆకును వాచ్గ్లాస్ లేదా పెట్రేడిష్ లో మడతలు పడకుండా వెడల్పుగా పరచండి. దానిపైన కొన్ని చుక్కలు అయోడిన్ లేదా బెటాడిన్ ద్రావణాన్ని చుక్కలు చుక్కలుగా వేయండి.
+పత్రాన్ని పరిశీలించండి. మీరు ఏమి మార్పులను గమనించారు? ఏర్పడిన నీలి నలుపు రంగు పిండిపదార్థపు ఉనికిని తెలియజేస్తుంది. కిరణజన్యసంయోగక్రియ ద్వారా కాంతిశక్తి రసాయనిక శక్తిగా మార్చబడుతుం
+
+కిరణజన్యసంయోగక్రియకు కావలసిన ఆవశ్యక పదార్థాలు
+కిరణజన్యసంయోగక్రియ ద్వారా కార్బోహైడ్రేట్లు ఏర్పడడానికి కావలస
+
+##### TOPIC t0037 #####
+
+=== English excerpt (title: Makar Sankranti) ===
+Makar(a) Sankrānti (Sanskrit: मकरसङ्क्रान्ति, romanized: Makarasaṅkrānti; transl. Capricorn Festival) also referred to as Uttarāyana, Makara, or simply Sankrānti, is a Hindu observance and a mid-winter harvest festival in India and Nepal. Hindus worship Surya, the Sun god, in Makara Sankranti. It is typically celebrated on 14 January annually (15 January in a leap year). This occasion marks the transition of the sun from the zodiac of Sagittarius (dhanu) to Capricorn (makara). As this transition coincides with the sun's movement from south to north, the festival is dedicated to the solar deity, Surya, and is observed to mark a new beginning. Across India, the occasion is celebrated with numerous multi-day festivals.
+The festivities associated with Makar Sankranti are known by various names including Sankranthi or Peddha Panduga in Andhra Pradesh and Telangana, Khichari in Bhojpuri region, Magh Bihu in Assam, Maghi Saaji in Himachal Pradesh, Makaravilakku in Kerala, Makara sankranti in Karnataka, Maghi Sangrand in Punjab, Pongal in Tamil Nadu, Maghi Sangrand or Uttarain (Uttarayana) in Jammu, Sakrat in Haryana, Sakraat in Rajasthan, Sukarat in central India, Uttarayana in Gujarat and Uttar Pradesh, Ghughuti in Uttarakhand, Dahi Chura in Bihar, Makar Sankranti in Odisha, Jharkhand, Maharashtra, Goa, West Bengal (also called Poush Sankranti or Mokor Sonkranti), Uttar Pradesh (also called Khichidi Sankranti), Uttarakhand (also called Uttarayani) or as simply, Maghe Sankranti (Nepal), Songkran (Thailand), Thingyan (Myanmar), Mohan Songkran (Cambodia), Til Sakraat in Mithila, and Shishur Senkrath (Kashmir). On Makar Sankranti, Surya (Hindu solar deity) is worshipped along with Vishnu and goddess Lakshmi throughout India.
+Makar Sankranti is observed with social festivities such as colourful decorations, rural children going house to house, singing and asking for treats in some areas, melas (fairs), dances, kite flying, bonfires and feasts. The Magha Mela is mentioned in the Hindu epic Mahabharata. Many observers go to sacred rivers or lakes and bathe in a ceremony of thanks to the Sun. Every twelve years, the Hindus observe Makar Sankranti with Kumbha Mela – one of the world's largest mass pilgrimage, with an estimated 60 to 100 million people attending the event. At this event, they say a prayer to the Sun and bathe at the Prayagaraj confluence of the River Ganga and River Yamuna, a tradition attributed to Adi Shankaracharya. Makar Sankranti is a time of celebration and thanks giving, and is marked by a variety of rituals and tradition.
+
+Etymology
+The term Makara Sankranti is derived from Sanskrit. Makara refers to the zodiac sign Capricorn, while sankranti denotes "transmigration" or "transition," specifically the movement of the sun from one zodiac sign (rashi) to another. Thus, Makara Sankranti literally means "the transition of the Sun into Capricorn." Within Hindu astronomical calendars, sankranti marks the beginning of a new solar cycle.
+
+Other n
+
+=== Hindi excerpt (title: मकर संक्रान्ति) ===
+मकर संक्रान्ति (मकर संक्रांति) भारत के प्रमुख पर्वों में से एक है। मकर संक्रांति (संक्रान्ति) पूरे भारत और नेपाल में भिन्न रूपों में मनाया जाता है। पौष मास में जिस दिन सूर्य मकर राशि में प्रवेश करता है उस दिन इस पर्व को मनाया जाता है। वर्तमान शताब्दी में यह त्योहार जनवरी माह के चौदहवें या पन्द्रहवें दिन ही पड़ता है, इस दिन सूर्य धनु राशि को छोड़ मकर राशि में प्रवेश करता है। तमिलनाडु में इसे पोंगल नामक उत्सव के रूप में जाना जाता हैं जबकि कर्नाटक, केरल तथा आंध्र प्रदेश में इसे केवल संक्रांति ही कहते हैं। बिहार के कुछ जिलों में यह पर्व 'तिला संक्रांत' नाम से भी प्रसिद्ध है। मकर संक्रान्ति पर्व को कहीं-कहीं उत्तरायण भी कहते हैं। 14 जनवरी के बाद से सूर्य उत्तर दिशा की ओर अग्रसर (जाता हुआ) होता है। इसी कारण इस पर्व को 'उतरायण' (सूर्य उत्तर की ओर) भी कहते है। वैज्ञानिक तौर पर इसका मुख्य कारण पृथ्वी का निरंतर 6 महीनों के समय अवधि के उपरांत उत्तर से दक्षिण की ओर वलन कर लेना होता है। और यह एक प्राकृतिक प्रक्रिया है।
+
+मकर संक्रांति (संक्रान्ति) के विविध रूप
+यह भारतवर्ष तथा नेपाल के सभी प्रांतों (प्रान्तों) में अलग-अलग नाम व भांति-भांति के रीति-रिवाजों द्वारा भक्ति एवं उत्साह के साथ धूमधाम से मनाया जाता है।
+
+विभिन्न नाम भारत में
+मकर संक्रांति (संक्रान्ति) : छत्तीसगढ़, गोआ, ओड़ीसा, हरियाणा, बिहार, झारखण्ड, आंध्र प्रदेश, तेलंगाना, कर्नाटक, केरल, मध्य प्रदेश, महाराष्ट्र, मणिपुर, राजस्थान, सिक्किम, उत्तर प्रदेश, उत्तराखण्ड, पश्चिम बंगाल, गुजरात और जम्मू
+ताइ पोंगल, उझवर तिरुनल : तमिलनाडु
+उत्तरायण
+
+ : गुजरात, उत्तराखण्ड
+उत्तरैन, माघी संगरांद  :  जम्मू
+शिशुर सेंक्रात : कश्मीर घाटी
+माघी : हरियाणा, हिमाचल प्रदेश, पंजाब
+भोगाली बिहु : असम
+खिचड़ी : उत्तर प्रदेश और पश्चिमी बिहार
+पौष संक्रान्ति : पश्चिम बंगाल
+मकर संक्रमण : कर्नाटक
+उत्तर प्रदेश  ,& खिचड़ी
+
+विभिन्न नाम भारत के बाहर
+बांग्लादेश : Shakrain/ पौष संक्रान्ति
+नेपाल : माघे संक्रान्ति या 'माघी संक्रान्ति' 'खिचड़ी संक्रान्ति'
+थाईलैण्ड : สงกรานต์ सोंगकरन
+लाओस : पि मा लाओ
+म्यांमार : थिंयान
+कम्बोडिया : मोहा संगक्रान
+श्री लंका : पोंगल, उझवर तिरुनल
+
+नेपाल में मकर-संक्रान्ति
+नेपाल के सभी प्रांतों (प्रान्तों) में अलग-अलग नाम व भांति-भांति के रीति-रिवाजों द्वारा भक्ति एवं उत्साह के साथ धूमधाम से मनाया जाता है। 
+मकर संक्रांति (संक्रान्ति) के दिन किसान अपनी अच्छी फसल के लिये भगवान को धन्यवाद देकर अपनी अनुकम्पा को सदैव लोगों पर बनाये रखने का आशीर्वाद माँगते हैं। इसलिए मकर संक्रांति (संक्रान्ति) के त्यौहार को फसलों एवं किसानों के त्यौहार के नाम से भी जाना जाता है।
+नेपाल में मकर संक्रांति (संक्रान्ति) को माघे-संक्रांति (माघे-संक्रान्ति), सूर्योत्तरायण और थारू समुदाय में 'माघी' कहा जाता है। इस दिन नेपाल सरकार सार्वजनिक छुट्टी देती है। थारू समुदाय का यह सबसे प्रमुख त्यैाहार है। नेपाल के बाकी समुदाय भी तीर्थस्थल में स्नान करके दान-धर्मादि करते हैं और तिल, घी, शर्करा और कन्दमूल खाकर धूमधाम से मनाते हैं। वे नदियों के संगम पर लाखों की संख्या में नहाने के लिये जाते हैं। तीर्थस्थलों में रूरूधाम (देवघाट) व त्रिवेणी मेला सबसे ज्यादा प्रसिद्ध है।
+
+भारत में मकर संक्रांति (संक्रान्ति)
+संपूर्ण (सम्पूर्ण) भारत में मकर संक्रांति (संक्रान्ति) विभिन्न रूपों में मनाया जाता है। विभिन्न प्रांतों (प्रान्तों) में इस त्योहार को मनाने के जितने अधिक रूप प
+
+=== Telugu excerpt (title: మకర సంక్రాంతి) ===
+ఈ వ్యాసం సంక్రాంతి పండుగ గురించి. ఇతర వాడుకల కొరకు, సంక్రాంతి (అయోమయ నివృత్తి) చూడండి.
+
+సూర్యుడు మకర రాశిలోకి ప్రవేశించే కాలమే మకర సంక్రమణము. మకర సంక్రమణము నుండి ఉత్తరాయణ పుణ్యకాలము ప్రారంభము అవుతుంది. ఆ తరువాత కుంభ, మీన, మేష, వృషభ, మిథున రాశులలో కొనసాగినంత కాలము ఉత్తరాయణము. శారీరక పరిశ్రమకు, పూజలకు, సాధనలకు, కృషికి అనువైన, ఆవశ్యకత ఉన్న కాలము ఉత్తరాయనము.కర్కాటక రాశిలోకి సూర్యుడు ప్రవేశించిన దగ్గరినుండి మొదలై, ఆ తరువాతసింహ, కన్య, తుల, వృశ్చిక, ధనూరాశులలో కొనసాగినంత కాలము దక్షిణాయణము. మానసికమైన అర్చనకు,ధ్యానానికీ, యోగానికీ, దీక్షలకు,బ్రహ్మచర్యానికి, నియమ నిష్టలకు అనువైన, ఆవశ్యకత ఉన్న కాలము దక్షిణాయణము. పన్నెండు నెలల సంవత్సర కాలములో ఆరు నెలల దక్షిణాయణము దేవతలకు ఒక రాత్రి, ఆరు నెలల ఉత్తరాయణము దేవతలకు ఒక పగలు. కనుక దేవతలు మేలుకునే కాలము ఉత్తరాయణ పుణ్య కాలము. కనుకనే ఉత్తరాయనము వరకూ ఎదురు చూసి ఉత్తరాయణము ప్రవేశించిన తర్వాత తనువును చాలించాడు మహానుభావుడైన భీష్ముడు.
+"సంక్రాంతి" లేదా "సంక్రమణం" అంటే చేరుట అని అర్థం. జయసింహ కల్పద్రుమం అనే గ్రంథంలో "సంక్రాంతి"ని ఇలా నిర్వచించారు - తత్ర మేషాదిషు ద్వాదశ రాశి క్రమణేషు సంచరతః సూర్యస్య పూర్వస్మాద్రాశే ఉత్తరః రాశౌ సంక్రమణ ప్రవేశః సంక్రాంతిః - మేషం మొదలైన 12 రాశులలో సంచరించే సూర్యుడు ముందున్న రాశి నుండి తరువాతి రాశిలోనికి ప్రవేశించడమే సంక్రాంతి - సూర్యుని చలనంలో (రథయాత్రలో) ఘట్టాలు నాలుగు. అవి మేష, తుల, కటక, మకర సంక్రమణాలు. వీటిలో మకర సంక్రమణాన్ని "సంక్రాంతి పండుగ"గా వ్యవహరిస్తారు. మార్గశిరం పూర్తి కాగానే ఉత్తరాయణం మొదలవుతుంది.
+
+దానాదులు.
+ఉత్తరాయణ పుణ్యకాలమైన సంక్రాంతి రోజున చేయు ఏ దానమైన శ్రేష్టమైనదని చెప్పబడింది. ధాన్యం, ఫలాలు, విసనకర్ర, వస్త్రం, కాయగూరలు, దుంపలు, నువ్వులు, చెరకు మొదలయినవి దానం చేస్తారు. ఇవి కాక ఈ కాలమందు చేయు గోదానం వలన స్వర్గ వాసం కలుగునని విశ్వసిస్తారు.
+
+భోగి
+ఇది సాధారణంగా జనవరి 14న జరుపుతారు. ఈ రోజున ఉదయం తెల్లవారక ముందే, అంటే 3:30, 4:00 మధ్యలో అందరూ లేచి భోగి మంటలు వెలిగిస్తారు. దీనిని సంవత్సరంలో ఆ కాలంలో ఉండే చలి పారద్రోలటానికే కాక ఇంకో సందర్భంగా కూడా జరుపుకుంటారు. ఇంట్లో ఉండే పాత చీపుర్లూ, తట్టలూ, విరిగిపోయిన బల్లలూ వగైరాలను వదిలేసి, కొత్తవాటితో నిత్య నూతన జీవితం ఆరంబించటానికి గుర్తుగా కూడా ఈ రోజున భోగి మంటలు వెలిగిస్తారు.
+సాయంత్రం పూట చాలా ఇళ్ళలో స్త్రీలు, చిన్న పిల్లలు బొమ్మల కొలువును ఏర్పాటు చేస్తారు. దీనిలో పిల్లలు తమ దగ్గర ఉన్న వివిధ రకాల ఆటవస్తువులను ప్రదర్శనగా ఉంచి ఆనందిస్తారు. ఇంకొంత మంది భోగి పళ్ళ పేరంటం ఏర్పాటు చేస్తారు. ఇక్కడ పేరంటాళ్ళు, బంధువులు సమావేశమై, రేగిపళ్ళు, శనగలు, పూలు, చెరుకుగడలు, కొన్ని నాణాలను కొత్త బట్టలు వేసుకున్న పిల్లలపై ఆశీర్వాద సూచకంగా కుమ్మరించి దిష్టి తొలగిస్తారు. ఈ పేరంటానికి వచ్చినవారికి తాంబూలాలతో పాటు పట్టుబట్టలూ, పసుపు-కుంకుమలూ పెట్టడం ఆనవాయితీ.
+
+సంక్రాంతి
+రెండవ రోజయిన సంక్రాంతి నాట పాలు పొంగించి, దానితో మిఠాయిలు తయారు చేస్తారు. దాదాపుగా అందరి ఇళ్ళలో అరిసెలు, బొబ్బట్లు, జంతికలు,చక్కినాలు, పాలతాలుకలు, సేమియాపాయసం, పరమాన్నం, పులిహోర, గారెలు మొదలయిన వంటకాలు చేసి, కొత్తబట్టలు ధరించి ఈ పండుగను ఆస్వాదిస్తారు.ఈ రోజున పితృదేవతలకు తర్పణాలు వదులుతారు. ప్రతీ సంక్రమణానికీ పితృతర్పణాలు ఇవ్వాలి కానీ, మిగిలిన పదకొండు సంక్రమణాలకు ఇవ్వకపోయినా, ఈ మకర సంక్రమణానికి మాత్రం తప్పకుండా పితృ తర్పణాలు ఇస్తారు.
+సంక్రాంతి రోజులలో మనము చూసే ఇంకో సుందర దృశ్యం, గంగిరెద్దులను ఆడించే గం
+
+##### TOPIC t0049 #####
+
+=== English excerpt (title: Telugu language) ===
+Telugu ( ; తెలుగు, Telugu pronunciation: [ˈt̪eluɡu] ) is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language. Telugu is a classical language with a recorded history of at least 2,000 years. Spoken by about 100 million people, Telugu is the most widely spoken member of the Dravidian language family, and one of the twenty-two scheduled languages of the Republic of India. It is the fourteenth most spoken native language in the world.
+Telugu is one of the few languages that has primary official status in more than one Indian state, alongside Hindi and Bengali. It is also spoken by Telugu people resident in several states where it is not a main language, including Karnataka, Tamil Nadu, Kerala, Maharashtra, Chhattisgarh and Odisha, as well as in the union territories of Puducherry and the Andaman and Nicobar Islands. Further south, it is spoken in Sri Lanka by the Sri Lankan Telugus. It is also spoken by members of the Telugu diaspora spread across countries like the United States, Australia, Malaysia, Mauritius, UAE, Saudi Arabia, and others. Telugu is the fastest-growing language in the United States. It is also a protected language in South Africa and is offered as an optional third language in schools in KwaZulu-Natal province.
+According to philologist Mikhail S. Andronov, Telugu split from the Proto-Dravidian language around 1000 BCE, making it  the earliest major Dravidian language to break off into a distinct branch. The earliest Telugu words appear in Prakrit inscriptions dating to c. 4th century BCE, found in Bhattiprolu, Andhra Pradesh. Telugu label inscriptions and Prakrit inscriptions containing Telugu words have been dated to the era of Emperor Ashoka (257 BCE), as well as to the Satavahana and Vishnukundina periods.. Earlier Telugu label inscription "tolacuvānḍru," found near Keesaragutta Temple, dates to the Vishnukundina Period (c. 400 CE) and Historians from Telangana claim that the ‘Toluchuvandru’ inscription of Keesaragutta temple in Medchal-Malkajgiri district is about a century older than the Kalamalla inscription, which was inscribed in 575 AD. Inscriptions in the Old Telugu script were found as far away as Indonesia and Myanmar. Telugu has been used as an official language for over 1,500 years. It served as the court language for several dynasties in southern and eastern India, including the Vishnukundina, Telugu Chodas, Eastern Chalukyas, Eastern Gangas, Kakatiyas, Vijayanagara Empire, Qutb Shahis, Madurai Nayaks, and Thanjavur Nayaks. Notably, it was also adopted as an official language outside its homeland, even by non-Telugu dynasties, such as the Thanjavur Marathas in Tamil Nadu.
+Telugu has an unbroken, prolific, and diverse literary tradition of over a thousand years. Pavuluri Mallana's Sāra Sangraha Ganitamu (c. 11th century) is the first scientific treatise on mathematics in any Dravidian language. Avadhānaṃ, a literary performance that requires immense
+
+=== Hindi excerpt (title: तेलुगु भाषा) ===
+तेलुगु भाषा (तेलुगु:తెలుగు భాష) भारत के आंध्र प्रदेश और तेलंगाना राज्यों की मुख्यभाषा और राजभाषा है। ये द्रविड़ भाषा-परिवार के अन्तर्गत आती है। विश्वभर में सबसे ज़्यादा वक्ताओं वाली द्रविड़ भाषा का दर्जा तेलुगु को मिलता है और यह भारत की उन चुनिंदा भाषाओं में शामिल है जिन्हें एक से ज़्यादा राज्यों में राजभाषा का दर्जा प्राप्त है। तेलुगु कर्नाटक, तमिलनाडु, ओडिशा, महाराष्ट्र, छत्तीसगढ़, पश्चिम बंगाल, गुजरात और केरल राज्यों  एवं पुदुच्चेरी और अण्डमान और निकोबार द्वीपसमूह संघ राज्यक्षेत्रों (केंद्र शासित प्रदेश) में भाषाई अल्पसंख्यक है। तेलुगु भारत की उन ६ भाषाओं में से एक है जिन्हें शास्त्रीय भाषा के दर्जे से नामित और सम्मानित किया गया है। 
+2011 की जनगणना के अनुसार, भारत के 8.1 लाख वक्ताओं के साथ, तेलुगु भारत की चौथी सबसे अधिक बोली जाने वाली भाषा और एथनोलौग की विश्व में सर्वाधिक बोली जाने वाली भाषाओं की सूची के अनुसार तेलुगु पंद्रहवें स्थान पर है। तेलुगु भारतीय गणतंत्र की २२ अनुसूचित भाषाओं में से एक है। यह संयुक्त राज्य अमेरिका में सबसे तेजी से बढ़ने वाली भाषा भी है, जहां एक बड़ा तेलुगू भाषी समुदाय है। तेलुगु भाषा में लगभग 10,000 पूर्व-औपनिवेशिक शिलालेख मौजूद हैं।
+
+तेलुगु शब्द की व्युत्पत्ति
+आंध्र शब्द का प्रयोग ऋग्वेदीय ऐतरेय ब्राह्मण में मिलता है। तेलुगु शब्द का मूलरूप संस्कृत में "त्रिलिंग" है। इसका तात्पर्य आंध्र प्रदेश के श्रीशैल के मल्लिकार्जुन लिंग, कालेश्वर और द्राक्षाराम के शिवलिंग से है। इन तीनों सीमाओं से घिरा देश त्रिलिंगदेश और यहाँ की भाषा त्रिलिंग (तेलुगु) कहलाई।  इस शब्द का प्रयोग तेलुगु के आदि-कवि "नन्नय भट्ट" के महाभारत में मिलता है। यह शब्द त्रिनग शब्द से भी उत्पन्न हुआ माना जाता है। इसका आशय तीन बड़े बड़े पर्वतों की मध्य सीमा में व्याप्त इस प्रदेश से है। आंध्र जनता उत्तर दिशा से दक्षिण की ओर जब हटाई गई तो दक्षिणवासी होने के कारण इस प्रदेश और भाषा को "तेनुगु" नाम दिया गया। (तमिल भाषा में दक्षिण का नाम तेन है)। तेनुगु नाम होने का एक और कारण भी है। तेनुगु में तेने (तेने उ शहद, अगु उ जाहो) शब्द का अर्थ है शहद। यह भाषा मधुमधुर होने के कारण तेनुगु नाम से प्रसिद्ध है। यह प्रदेश "वेगिनाम" से भी ज्ञात है। "वेगि" का अर्थ है कृष्णा गोदावरी नदियों का मध्यदेश जो एक बार जल गया था। यह नाम भाषा के लिये व्यवहृत नहीं है। आंध्र एक जाति का नाम है। ऋग्वेद की कथा के अनुसार ऋषि विश्वामित्र के शाप से उनके 50 पुत्र आंध्र, पुलिंद और शबर हो गए।
+
+भाषा
+अधिकांश संस्कृत शब्दों से संकलित भाषा "आंध्र" भाषा के नाम से व्यवहृत होती है। तेलुगुदेशीय शब्दों का प्राचुर्य जिस भाषा में है वह तेलुगु भाषा के नाम से प्रख्यात है। तेलुगु भाषा के विकास के संबंध में विद्वानों के दो मत हैं। डा चिलुकूरि नारायण राव के मतानुसार तेलुगु भाषा द्राविड़ परिवार की नहीं है किंतु प्राकृतजन्य है और उसका संबंध विशेषत: पैशाची भाषा से है। इसके विपरीत बिशप कार्डवेल और कोराड रामकृष्णय्य आदि विद्वानों के मत से तेलुगु भाषा का संबंध द्राविड़ परिवार से ही है। जो हो, इस का विकास दोनों प्रकार की भाषाओं के सम्मेलन से हुआ है। आजकल उपर्युक्त तीन नामों से प्रचलित इस भाषा में लगभग 75 प्रतिशत संस्कृत शब्दों का सम्मिश्रण है। इसकी मधुरता का मूल कारण संस्कृत तथा तेलुगु का (मणिकांचन) संयोग ही है। पश्चिम के विद्वानों ने भी तेलुगु को "पूर्व की इतालीय भाषा" कहकर इसके माधुर्य की सराहना की है।
+
+लता
+प्राय: सभी ध्वनियो
+
+=== Telugu excerpt (title: తెలుగు) ===
+తెలుగు తెలంగాణ, ఆంధ్ర రాష్ట్రాలలోని అధికారిక భాష. ఇది ద్రావిడ భాషా కుటుంబానికి చెందిన భాష.  భారతదేశంలో ఒకటి కంటే ఎక్కువ రాష్ట్రాలలో మాట్లాడే అధికారిక భాషలలో  హిందీ, బెంగాలీలతో పాటు తెలుగు ఒకటి. పుదుచ్చేరిలోని యానం జిల్లాలో కూడా తెలుగు అధికారిక భాష. ఒడిశా, కర్ణాటక, తమిళనాడు, కేరళ, పంజాబ్, ఛత్తీస్‌గఢ్, మహారాష్ట్ర, అండమాన్ నికోబార్ దీవులలో గుర్తింపబడిన ద్వితీయ అధికారిక భాష. భారత ప్రభుత్వం భారతదేశ ప్రాచీన భాషలుగా గుర్తించిన 6 భాషలలో తెలుగు భాష ఒకటి. తెలుగులో సుమారు 10,000 శాసనాలకు పైన ఉన్నాయి.
+భారతదేశంలో 2011 జనాభా లెక్కల ప్రకారం దాదాపు 8.2 కోట్ల మందికి పైగా మాట్లాడేవారు ఉన్నారు. భారతదేశంలో మాతృభాషగా తెలుగు 4వ స్థానంలో ఉండగా, ప్రపంచంలో 15వ స్థానంలో ఉంది. ఇది ద్రావిడభాషా కుటుంబంలో ఎక్కువమంది మాట్లాడే భాష. భారతదేశంలో ఇరవైరెండు షెడ్యూల్ భాషలలో ఇది ఒకటి. తెలుగు భాష అమెరికాలో వేగంగా ఆదరణ పెంపొందుతున్న భాష. తెలుగు భాషలో సుమారు 10,000 పాత శాసనాలు ఉన్నాయి. కన్నడ వాసి అయిన శ్రీకృష్ణదేవరాయలు తెలుగు భాషని 'దేశ భాషలందు తెలుగు లెస్స' అని కీర్తించారు.
+
+పేరు,  పుట్టుక:
+తెలుగు మాట్లాడేవారిని తెలుగువారు  అని అంటారు. తెలుగు  పాత రూపాలు తెనుంగు,తెనుగు,తెలుంగు. తెలుగు ద్రావిడభాషే గాక తెన్ (దక్షిణం) అనే మాట నుండి తెనుగు, దీని నుండి తెలుగు వచ్చాయని,  భాషాశాస్త్రవేత్తలు నిర్ణయించారు, 13వ శతాబ్దంలో అథర్వణాచార్యుడు  తెలుగు వ్యాకరణాన్ని త్రిలింగ శబ్దానుశాసన (లేదా త్రిలింగ వ్యాకరణం) అని పిలిచారు. 17వ శతాబ్దానికి చెందిన అప్పకవి త్రిలింగ నుండి తెలుగు ఉద్భవించిందని స్పష్టంగా రాశాడు. అప్పకవి పూర్వీకులకు అటువంటి వ్యుత్పత్తి గురించి తెలియదు కాబట్టి ఇది "విచిత్రమైన భావన" అని పండితుడు చార్లెస్ పి. బ్రౌన్ వ్యాఖ్యానించాడు.
+జార్జ్ అబ్రహం గ్రియర్‌సన్, ఇతర భాషావేత్తలు ఈ వ్యుత్పత్తిపై సందేహం వ్యక్తం చేశారు. తెలుగు పాత పదం. త్రిలింగ  దానికి సంస్కృతీకరణ  అయితే, ట్రిగ్లిఫమ్, త్రిలింగం, మోడోగలింగం పురాతన గ్రీకు మూలాల్లో ధృవీకరించబడినందున, ఈ వ్యుత్పత్తి చాలా పురాతనమైనది అయి ఉండాలి, వీటిలో చివరిది "త్రిలింగ " యొక్క తెలుగు అనువాదంగా అర్థం చేసుకోవచ్చు.
+మరొక కథనం ప్రకారం తెనుగు అనేది ప్రోటో-ద్రావిడ పదం *తెన్ ("దక్షిణం") నుండి "దక్షిణం/దక్షిణ దిశలో నివసించిన ప్రజలు" నుండి కలిగినది. తెలుగు అనే పేరు "న" నుండి "ల" మార్పు వలన వచ్చింది.
+
+చరిత్ర
+భాషా శాస్త్రకారులు తెలుగును ద్రావిడ భాషా కుటుంబానికి చెందినదిగా గుర్తించారు. అనగా తెలుగు – హిందీ, సంస్కృతం, లాటిను, గ్రీకు మొదలైన భాషలు గల  ఇండో-యురోపియన్ నుడుల గుంపుకు చెందకుండా, తమిళము, కన్నడం, మలయాళం, తోడ, తుళు, బ్రహూయి, గోండి మొదలైన భాషలతో పాటుగా ద్రావిడ నుడుల గుంపుకు చెందినదిగా భాషా శాస్త్రజ్ఞుల వాదన. తెలుగు 'దక్షిణ మధ్య ద్రావిడ భాష' నుండి పుట్టింది. ఈ కుటుంబంలో తెలుగుతో పాటు గోండి, కుయి, కోయ, కొలామి కూడా ఉన్నాయి. సా.శ. 940 ప్రాంతంలో పంపన కాలంలోనే తెలుగు భాష ఒక నిండైన సాహిత్యం కలిగిన భాషగా వ్రాతల రూపంలో మనకు కనిపించిందని పరిశోధనల్లో తేలింది. సామాన్యశకం 1100–1400 మధ్య పాత తెలుగు- కన్నడ లిపి నుండి ఆధునిక కన్నడ, తెలుగు లిపులు పుట్టినాయని, అందుకే తెలుగు లిపి, తెలుగు పదాలు కన్నడ లిపిని పోలిఉంటాయి అనే సిద్ధాంతం ఉంది.
+తెలుగు, తమిళ, కన్నడ, మలయాళ నుడులతో పాటుగా మొత్తం 26 నుడులు నేడు వాడుకలో ఉన్న ద్రావిడ నుడులు.  నాటి సింధు లోయ నాగరికత నివాసులు ద్రవిడ జాతికి చెందినవారైనందున వారి భాష కూడా ద్రావిడనుడే, లేదా ద్రావిడ నుడులకు చెందినది అయివుంటుందని వారి నమ్మకం.
+
+శిలాశాసన, సాహ

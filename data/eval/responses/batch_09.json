@@ -1,0 +1,99 @@
+{
+    "items": [
+      {
+        "topic_id": "t0008",
+        "type": "factoid",
+        "q": {
+          "en": "By what other name were the Satavahanas known in the Puranas?",
+          "hi": "पुराणों में सातवाहनों को किस अन्य नाम से जाना जाता था?",
+          "te": "పురాణాలలో శాతవాహనులను ఏ ఇతర పేరుతో పిలిచేవారు?"
+        },
+        "a": {
+          "en": "Andhras",
+          "hi": "आंध्र",
+          "te": "ఆంధ్రులు"
+        },
+        "evidence": {
+          "en": "The Satavahanas (; Sādavāhana or Sātavāhana, IAST: Sātavāhana), also referred to as the Andhras (also Andhra-bhṛtyas or Andhra-jatiyas) in the Puranas, were an ancient Indian dynasty.",
+          "hi": "सातवाहन राजवंश या सातवाहन साम्राज्य, जिसे प्राचीन भारतीय साहित्य में आंध्र राजवंश और आंध्र-सातवाहन राजवंश भी कहा गया हैं।",
+          "te": "వీరినే పురాణాలలో ఆంధ్రులు (ఆంధ్ర భృత్యులు లేదా ఆంధ్ర జాతీయులు) అని వ్యవహరించారు."
+        }
+      },
+      {
+        "topic_id": "t0051",
+        "type": "numeric",
+        "q": {
+          "en": "In which year did the first railway operation in Madras take place?",
+          "hi": "मद्रास में पहली रेलवे सेवा किस वर्ष शुरू हुई थी?",
+          "te": "మద్రాసులో మొదటి రైల్వే ఎప్పుడు ప్రారంభమైంది?"
+        },
+        "a": {
+          "en": "1837",
+          "hi": "1837",
+          "te": "1837"
+        },
+        "evidence": {
+          "en": "The first steam locomotive hauled railway operated in 1837 in Madras for ferrying cargo.",
+          "hi": "भारत में पहली ट्रेन 1837 में मद्रास में लाल पहाड़ियों से चिंताद्रीपेत पुल (लिटिल माउंट)तक 25किमी चली थी.",
+          "te": "1837 లో రెడ్ హిల్స్, చెన్నై నుండి చింతప్రేట్ వంతెన వరకు నడిచింది."
+        }
+      },
+      {
+        "topic_id": "t0051",
+        "type": "descriptive",
+        "q": {
+          "en": "How was the early railway in Madras used?",
+          "hi": "मद्रास में शुरुआती रेलवे का उपयोग किस काम के लिए किया जाता था?",
+          "te": "మద్రాసులో ప్రారంభ రైల్వేను ఏ ప్రయోజనం కోసం ఉపయోగించారు?"
+        },
+        "a": {
+          "en": "It was used to transport granite for construction work.",
+          "hi": "इसका उपयोग निर्माण कार्य के लिए ग्रेनाइट पत्थरों के परिवहन में किया जाता था।",
+          "te": "నిర్మాణ పనుల కోసం గ్రానైట్ రాళ్లను రవాణా చేయడానికి ఉపయోగించారు."
+        },
+        "evidence": {
+          "en": "In 1835, a railway track was constructed between Red Hills and Chintadripet in Madras and became operational in 1837.",
+          "hi": "इसे आर्थर कॉटन द्वारा सड़क-निर्माण के लिए ग्रेनाइट परिवहन के लिए बनाया गया था|",
+          "te": "ఈ రైల్వే సర్ ఆర్థర్ కాటన్ చే నిర్మించబడింది, ప్రధానంగా మద్రాసులో రహదారి నిర్మాణ పనుల కొరకు గ్రానైట్ రాళ్ళను రవాణా చేయడానికి ఉపయోగించబడింది."
+        }
+      },
+      {
+        "topic_id": "t0073",
+        "type": "factoid",
+        "q": {
+          "en": "Which bacterium is primarily responsible for causing tuberculosis?",
+          "hi": "तपेदिक रोग मुख्य रूप से किस जीवाणु के कारण होता है?",
+          "te": "క్షయవ్యాధికి ప్రధానంగా కారణమయ్యే బ్యాక్టీరియా ఏది?"
+        },
+        "a": {
+          "en": "Mycobacterium tuberculosis",
+          "hi": "माइकोबैक्टीरियम तपेदिक",
+          "te": "మైకోబాక్టీరియం ట్యూబర్ క్యులోసిస్"
+        },
+        "evidence": {
+          "en": "Tuberculosis (TB), known historically as consumption, is a contagious infection usually caused by Mycobacterium tuberculosis (MTB) bacteria.",
+          "hi": "यक्ष्मा, तपेदिक, क्षयरोग, एमटीबी या टीबी (tubercle bacillus का लघु रूप) एक सामान्य और कई घटनाओं में घातक संक्रामक बीमारी है जो माइक्रोबैक्टीरिया, सामान्यतःमाइकोबैक्टीरियम तपेदिक  के विभिन्न प्रकारों के कारण होती है।",
+          "te": "మైకోబాక్టీరియా లేదా మైకో బ్యాక్టీరియం ట్యూబర్ క్యులోసిస్ అనే సూక్ష్మక్రిమివలన ఈ వ్యాధి వస్తుంది."
+        }
+      },
+      {
+        "topic_id": "t0073",
+        "type": "descriptive",
+        "q": {
+          "en": "How does tuberculosis spread from one person to another?",
+          "hi": "तपेदिक एक व्यक्ति से दूसरे व्यक्ति में कैसे फैलता है?",
+          "te": "క్షయవ్యాధి ఒకరి నుండి మరొకరికి ఎలా వ్యాపిస్తుంది?"
+        },
+        "a": {
+          "en": "It spreads through the air when an infected person coughs, sneezes, or spits.",
+          "hi": "संक्रमित व्यक्ति के खांसने, छींकने या सांस के माध्यम से लार फैलाने से यह हवा के जरिए फैलता है।",
+          "te": "వ్యాధి ఉన్నవారు దగ్గినప్పుడు, తుమ్మినప్పుడు లేదా ఉమ్మినప్పుడు గాలి ద్వారా వ్యాపిస్తుంది."
+        },
+        "evidence": {
+          "en": "Tuberculosis is spread from one person to the next through the air when people who have active TB in their lungs cough, spit, speak, or sneeze.",
+          "hi": "यह श्वास के माध्यम से तब फैलता है, जब वे लोग जो सक्रिय टीबी संक्रमण से ग्रसित हैं, खांसी, छींक, अथवा किसी अन्य प्रकार से श्वास के माध्यम से अपना लार संचारित कर देते हैं।",
+          "te": "క్షయ జబ్బు ఉన్నవారు దగ్గినా, తుమ్మినా లేదా ఉమ్మినా, గాలి ద్వారా వేరే వారికి వ్యాప్తి చెందుతుంది."
+        }
+      }
+    ]
+  }

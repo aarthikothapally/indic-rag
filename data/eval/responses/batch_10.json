@@ -1,0 +1,80 @@
+{
+    "items": [
+      {
+        "topic_id": "t0067",
+        "type": "factoid",
+        "q": {
+          "en": "What is the shape of a DNA molecule?",
+          "hi": "डीएनए अणु की संरचना किस आकार की होती है?",
+          "te": "డి.ఎన్.ఎ. అణువు ఏ ఆకారంలో ఉంటుంది?"
+        },
+        "a": {
+          "en": "Double helix",
+          "hi": "घुमावदार सीढ़ी",
+          "te": "జంట పెన (డబుల్ హెలిక్స్)"
+        },
+        "evidence": {
+          "en": "Deoxyribonucleic acid (; DNA) is a polymer composed of two polynucleotide chains that coil around each other in a double helical structure.",
+          "hi": "डी एन ए अणु की संरचना घुमावदार सीढ़ी की तरह होती है।",
+          "te": "వాట్సన్, క్రిక్ ల నమూనా ప్రకారం డి.ఎన్.ఎ. అణువు జంట పెన (డబుల్ హెలిక్స్, double helix) ఆకారంలో ఉంటుంది."
+        }
+      },
+      {
+        "topic_id": "t0007",
+        "type": "factoid",
+        "q": {
+          "en": "Which dynasty ruled the region around Warangal?",
+          "hi": "वारंगल क्षेत्र पर किस वंश का शासन था?",
+          "te": "వరంగల్ ప్రాంతాన్ని ఏ రాజవంశం పరిపాలించింది?"
+        },
+        "a": {
+          "en": "Kakatiya dynasty",
+          "hi": "काकतीय वंश",
+          "te": "కాకతీయులు"
+        },
+        "evidence": {
+          "en": "The Kakatiya dynasty (IAST: Kākatīya) was a Telugu dynasty that ruled most of eastern Deccan region in present-day India between 12th and 14th centuries.",
+          "hi": "११९० ई. के बाद जब कल्याण के चालुक्यों का साम्राज्य टूटकर बिखर गया तब उसके एक भाग के स्वामी वारंगल के काकतीय हुए; दूसरे के द्वारसमुद्र के होएसल और तीसरे के देवगिरि के यादव हुए।",
+          "te": "కాకతీయులు క్రీ. శ. 750 నుండి క్రీ. శ. 1323. వరకు నేటి తెలంగాణను, ఆంధ్రప్రదేశ్ ను పరిపాలించిన రాజవంశము."
+        }
+      },
+      {
+        "topic_id": "t0052",
+        "type": "numeric",
+        "q": {
+          "en": "In which year did construction of the Delhi Metro begin?",
+          "hi": "दिल्ली मेट्रो का निर्माण किस वर्ष शुरू हुआ था?",
+          "te": "ఢిల్లీ మెట్రో నిర్మాణం ఏ సంవత్సరంలో ప్రారంభమైంది?"
+        },
+        "a": {
+          "en": "1998",
+          "hi": "1998",
+          "te": "1998"
+        },
+        "evidence": {
+          "en": "Construction began in 1998, and the first elevated section (Shahdara to Tis Hazari) on the Red Line opened on 25 December 2002.",
+          "hi": "इसका निर्माण 1998 में शुरू हुआ और रेड लाइन पर पहला एलिवेटेड सेक्शन (शाहदरा से तीस हज़ारी) 25 दिसंबर 2002 को खुला।",
+          "te": "ఢిల్లీ మెట్రో నిర్మాణం 1998 లో ప్రారంభమైంది."
+        }
+      },
+      {
+        "topic_id": "t0052",
+        "type": "descriptive",
+        "q": {
+          "en": "How did the Delhi Metro Rail Corporation receive carbon credits?",
+          "hi": "दिल्ली मेट्रो रेल कॉर्पोरेशन को कार्बन क्रेडिट कैसे मिले?",
+          "te": "ఢిల్లీ మెట్రో రైల్ కార్పొరేషన్ కార్బన్ క్రెడిట్‌లను ఎలా పొందింది?"
+        },
+        "a": {
+          "en": "It received carbon credits by reducing greenhouse-gas emissions and lowering annual carbon emissions in the city by 630,000 tonnes.",
+          "hi": "ग्रीनहाउस गैस उत्सर्जन कम करके और शहर में सालाना कार्बन उत्सर्जन को 630,000 टन घटाकर इसे कार्बन क्रेडिट मिले।",
+          "te": "గ్రీన్‌హౌస్ వాయు ఉద్గారాలను తగ్గించి, నగరంలో వార్షిక కార్బన్ ఉద్గారాలను 6,30,000 టన్నులు తగ్గించడం ద్వారా కార్బన్ క్రెడిట్‌లు పొందింది."
+        },
+        "evidence": {
+          "en": "The DMRC was certified by the United Nations in 2011 as the first metro rail and rail-based system in the world to receive carbon credits for reducing greenhouse-gas emissions, reducing annual carbon emission levels in the city by 630,000 tonnes.",
+          "hi": "डीएमआरसी को 2011 में संयुक्त राष्ट्र ने दुनिया की पहली ऐसी मेट्रो रेल और रेल-बेस्ड सिस्टम के तौर पर सर्टिफ़ाई किया, जिसे ग्रीनहाउस-गैस उत्सर्जन कम करने के लिए कार्बन क्रेडिट मिले; इसने शहर में सालाना कार्बन उत्सर्जन के स्तर को 630,000 टन कम किया।",
+          "te": "నగరంలో వార్షిక కార్బన్ ఉద్గారాలను 6,30,000 టన్నులు తగ్గించడం ద్వారా గ్రీన్‌హౌస్-వాయు ఉద్గారాలను తగ్గించి కార్బన్ క్రెడిట్‌లు అందుకున్న మెట్రో రైలు / రైలు ఆధారిత వ్యవస్థల్లో DMRC ప్రపంచంలోనే మొట్టమొదటిదని 2011 లో ఐక్యరాజ్యసమితి ధ్రువీకరించింది."
+        }
+      }
+    ]
+  }

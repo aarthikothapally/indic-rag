@@ -1,0 +1,160 @@
+You are building a multilingual question-answering test set.
+
+Below are several topics. Each topic has the same Wikipedia article in English, Hindi and Telugu.
+
+For EACH topic, write 2 question-answer pairs. Rules:
+1. The answer must be explicitly stated in ALL THREE excerpts of that topic.
+2. The first question asks for a short fact (a name, number, date, place or short phrase). The second question is a "why" or "how" question whose answer is one sentence.
+3. Each question must make sense on its own. Never say "in the text", "in the passage" or "according to the article".
+4. Write each question and answer naturally in each language (not word-for-word translation). Keep answers short.
+5. For each language, "evidence" must be ONE sentence copied EXACTLY, character for character, from that language's excerpt, and it must contain the answer.
+6. If a topic has fewer suitable facts, write fewer pairs for it.
+7. Copy each topic_id exactly from the topic header.
+
+Return ONLY valid JSON, with no other text, in exactly this format:
+{"items": [{"topic_id": "t0003", "type": "factoid", "q": {"en": "", "hi": "", "te": ""}, "a": {"en": "", "hi": "", "te": ""}, "evidence": {"en": "", "hi": "", "te": ""}}]}
+"type" is "factoid", "numeric" or "descriptive".
+
+##### TOPIC t0041 #####
+
+=== English excerpt (title: Yoga) ===
+Yoga (UK: , US: ; Sanskrit: योग 'yoga' [joːɡɐ] ; lit. 'yoke' or 'union') is a group of physical, mental, and spiritual practices or disciplines that originated with its own philosophy in ancient India, aimed at controlling body and mind to attain liberation (moksha), as practiced in the Hindu, Jain, and Buddhist traditions. Modern forms of yoga are practiced worldwide, often mainly for exercise accompanied by other elements like relaxation.
+Yoga may have pre-Vedic origins, but it is first attested in the early first millennium BCE. It developed as various traditions in the eastern Ganges basin and drew from a common body of practices, including Vedic elements. Yoga-like practices are mentioned in the Rigveda and some early Upanishads, but systematic yoga concepts emerged during the fifth and sixth centuries BCE in ancient India's ascetic and Śramaṇa movements, including Jainism and Buddhism. The Yoga Sutras of Patanjali, the classical text on Hindu yoga, samkhya-based but influenced by Buddhism, dates to the early centuries of the Common Era. Hatha yoga texts began to emerge between the ninth and 11th centuries, originating in Tantra.
+Much of the yoga in the Western world is a modern syncretised form consisting largely of asanas, derived from hatha yoga and western physical culture; this differs from traditional yoga, which focuses on meditation and release from worldly attachments. It was introduced by gurus from India after the success of Swami Vivekananda's adaptation of yoga without asanas in the late 19th and early 20th centuries. Vivekananda introduced the Yoga Sutras to the West, and they became prominent after the 20th-century success of hatha yoga. In 1925, Yogananda started a Kriya Yoga centre in Los Angeles, becoming one of the first yoga teachers in the United States.
+
+Etymology
+The Sanskrit noun योग yoga is derived from the root yuj (युज्) "to attach, join, harness, yoke". According to Jones and Ryan, "The word yoga is derived from the root yuj, "to yoke", probably because the early practice concentrated on restraining or "yoking in" the senses. Later the name was also seen as a metaphor for "linking" or "yoking to" the divine."
+Buswell and Lopez translate "yoga" as "'bond', 'restraint', and by extension 'spiritual discipline'." Flood refers to restraining the mind as yoking the mind.
+Yoga is a cognate of the English word "yoke," since both are derived from the same Indo-European root. According to Mikel Burley, the first use of the root of the word "yoga" is in hymn 5.81.1 of the Rigveda, a dedication to the rising Sun-god, where it has been interpreted as "yoke" or "control".
+Pāṇini (4th c. BCE) wrote that the term yoga can be derived from either of two roots: yujir yoga (to yoke) or yuj samādhau ("to concentrate"). In the context of the Yoga Sutras, the root yuj samādhau (to concentrate) is considered the correct etymology by traditional commentators. In accordance with Pāṇini, Vyasa (who wrote the first commentary on the Yoga Sut
+
+=== Hindi excerpt (title: योग) ===
+योग (संस्कृत: योगः) प्राचीन भारतीय ऋषिमुनियों और तत्त्ववेत्ताओं द्वारा प्रतिपादित एक विशिष्ट आध्यात्मिक प्रक्रिया है। पतंजलि ने 'चित्त की वृत्तियों के निरोध' को योग कहा है और इसके आठ अंग (अष्टांग) बताए हैं- यम, नियम, आसन, प्राणायाम, प्रत्याहार, धारणा, ध्यान, समाधि। व्यास ने समाधि को ही योग माना है। योगवासिष्ठ के अनुसार योग वह युक्ति है जिसके द्वारा संसार सागर से पार जाया जा सकता है। 
+योग के कई सारे अंग और प्रकार होते हैं, जिनके जरिए हमें ध्यान, समाधि और मोक्ष तक पहुंचना होता हैै। 'योग' शब्द तथा इसकी प्रक्रिया और धारणा हिन्दू धर्म, जैन धर्म और बौद्ध धर्म में ध्यान प्रक्रिया से सम्बन्धित है। योग शब्द भारत से बौद्ध पन्थ के साथ चीन, जापान, तिब्बत, दक्षिण पूर्व एशिया और श्रीलंका में भी फैल गया है और इस समय सारे सभ्य जगत्‌ में लोग इससे परिचित हैं। सिद्धि के बाद पहली बार ११ दिसम्बर २०१४ को संयुक्त राष्ट्र महासभा  ने प्रत्येक वर्ष २१ जून को विश्व योग दिवस के रूप में मान्यता दी है।
+हिन्दू धर्म, जैन धर्म और बौद्ध धर्म में योग के अनेक सम्प्रदाय हैं, योग के विभिन्न लक्ष्य हैं तथा योग के अलग-अलग व्यवहार हैं। परम्परागत योग तथा इसका आधुनिक रूप विश्व भर में प्रसिद्ध हैं।
+सबसे पहले 'योग' शब्द का उल्लेख ऋग्वेद में मिलता है। इसके बाद अनेक उपनिषदों में इसका उल्लेख आया है। कठोपनिषद में सबसे पहले योग शब्द उसी अर्थ में प्रयुक्त हुआ है जिस अर्थ में इसे आधुनिक समय में समझा जाता है। माना जाता है कि कठोपनिषद की रचना ईसापूर्व पच्चीसवी और तीसवी शताब्दी ईसापूर्व के बीच के कालखण्ड में हुई थी। पतञ्जलि का योगसूत्र योग का सबसे पूर्ण ग्रन्थ है। इसका रचनाकाल ईसा की प्रथम शताब्दी या उसके आसपास माना जाता है। हठ योग के ग्रन्थ ९वीं से लेकर ११वीं शताब्दी में रचे जाने लगे थे। इनका विकास तन्त्र से हुआ।
+पश्चिमी जगत में "योग" को हठयोग के आधुनिक रूप में लिया जाता है जिसमें शारीरिक फिटनेस, तनाव-शैथिल्य तथा विश्रान्ति (relaxation) की तकनीकों की प्रधानता है। ये तकनीकें मुख्यतः आसनों पर आधारित हैं जबकि परम्परागत योग का केन्द्र बिन्दु ध्यान है और वह सांसारिक लगावों से छुटकारा दिलाने का प्रयास करता है। पश्चिमी जगत में आधुनिक योग का प्रचार-प्रसार भारत से उन देशों में गये गुरुओं ने किया जो प्रायः स्वामी विवेकानन्द की पश्चिमी जगत में प्रसिद्धि के बाद वहाँ गये थे।
+
+व्युत्पत्ति, परिभाषा एवं प्रकार
+योग शब्द युज् धातु में ‘घञ्’ प्रत्यय लगाने से निष्पन्न होता है। धातुपाठ में युज्‌ शब्द के तीन अर्थ उपलब्ध होते हैं - समाधि, संयोग, संयमन । लेकिन योगशात्र का प्रतिपादक शब्द निःसन्देह दिवादिगणीय "युज्" धातु से बना है जिसका व्युत्पत्ति लभ्य अर्थ है 'समाधि' । व्यास जी ने स्पष्ट शब्दों में कहा है - "योगः समाधिः"। वैसे ‘योग’ शब्द ‘युजिर योगे’ तथा ‘युज संयमने’ धातु से भी निष्पन्न होता है किन्तु तब इस स्थिति में योग शब्द का अर्थ क्रमशः योगफल, जोड़ तथा नियमन होगा। आगे योग में हम देखेंगे कि आत्मा और परमात्मा के विषय में भी योग कहा गया है।
+पाणिनीय गणपाठ में तीन 'युज्' धातुओं का पाठ मिलता हैं -
+
+१) युज् समाधौ – दिवादिगणीय
+२) युजिर् योगे – रुधादिगणीय
+३) युज् संयमने - चुरादिगणीय
+युज् समाधौ – दिवादिगणीय युज् धातु का अर्थ है, समाधि । समाधि का प्रकृति प्रत्यय अर्थ है, सम्यक् स्थापन। दूसरे अर्थ मे समाधि की सिद्धि के लिए जुड़ना ।
+युजिर् योगे – रुधादिगणीय युज् धातु का अर्थ है, जुड़ना, जोड़ना, मेल करना, संयोग करना अर्थात् इस दु:ख
+
+=== Telugu excerpt (title: యోగా) ===
+యోగా (సంస్కృతం: योगः) అంటే వ్యాయామ సాధనల సమాహారాల ఆధ్యాత్మిక రూపం. ఇది హిందూత్వ అధ్యాత్మిక సాధనలలో ఒక భాగం. మోక్షసాధనలో భాగమైన ధ్యానం అంతఃదృష్టి, పరమానంద ప్రాప్తి లాంటి అధ్యాత్మిక పరమైన సాధనలకు పునాది. దీనిని సాధన చేసే వాళ్ళను యోగులు అంటారు. వీరు సాధారణ సంఘ జీవితానికి దూరంగా మునులు సన్యాసులవలె అడవులలో ఆశ్రమ జీవితం గడుపుతూ సాధన శిక్షణ లాంటివి నిర్వహిస్తుంటారు. ధ్యానయోగం ఆధ్యాత్మిక సాధనకు మానసిక ఆరోగ్యానికి చక్కగా తోడ్పడుతుంది. హఠయోగంలో భాగమైన శారీరకమైన ఆసనాలు శరీరారోగ్యానికి తోడ్పడి ఔషధాల వాడకాన్ని తగ్గించి దేహధారుడ్యాన్ని, ముఖ వర్చస్సుని ఇనుమడింప చేస్తుంది. బుద్ధమతం, జైనమతం, సిక్కుమతం మొదలైన ధార్మిక మతాలలోనూ, ఇతర ఆధ్యాత్మిక సాధనలలోను దీని ప్రాధాన్యత కనిపిస్తుంది.
+
+ప్రస్తావన
+హిందూ ఆధ్యాత్మిక సంప్రదాయంలో భాగమైన యోగాన్ని శాస్త్రీయంగా క్రోడీకరించిన ఆద్యుడు పతంజలి. సామాన్య శక పూర్వము 100వ శకము 500వ శకము మధ్య కాలములో ఈ రచన జరిగినట్లు పరిశోధకులు విశ్వసిస్తున్నారు. వేదములు, పురాణములు, ఉపనిషత్తులు, రామాయణము, భాగవతము, భారతము, భగవద్గీతలలో యోగా ప్రస్తావన ఉంది. పతంజలి వీటిని పతంజలి యోగసూత్రాలు గా క్రోడీకరించాడు. సూత్రము అంటే దారము. దారములో మణులను చేర్చినట్లు యోగశాస్త్రాన్ని పతంజలి ఒకచోట చేర్చాడు. హఠయోగ ప్రదీపిక, శివ సంహిత దానిలో ప్రధాన భాగాలు. అంతర్భాగాలైన కర్మయోగము, జ్ఞానయోగము, రాజయోగము, భక్తియోగము మొదలైనవి హిందూతత్వంలో భాగాలు. వ్యాసముని విరచితమైన భగద్గీతలో యోగాసనాలు పదినెనిమిది భాగాలుగా విభజించి చెప్పబడినవి.
+
+యోగము అంటే ఏమిటి?
+"యుజ్" అనగా "కలయిక" అనే సంస్కృత ధాతువు నుండి "యోగ" లేదా "యోగము" అనే పదం ఉత్పన్నమైంది. "యుజ్యతేఏతదితి యోగః", "యుజ్యతే అనేన ఇతి యోగః" వంటి నిర్వచనాల ద్వారా చెప్పబడిన భావము - యోగమనగా ఇంద్రియములను వశపరచుకొని, చిత్తమును ఈశ్వరుని యందు లయం చేయుట. మానవుని మానసిక శక్తులన్నింటిని ఏకమొనర్చి సామాన్య స్థితిని చేకూర్చి భగవన్మయమొనరించుట. ఇలా ఏకాగ్రత సాధించడం వలన జీవావధులను భగ్నం చేసి, పరమార్ధ తత్వమునకు త్రోవచేసుకొని పోవచ్చును. అలా ఆత్మ తనలో నిగూఢంగా ఉన్న నిజ శక్తిని సాధిస్తుంది. ఇలా ఆంతరంగికమైన శిక్షణకు భిన్న మార్గాలున్నాయి. వాటిని వివిధయోగ విధానాలుగా సూత్రకారులు విభజించారు.
+"యోగము" అంటే సాధన అనీ, అదృష్టమనీ కూడా అర్థాలున్నాయి. భగవద్గీతలో అధ్యాయాలకు యోగములని పేర్లు.
+భారతీయ తత్వ శాస్త్రంలోని ఆరు దర్శనాలలో "యోగ" లేదా "యోగ దర్శనము" ఒకటి. ఈ యోగ దర్శనానికి ప్రామాణికంగా చెప్పబడే పతంజలి యోగసూత్రాల ప్రకారం "యోగం అంటే చిత్త వృత్తి నిరోధం". స్థిరంగా ఉండి సుఖాన్నిచ్చేది ఆసనం. అభ్యాస వైరాగ్యాల వలన చిత్త వృత్తులను నిరోధించడం సాధ్యమవుతుంది. ఇలా సాధించే ప్రక్రియను "పతంజలి అష్టాంగ యోగం' అంటారు. దీనినే రాజయోగం అంటారు (పతంజలి మాత్రం "రాజయోగం" అనే పదాన్ని వాడలేదు) .
+
+యోగంలో విధాలు
+పతంజలి యోగసూత్రాలు
+పతంజలి యోగసూత్రాలు నాలుగు అధ్యాయాల సంకలనము. సమాధి పద, సాధన పద, విభూతి పద, కైవల్య పద అనే నాలుగు అధ్యాయాలు. ఇవి మానసిక శుద్ధికి కావలసిన యోగాలు. శరీర ధారుఢ్యానికి, ఆరోగ్య సంరక్షణకి, రోగనిరోధకానికి సహాయపడే శారీరక ఆసనాలను అష్టాంగయోగము వివరిస్తుంది.
+
+సమాధిపద  ఏకాగ్రతతో చిత్తవృత్తులను నిరోధించి పరమానంద స్థితిని సాధించడము దీనిలో వివరించబడింది.
+సాధనపద  కర్మయోగాన్ని, రాజయోగాన్నిసాధన చెయ్యడము ఎలాగో దీనిలో వివరించబడింది. ఎనిమిది అవయవాలను స్వాధీనపరచుకోవడం ఎలా అని రాజయోగములో వివరించబడింది.
+విభూతియోగము  జాగరూకత, యోగ సాధనలో నిపుణత సాధించడమెలాగో దీనిలో వివరించబడింది.
+కైవల్యపద మోక్షసాధన ఎలా 
+
+##### TOPIC t0021 #####
+
+=== English excerpt (title: Chandrayaan-3) ===
+Chandrayaan-3 (CHUN-drə-YAHN ; ; from Sanskrit: Chandra, "Moon" and yāna, "craft, vehicle") is the third mission in the Chandrayaan programme, a series of lunar-exploration missions developed by ISRO. The mission consists of Vikram, a lunar lander, and Pragyan, a lunar rover, as replacements for the equivalents on Chandrayaan-2, which had crashed on landing in 2019.
+Chandrayaan-3 was launched on 14 July 2023, at 14:35 IST from Satish Dhawan Space Centre (SDSC) in Sriharikota, Andhra Pradesh. It entered lunar orbit on 5 August, and touched down near the lunar south pole, at 69°S, on 23 August 2023 at 18:04 IST (12:34 UTC). With this landing, ISRO became the fourth national space agency to successfully land on the Moon, after the Soviet space program, NASA and CNSA, and the first in human history to achieve a soft landing near the lunar south pole.
+The lander was not built to withstand the cold temperatures of the lunar night, so it was shut down at sunset over the landing site, twelve days after landing. The orbiting propulsion module remained operational and was repurposed for scientific observations of Earth; it was shifted from lunar orbit to a high Earth orbit on 22 November 2023, where it remains in service.
+
+History
+On 22 July 2019, ISRO launched Chandrayaan-2 on board a LVM3 launch vehicle consisting of an orbiter, a lander and a rover. The lander was scheduled to touch down on the lunar surface on 6 September 2019 to deploy the Pragyan rover. The lander lost contact with mission control, deviated from its intended trajectory while attempting to land near the lunar south pole, and crashed.
+The lunar south pole region holds particular interest for scientific exploration. Studies show large amounts of ice there. The ice could contain solid-state compounds that would normally melt under warmer conditions elsewhere on the Moon—compounds which could provide insight into lunar, Earth, and Solar System history. Mountains and craters create unpredictable lighting that protect the ice from melting, but they also make landing there a challenging undertaking for scientific probes. For future crewed missions and outposts, the ice could also be a source of oxygen, of drinking water as well as of fuel due to its hydrogen content.
+The European Space Tracking network (ESTRACK), operated by the European Space Agency (ESA), and Deep Space Network operated by Jet Propulsion Laboratory of NASA are supporting the mission. Under a new cross-support arrangement, ESA tracking support could be provided for upcoming ISRO missions such as those of India's first human spaceflight programme, Gaganyaan, and the Aditya-L1 solar research mission. In return, future ESA missions will receive similar support from ISRO's own tracking stations.
+For the first time on the lunar surface, a laser beam from NASA's Lunar Reconnaissance Orbiter was broadcast on 12 December 2023, and it was reflected back by a tiny NASA retroreflector on board the Vikram lander. The purpose of the exp
+
+=== Hindi excerpt (title: चंद्रयान-3) ===
+चंद्रयान-3 चाँद पर खोजबीन करने के लिए भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो) द्वारा भेजा गया तीसरा भारतीय चंद्र मिशन है। इसमें चंद्रयान-2 के समान एक लैंडर और एक रोवर है, लेकिन इसमें उपग्रह उपस्थित नहीं किया गया है।
+यह मिशन चंद्रयान-2 की अगली कड़ी है, क्योंकि पिछला मिशन सफलतापूर्वक चंद्रमा की कक्षा में प्रवेश करने के बाद अंतिम समय में मार्गदर्शक सॉफ्टवेयर में गड़बड़ी के कारण उतरने की नियंत्रित प्रकिया में विफल हो गया था, सॉफ्ट लैंडिंग का पुनः सफल प्रयास करने हेतु इस नए चंद्र परियोजना को प्रस्तावित किया गया था।
+चंद्रयान-3 का प्रक्षेपण सतीश धवन अंतरिक्ष केंद्र (शार), श्रीहरिकोटा से 14 जुलाई, 2023 शुक्रवार को भारतीय समय अनुसार दोपहर 2:35 बजे हुआ था। यह यान चंद्रमा के दक्षिणी ध्रुव के पास की सतह पर 5 अगस्त 2023 को भारतीय समय अनुसार सायं 06:04 बजे के आसपास सफलतापूर्वक उतर चुका है। इसी के साथ भारत चंद्रमा के दक्षिणी ध्रुव पर सफलतापूर्वक अंतरिक्ष यान उतारने वाला पहला और चंद्रमा पर उतरने वाला चौथा देश बन गया।
+
+इतिहास
+चंद्रमा पर उतरने की नियंत्रित प्रक्रिया (सॉफ्ट लैंडिंग) की क्षमता प्रदर्शित करने के लिए चंद्रयान कार्यक्रम के दूसरे चरण में, इसरो ने एक कक्षित्र (ऑर्बिटर), एक लैंडर और एक रोवर से युक्त लॉन्च वाहन मार्क -3 (एलवीएम 3) नामक प्रक्षेपण वाहन पर चंद्रयान-2 को प्रक्षेपित किया। प्रज्ञान रोवर को तैनात करने के लिए लैंडर को सितंबर, 2019 को चंद्र सतह पर उतरना था।
+इससे पहले चंद्रमा के दक्षिणी ध्रुव पर एक अभियान की जापान के साथ सहयोग के बारे में खबरें सामने आई थीं, जहां भारत लैंडर प्रदान करता जबकि जापान प्रक्षेपक और रोवर दोनों प्रदान करने वाला था। अभियान में स्थान से नमूने लेना और चंद्रमा पर रात के समय जीवित रहने की तकनीक शामिल करने की भी संभावनाएँ थीं। 
+विक्रम लैंडर की बाद की विफलता के कारण 2025 के लिए जापान के साथ साझेदारी में प्रस्तावित चंद्र ध्रुवीय खोजबीन मिशन (LUPEX) के लिए आवश्यक लैंडिंग क्षमताओं को प्रदर्शित करने के लिए एक और अभियान (चंद्रयान-3) करने का प्रस्ताव दिया गया। मिशन के महत्वपूर्ण फ्लाइट ऑपरेशन के दौरान, यूरोपीय अंतरिक्ष एजेंसी (ईएसए) द्वारा संचालित यूरोपीय अंतरिक्ष ट्रैकिंग (एस्ट्रैक) एक अनुबंध के अंतर्गत इस मिशन को सपोर्ट प्रदान करेगी।
+चंद्रयान-3 को 14 जुलाई 2023 शुक्रवार को आंध्र प्रदेश के श्रीहरिकोटा स्थित सतीश धवन अंतरिक्ष केंद्र से दोपहर 2:35 मिनट पर प्रक्षेपित किया गया।
+
+उद्देश्य
+इसरो ने चंद्रयान-3 मिशन के लिए तीन मुख्य उद्देश्य निर्धारित किए हैं, जिनमें शामिल हैं:
+
+लैंडर की चंद्रमा की सतह पर सुरक्षित और सॉफ्ट लैंडिंग कराना।
+चंद्रमा पर रोवर की विचरण क्षमताओं का अवलोकन और प्रदर्शन।
+चंद्रमा की संरचना को बेहतर ढंग से समझने और उसके विज्ञान को अभ्यास में लाने के लिए चंद्रमा की सतह पर उपलब्ध रासायनिक और प्राकृतिक तत्वों, मिट्टी, पानी आदि पर वैज्ञानिक प्रयोग करना।
+
+बनावट
+चंद्रयान 3 के तीन प्रमुख हिस्से हैं - प्रोपल्शन मॉड्यूल, विक्रम लैंडर, प्रज्ञान रोवर।
+
+प्रोपल्शन मॉड्यूल
+इसका प्रोपल्शन मॉड्यूल, संचार रिले उपग्रह की तरह व्यवहार करेगा। प्रोपल्शन मॉड्यूल, लैंडर और रोवर युक्त ढांचे को तब तक अंतरिक्ष में धकेलता रहेगा जब तक कि अंतरिक्ष यान 100 किमी ऊंचाई वाली चंद्र कक्षा में न पहुँच जाए। प्रोपल्शन मॉड्यूल, लैंडर के अलावा, चंद्र कक्षा से पृथ्वी के वर्णक्रमीय (स्पेक्ट्रल) और पोलारिमेट्रिक माप का अध्ययन करने के लिए स्पेक्ट्रो-पोलारीमेट्री ऑफ हैबि
+
+=== Telugu excerpt (title: చంద్రయాన్-3) ===
+చంద్రయాన్ -3,  భారతీయ అంతరిక్ష పరిశోధన సంస్థ (ఇస్రో) చేపట్టిన చంద్ర యాత్ర. భారత చంద్రయాన్ కార్యక్రమంలో ఇది మూడవది. చంద్రయాన్-2లో లాగానే ఇందులో కూడా ఒక రోవరు, ఒక ల్యాండరూ ఉన్నాయి. కానీ ఇందులో ఆర్బిటరు లేదు. దాని ప్రొపల్షను మాడ్యూలే రిలే ఉపగ్రహం లాగా పనిచేస్తుంది. ఈ ప్రొపల్షను మాడ్యూలు చంద్రుని చుట్టూ 100 కి.మీ. కక్ష్య వరకూ ల్యాండరును రోవరునూ తీసుకుపోతుంది.
+ప్రొపల్షను మాడ్యూలులో రోవరు ల్యాండర్లతో పాటు స్పెక్ట్రో పోలారిమెట్రీ ఆఫ్ హ్యాబిటబుల్ ప్లానెట్ ఎర్త్ (SHAPE) అనే పేలోడును కూడా పంపించారు. ఇది చంద్రుని కక్ష్య నుండి భూమిని పరిశీలిస్తుంది.
+చంద్రయాన్-2 ప్రయోగంలో చంద్రుని కక్ష్య లోకి విజయవంతంగా ప్రవేశించాక, ప్రయోగాంతంలో సాఫ్ట్‌వేరు లోపం కారణంగా ల్యాండరు మృదువుగా దిగక వైఫల్యం చెందింది. ఆ తరువాత ఈ కార్యక్రమాన్ని ప్రకటించారు.
+చంద్రయాన్ 2023 ప్రయోగం 3 జూలై 14 న మధ్యాహ్నం 2:35 గంటలకు జరిగింది. శ్రీహరికోట, సతీష్ ధావన్ అంతరిక్ష కేంద్రం లోని రెండవ ప్రయోగ వేదిక నుండి దీన్ని ఎల్‌విఎమ్-ఎమ్4 వాహక నౌక ద్వారా ప్రయోగించారు. చంద్రయాన్-3 ల్యాండర్ విక్రమ్ 2023 ఆగస్టు 23 సాయంత్రం 6.04 గంటలకు చంద్రుడి దక్షిణ ధ్రువానికి సమీపంలో సురక్షితంగా సాఫ్ట్ ల్యాండ్ చేసింది.
+చంద్రయాన్‌-3 ప్రయోగం విజయవంతమైన నేపథ్యంలో 2023 ఆగష్టు 26న దేశ ప్రధాని నరేంద్రమోడి బెంగళూరుకు చేరుకుని పీణ్యలోని ఇస్రో కేంద్రంలో శాస్త్రవేత్తలను అభినందించారు. చంద్రయాన్‌ - 3 దిగిన ప్రదేశానికి శివశక్తి అని నామకరణం చేయడంతో పాటు ఇకపై ప్రతియేటా ఈ రోజు (ఆగష్టు 23)ని జాతీయ అంతరిక్ష దినోత్సవం జరుపుకోవాలని ప్రకటించారు.
+
+నేపథ్యం
+చంద్రునిపై సాఫ్ట్ ల్యాండింగ్‌ను ప్రదర్శించడానికి చంద్రయాన్-2 కార్యక్రమంలో, ఇస్రో ఒక ఆర్బిటర్, ల్యాండర్, రోవర్‌తో కూడిన చంద్రయాన్ నౌకను లాంచ్ వెహికల్ మార్క్-3 (LVM 3) వాహనంపై ప్రయోగించింది. ప్రజ్ఞాన్ రోవర్‌ను మోహరించేందుకు గాను ల్యాండర్, 2019 సెప్టెంబరులో చంద్రుని ఉపరితలంపై దిగేలా ప్రణాళిక వేసారు.
+2025 లో ఇస్రో, జపాన్‌ సహకారంతో చంద్రుని దక్షిణ ధ్రువం పైకి యాత్ర చేసే ప్రతిపాదన గురించి నివేదికలు వెలువడ్డాయి. దీనిలో భారతదేశం తన వంతుగా ల్యాండర్‌ను అందజేస్తుంది. జపాన్ లాంచర్, రోవర్ రెండింటినీ అందిస్తుంది. ఆ యాత్రలో సైట్ నమూనాలను సేకరించడం, చంద్రునిపై రాత్రివేళ మనుగడ సాగించేందుకు సంబంధించిన సాంకేతికతలు ఉండవచ్చు. అయితే, చంద్రయాన్-2 లో విక్రమ్ ల్యాండర్ విఫలమవడంతో 2025 లో జపాన్‌ భాగస్వామ్యంతో తలపెట్టిన చంద్ర ధ్రువ యాత్ర కోసం అవసరమైన ల్యాండింగ్ సామర్థ్యాలను ప్రదర్శించడానికి మరొక చంద్రయాత్ర చేపట్టవలసి వచ్చింది. యూరోపియన్ స్పేస్ ఏజెన్సీ (ESA) తో కుదిరిన ఒక ఒప్పందం ప్రకారం, క్లిష్టమైన యాత్ర కార్యకలాపాలలో వారి యూరోపియన్ స్పేస్ ట్రాకింగ్ (ESTRACK) మద్దతు ఇస్తుంది.
+
+ఉద్దేశాలు
+చంద్రయాన్-3 మిషన్ కోసం ఇస్రో మూడు ప్రధాన లక్ష్యాలను నిర్దేశించుకుంది. అవి:
+
+చంద్రుని ఉపరితలంపై సురక్షితంగా, మృదువుగా ల్యాండింగు చేయడం.
+చంద్రునిపై రోవర్ సంచరించే సామర్థ్యాలను గమనించడం, ప్రదర్శించడం
+చంద్రుని కూర్పును బాగా అర్థం చేసుకోవడానికి, చంద్రుని ఉపరితలంపై లభ్యమయ్యే రసాయనాలు, సహజ మూలకాలు, నేల, నీరు మొదలైన వాటిపై అక్కడే శాస్త్రీయ ప్రయోగాలు, పరిశీలనలు చేయడం. రెండు గ్రహాల మధ్య యాత్రలు చేసేందుకు అవసరమైన కొత్త టెక్నాలజీల అభివృద్ధి, ప్రదర్శన.
+
+రూపకల్పన
+చంద్రయాన్-3 లో 3 ముఖ్యమైన భాగాలున్నాయి
+
+ప్రొపల్షన్ మాడ్యూలు
+ప్రొపల్షన్ మాడ్యూలు, ల్యాండరు, రోవరులను 100 కి.మీ చంద్ర కక్ష్య వరకు తీసుకువెళుతుంది. ఇది ఒక వైపున పెద్ద సోలార్ ప్యానెల్‌తో కూడిన పెట్టె 
+
+##### TOPIC t0089 #####
+
+=== English excerpt (title: Akbar) ===
+Jalal-ud-Din Muhammad Akbar ((1542-10-15)15 October 1542 – (1605-10-27)27 October 1605), commonly known as Akbar the Great, was the third Mughal Emperor from 1556 until his death in 1605. Akbar succeeded his father, Humayun, under a regent, Bairam Khan, who helped the young emperor expand and consolidate Mughal domains in the Indian subcontinent. He is generally considered one of the greatest Mughal emperors.
+Akbar gradually enlarged the Mughal Empire to include much of the Indian subcontinent through Mughal military, political, cultural, and economic dominance. To unify the vast Mughal state, Akbar established a centralised system of administration and adopted a policy of conciliating conquered rulers through marriage and diplomacy. To preserve peace and order in a religiously and culturally diverse empire, he adopted policies that won him the support of his non-Muslim subjects, including abolishing the sectarian tax and appointing them to high civil and military posts.
+Under Akbar, Mughal India developed a strong and stable economy, which tripled in size and wealth, leading to commercial expansion and greater patronage of an Indo-Persian culture. Akbar's courts at Delhi, Agra, and Fatehpur Sikri attracted holy men of many faiths, poets, architects, and artisans, and became known as centres of the arts, letters, and learning. Timurid and Perso-Islamic culture began to merge and blend with indigenous Indian elements into a distinct style of Mughal arts, including painting and architecture. Disillusioned with orthodox Islam and perhaps hoping to bring about religious unity within his empire, Akbar promulgated Din-i Ilahi, a syncretic creed derived mainly from Islam and Hinduism as well as elements of Zoroastrianism and Christianity.
+Akbar was succeeded as emperor by his son, Prince Salim, later known as Jahangir.
+
+Early years
+After Mughal Emperor Humayun was defeated at Chausa (1539) and Kannauj (1540) by the forces of Sher Shah Suri, Humayun fled westward to modern-day Sindh. There, he met and married the 14-year-old Hamida Banu Begum, daughter of Shaikh Ali Akbar Jami, a Persian teacher of Humayun's younger brother Hindal Mirza. Jalal ud-din Muhammad Akbar was born to them the next year on 15 October 1542 (the fifth day of Rajab, 949 AH) at the Rajput Fortress of Amarkot in Rajputana (in modern-day Sindh), where his parents had been given refuge by the local Hindu ruler Rana Prasad.
+During the extended period of Humayun's exile, Akbar was brought up in Kabul by his paternal uncles, Kamran Mirza and Askari Mirza, and aunts, in particular, Kamran Mirza's wife. He spent his youth learning to hunt, run, and fight, and although he never learned to read or write, when he retired in the evening, he would have someone read to him. On 20 November 1551, Humayun's youngest brother, Hindal Mirza, died in a battle against Kamran Mirza's forces. Upon hearing the news of his brother's death, Humayun was overwhelmed with grief.
+Following the mourning period for
+
+=== Hindi excerpt (title: अकबर) ===
+अकबर (जलाल-उद-दीन मुहम्मद अकबर, 15 अक्टूबर 1542 – 27 अक्टूबर 1605), जिन्हें अकबर महान के नाम से भी जाना जाता है, तीसरे मुग़ल सम्राट थे, जिन्होंने 1556 से 1605 तक शासन किया। अकबर ने अपने पिता हुमायूँ के उत्तराधिकारी के रूप में, बैरम ख़ान के संरक्षण में सिंहासन संभाला। बैरम ख़ान ने युवा सम्राट को भारतीय उपमहाद्वीप में मुग़ल क्षेत्रों का विस्तार और सुदृढ़ीकरण करने में सहायता की। उन्हें व्यापक रूप से महानतम मुग़ल सम्राटों में से एक माना जाता है।
+अकबर अपने पितृवंश के माध्यम से तैमूर और चंगेज़ ख़ान के वंशज थे। अकबर ने सैन्य, राजनीतिक, आर्थिक और सांस्कृतिक साधनों के माध्यम से धीरे-धीरे मुग़ल साम्राज्य का विस्तार किया, जिससे उसका क्षेत्र भारतीय उपमहाद्वीप के अधिकांश भाग तक फैल गया। उनकी सैन्य सफलताओं और शासन के सिद्धांतों को समझने की क्षमता ने उनके द्वारा विस्तारित साम्राज्य के सुदृढ़ीकरण और स्थिरीकरण में योगदान दिया।
+सैन्य विस्तार के अलावा, अकबर ने राजपूत शासकों को नियुक्तियों और वैवाहिक गठबंधनों के माध्यम से मुग़ल दरबार में शामिल करके मुग़ल शासन को भी सुदृढ़ किया। राजपूत राजकुमारी कछवाहा, मलिका-ए-हिन्दुस्तान मरियम उज़-ज़मानी, उनकी प्रमुख और प्रिय पत्नी से उनका विवाह, ने उसे हिंदू कुलीन वर्ग के साथ अधिक घनिष्ठ संबंध स्थापित करने में सहायता की और राजपूतों के साथ उसके संबंधों पर महत्वपूर्ण राजनीतिक प्रभाव डाला। उनके पुत्र जहाँगीर अगले मुग़ल सम्राट बने और उन्हें अपनी माता के माध्यम से राजपूत वंशावली विरासत में मिली।
+
+जीवन परिचय
+नाम
+अकबर का जन्म पूर्णिमा के दिन हुआ था इसलिए उनका नाम बदरुद्दीन मोहम्मद अकबर रखा गया था। बद्र का अर्थ होता है पूर्ण चंद्रमा और अकबर उनके नाना शेख अली अकबर जामी के नाम से लिया गया था। कहा जाता है कि काबुल पर विजय मिलने के बाद उनके पिता हुमायूँ ने बुरी नज़र से बचने के लिए अकबर की जन्म तिथि एवं नाम बदल दिए थे। किवदंती यह भी है कि भारत की जनता ने उनके सफल एवं कुशल शासन के लिए अकबर नाम से सम्मानित किया था। अरबी भाषा में अकबर शब्द का अर्थ "महान" या बड़ा होता है।
+
+आरम्भिक जीवन
+अकबर का जन्म राजपूत शासक राणा अमरसाल के महल उमेरकोट, सिंध (वर्तमान पाकिस्तान) में २३ नवंबर, १५४२ (हिजरी अनुसार रज्जब, ९४९ के चौथे दिन) हुआ था। यहां बादशाह हुमायुं अपनी हाल की विवाहिता बेगम हमीदा बानो बेगम के साथ शरण लिये हुए थे। इस पुत्र का नाम हुमायुं ने एक बार स्वप्न में सुनाई दिये के अनुसार जलालुद्दीन मोहम्मद रखा। बाबर का वंश तैमूर और मंगोल नेता चंगेज खां से था यानि उसके वंशज तैमूर लंग के खानदान से थे और मातृपक्ष का संबंध चंगेज खां से था। इस प्रकार अकबर की धमनियों में एशिया की दो प्रसिद्ध जातियों, तुर्क और मंगोल के रक्त का सम्मिश्रण था।
+
+हुमायूँ को पश्तून नेता शेरशाह सूरी के कारण फारस में अज्ञातवास बिताना पड़ रहा था। किन्तु अकबर को वह अपने संग नहीं ले गया वरन रीवां (वर्तमान मध्य प्रदेश) के राज्य के एक ग्राम मुकुंदपुर में छोड़ दिया था। अकबर की वहां के राजकुमार राम सिंह प्रथम से, जो आगे चलकर रीवां का राजा बना, के संग गहरी मित्रता हो गयी थी। ये एक साथ ही पले और बढ़े और आजीवन मित्र रहे। कालांतर में अकबर सफ़ावी साम्राज्य (वर्तमान अफ़गानिस्तान का भाग) में अपने एक चाचा मिर्ज़ा अस्कारी के यहां रहने लगा। पहले वह कुछ दिनों कंधार में और फिर १५४५ से काबुल में रहा। हुमायूँ की अपने छोटे भाइयों से बराबर ठनी ही रही इसलिये चाचा लोगों के यहाँ अकबर की स्थिति बंदी से कुछ ही अच्छी थी
+
+=== Telugu excerpt (title: అక్బర్) ===
+జలాలుద్దీన్ ముహమ్మద్ అక్బర్ ('అక్బర్ ద టెరరస్ట్  గా కూడా ప్రసిద్దుడు) (జననం-1542 అక్టోబరు 15:మరణం- 1605 అక్టోబర్ 27). అక్బరు 1556 నుండి తాను మరణించినంతవరకు మొఘల్ సామ్రాజ్యానికి చక్రవర్తిగా ఉన్నాడు. ఆయన బాల్యనామం  బద్రుద్దీన్ ముహమ్మదు అక్బరు. తరువాత అతని పేరు జలాలుద్దీన్ మొహమ్మదు అక్బరుగా మార్చబడింది. అతను పుట్టిన తేదీ ఆధికారికంగా 1542 అక్టోబర్ 15 కి మార్చబడింది. నాసీరుద్దీన్ హుమాయున్ కుమారుడు అయిన ఇతడు తన తండ్రి తదనంతరం మొఘల్ సామ్రాజ్యాన్ని 1556 నుండి 1605 వరకు పాలించాడు. మొఘల్ రాజవంశం స్థాపకుడైన బాబర్ మనుమడు. 1605 లో అతను మరణించే సమయానికి మొఘల్ సామ్రాజ్యం దాదాపుగా 35 లక్షల చదరపు కిలోమీటర్లు వరకు వ్యాపించి ఉంది.
+అక్బరు తన తండ్రి హుమాయూన్ మరణానంతరం 14 సంవత్సరాల వయస్సులోనే ఢిల్లీసింహాసనాన్ని అధిరోహించినప్పటికీ మొఘల్ చక్రవర్తులలో చాలా గొప్పవాడిగా ఖ్యాతి గడించాడు.  ఆ కాలంలో ఉత్తర భారతదేశంలో రాజకీయ సంభంధిత విషయాలలో ప్రబల్యత సంతరించుకున్న ఉండే టర్కీయులు, మంగోలీయులు, ఇరానీయులు అను మూడు జాతుల వారు ఇతని పూర్వీకులుగా ఉన్నారు.  తన సామర్థతను ప్రదర్శించి ఉత్తర, మధ్య భారతదేశాన్ని తన ఆధీనంలోకి తీసుకుని రావడానికి ఆయనకు రెండు దశాబ్దాల కాలం పట్టింది. అతని పాలనలో ఆఫ్ఘానిస్తాన్ జాతులపై యుద్దాలను ప్రకటించటం ద్వారా షేర్షా పష్తూన్ సంతతి వారి నుండి వస్తున్న బాహ్య సైనిక బెదిరింపులను అరికట్టాడు. రెండవ పానిపట్ యుద్దంలో హేము అని కూడా పిలువబడే హిందూ రాజు సామ్రాట్ హేము చంద్ర విక్రమాదిత్యను ఓడించాడు. శక్తివంతమైన రాజపుత్ర కులం వారితో రాయబారాలు నడపటం ద్వారా, రాజపుత్ర యువరాణులను తన సంస్థానానికి రాణులుగా తీసుకురావటం ద్వారా చక్రవర్తిగా తన పాలనను స్థిరపరుచుకున్నాడు.
+అక్బరు ఒక శిల్పకారుడు, యుద్ధ వీరుడు, కళాకారుడు, ఆయుధ తయారీ నిపుణుడు, కమ్మరివాడు, వడ్రంగి, చక్రవర్తి, సేనానాయకుడు, నూతన వస్తువులను కనిపెట్టేవాడు,  జంతు  శిక్షకుడు (అతని పరిపాలనా కాలంలో వేల కొద్దీ వేట చిరుతలను ఉంచి తనే శిక్షణ ఇచ్చేవాడని ప్రసిద్ధి), జరీ తయారీదారుడు, సాంకేతిక నిపుణుడు, వేదాంతిగా బహుళ నైపుణ్యం ప్రదర్శించాడు.  ఆయన కళలకు హద్దులు లేని సేవలు చేసాడు. అతను అక్బరు నామా,  ఐన్-ఎ-అక్బరి  లతో పాటు చాలా పెద్ద సాహిత్య సేకరణకు నాంది పలికాడు. మొఘల్ సేకరణలలోకి ప్రపంచవ్యాప్తంగా ఉన్న కళను చొప్పించాడు. ఆయన నిర్మించిన భవనాలు చాలా మందిచే ఆరాధించబడుతున్నాయి. అక్బరు భవంతుల నిర్మాణానికి శ్రీకారం చుట్టాడు. అక్బరు ధారావాహంగా మతపరమైన చర్చలను మొదలుపెట్టాడు. అందులో ముస్లిం పండితులు సిక్కులు, హిందువులు, చార్వాక నాస్తికులు, పోర్చుగల్ నుండి వచ్చే యేసుక్రీస్తు సంఘానికి చెందినవారితో చర్చించేవాడు. అతను దీన్ ఎ ఇలాహి ("ప్రాకృతిక ధర్మం")  మతాన్ని స్థాపించాడు. ఏది ఎమైనప్పటికీ అది అక్బరు వ్యక్తిత్వ సంస్థాపనకు మాత్రమే ఉపయోగపడింది. అతని మరణాంతరం త్వరగా అంతరించిపోయింది.
+భారతదేశ మొఘలు సాంరాజ్యం ఒక బలమైన స్థిరమైన ఆర్థిక వ్యవస్థను అభివృద్ధి చేసింది. ఇది వ్యాపార విస్తరణకు దారితీసి సరికొత్త సంస్కృతిక పోషణకు అవకాశం ఇచ్చింది. అక్బరు స్వయంగా కళ, సంస్కృతికి పోషకుడు. ఆయన్ సాహిత్య అభిలాషతో పలువురు పండితులు, అనువాదకులు, కళాకారులు, కాల్గీస్టర్లు, లేఖకులు, బుక్ బైడర్ల సిబ్బంది సాయంతో సంస్కృత, ఉర్దూ, పర్షియా, గ్రీకు, లాటిన్, అరబిక్, కాశ్మీరీ భాషలలో వ్రాసిన 24,000 సంపుటాల గ్రంథాలను రూపొందించారు.  మూడు తనకు తానుగా జాబితా తయారు చేసి గ్రంధాలను మూడు ప్రధాన విభాగాలుగా చేశాడు. అక్బరు ఫతేపూర్ సిక్రీ గ్రంధాలయంలో మహిళలకు ప్రత్యేక విభాగం ఏర్పాటు చేయించాడు. అతను ముస్లింలకు, హిం

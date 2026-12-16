@@ -1,0 +1,99 @@
+{
+    "items": [
+      {
+        "topic_id": "t0066",
+        "type": "factoid",
+        "q": {
+          "en": "What type of energy is produced when light energy is converted during photosynthesis?",
+          "hi": "प्रकाश संश्लेषण के दौरान प्रकाश ऊर्जा किस प्रकार की ऊर्जा में परिवर्तित होती है?",
+          "te": "కిరణజన్య సంయోగక్రియలో కాంతిశక్తి ఏ రకమైన శక్తిగా మారుతుంది?"
+        },
+        "a": {
+          "en": "Chemical energy",
+          "hi": "रासायनिक ऊर्जा",
+          "te": "రసాయన శక్తి"
+        },
+        "evidence": {
+          "en": "Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy—typically from sunlight—into the chemical energy necessary to fuel their metabolism.",
+          "hi": "अभिक्रिया में सूर्य की विकिरण ऊर्जा का रूपान्तरण रासायनिक ऊर्जा में होता है।",
+          "te": "ఈ జీవరసాయన ప్రక్రియలో మొక్కలు కాంతిశక్తిని వినియోగించుకొని కార్బన్ డయాక్సైడ్, నీరులను ఆక్సిజన్, పిండి పదార్ధాలుగా మారుస్తాయి."
+        }
+      },
+      {
+        "topic_id": "t0066",
+        "type": "descriptive",
+        "q": {
+          "en": "How does photosynthesis affect the Earth's atmosphere?",
+          "hi": "प्रकाश संश्लेषण वायुमंडल को किस प्रकार प्रभावित करता है?",
+          "te": "కిరణజన్య సంయోగక్రియ వాతావరణంపై ఎలాంటి ప్రభావం చూపుతుంది?"
+        },
+        "a": {
+          "en": "It releases oxygen and helps maintain the atmospheric oxygen balance.",
+          "hi": "यह ऑक्सीजन मुक्त करके वायुमंडल में उसकी मात्रा बनाए रखने में मदद करता है।",
+          "te": "ఇది వాతావరణంలో కార్బన్ డయాక్సైడ్ మరియు ఆక్సిజన్ సమతాస్థితిని కాపాడుతుంది."
+        },
+        "evidence": {
+          "en": "Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.",
+          "hi": "मुक्त ऑक्सीजन वातावरण में चली जाती है।",
+          "te": "కిరణజన్య సంయోగక్రియ వాతావరణంలో కార్బన్ డై ఆక్సైడ్, ఆక్సిజన్ ల సమతాస్థితిని కాపాడి అన్ని జీవరాశుల మనుగడకు సహాయపడే కీలక ప్రాధాన్యత గల చర్య."
+        }
+      },
+      {
+        "topic_id": "t0037",
+        "type": "descriptive",
+        "q": {
+          "en": "How does Makar Sankranti mark the transition of the Sun?",
+          "hi": "मकर संक्रांति सूर्य के राशि परिवर्तन को किस प्रकार दर्शाती है?",
+          "te": "మకర సంక్రాంతి సూర్యుని రాశి మార్పును ఎలా సూచిస్తుంది?"
+        },
+        "a": {
+          "en": "It marks the Sun's transition from Sagittarius to Capricorn.",
+          "hi": "यह सूर्य के धनु राशि से मकर राशि में प्रवेश को दर्शाती है।",
+          "te": "ఇది సూర్యుడు మకర రాశిలోకి ప్రవేశించడాన్ని సూచిస్తుంది."
+        },
+        "evidence": {
+          "en": "This occasion marks the transition of the sun from the zodiac of Sagittarius (dhanu) to Capricorn (makara).",
+          "hi": "वर्तमान शताब्दी में यह त्योहार जनवरी माह के चौदहवें या पन्द्रहवें दिन ही पड़ता है, इस दिन सूर्य धनु राशि को छोड़ मकर राशि में प्रवेश करता है।",
+          "te": "సూర్యుడు మకర రాశిలోకి ప్రవేశించే కాలమే మకర సంక్రమణము."
+        }
+      },
+      {
+        "topic_id": "t0049",
+        "type": "factoid",
+        "q": {
+          "en": "In which two Indian states is Telugu an official language?",
+          "hi": "किन दो भारतीय राज्यों में तेलुगु राजभाषा है?",
+          "te": "ఏ రెండు భారతీయ రాష్ట్రాలలో తెలుగు అధికారిక భాషగా ఉంది?"
+        },
+        "a": {
+          "en": "Andhra Pradesh and Telangana",
+          "hi": "आंध्र प्रदेश और तेलंगाना",
+          "te": "ఆంధ్రప్రదేశ్ మరియు తెలంగాణ"
+        },
+        "evidence": {
+          "en": "Telugu ( ; తెలుగు, Telugu pronunciation: [ˈt̪eluɡu] ) is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language.",
+          "hi": "तेलुगु भाषा (तेलुगु:తెలుగు भాష) भारत के आंध्र प्रदेश और तेलंगाना राज्यों की मुख्यभाषा और राजभाषा है।",
+          "te": "తెలుగు తెలంగాణ, ఆంధ్ర రాష్ట్రాలలోని అధికారిక భాష."
+        }
+      },
+      {
+        "topic_id": "t0049",
+        "type": "descriptive",
+        "q": {
+          "en": "How is Telugu classified in terms of its language family?",
+          "hi": "भाषा परिवार के आधार पर तेलुगु का वर्गीकरण कैसे किया जाता है?",
+          "te": "భాషా కుటుంబం పరంగా తెలుగు ఎలా వర్గీకరించబడింది?"
+        },
+        "a": {
+          "en": "It belongs to the Dravidian language family.",
+          "hi": "यह द्रविड़ भाषा-परिवार से संबंधित है।",
+          "te": "ఇది ద్రావిడ భాషా కుటుంబానికి చెందినది."
+        },
+        "evidence": {
+          "en": "Telugu ( ; తెలుగు, Telugu pronunciation: [ˈt̪eluɡu] ) is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language.",
+          "hi": "ये द्रविड़ भाषा-परिवार के अन्तर्गत आती है।",
+          "te": "ఇది ద్రావిడ భాషా కుటుంబానికి చెందిన భాష."
+        }
+      }
+    ]
+  }

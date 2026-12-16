@@ -1,0 +1,118 @@
+{
+    "items": [
+      {
+        "topic_id": "t0001",
+        "type": "factoid",
+        "q": {
+          "en": "Where is Andhra Pradesh located in India?",
+          "hi": "आंध्र प्रदेश भारत के किस तट पर स्थित है?",
+          "te": "ఆంధ్రప్రదేశ్ భారతదేశంలోని ఏ తీర ప్రాంతంలో ఉంది?"
+        },
+        "a": {
+          "en": "On the southeastern coast of India.",
+          "hi": "भारत के दक्षिण-पूर्वी तट पर।",
+          "te": "భారతదేశంలోని ఆగ్నేయ తీర ప్రాంతంలో."
+        },
+        "evidence": {
+          "en": "Andhra Pradesh is a state on the east coast of southern India.",
+          "hi": "आंध्र प्रदेश (तेलुगू: ఆంధ్ర ప్రదేశ్, अंग्रेज़ी: Andhra Pradesh) भारत के दक्षिण-पूर्वी तट पर स्थित राज्य है।",
+          "te": "ఆంధ్రప్రదేశ్ భారతదేశంలోని ఆగ్నేయ తీర ప్రాంతంలోని ఒక రాష్ట్రం."
+        }
+      },
+      {
+        "topic_id": "t0001",
+        "type": "descriptive",
+        "q": {
+          "en": "How are the Andhras connected to the Aitareya Brahmana?",
+          "hi": "आन्ध्रों का ऐतरेय ब्राह्मण से क्या संबंध है?",
+          "te": "ఐతరేయ బ్రాహ్మణంతో ఆంధ్రులకు ఉన్న సంబంధం ఏమిటి?"
+        },
+        "a": {
+          "en": "The Andhras are mentioned in the Aitareya Brahmana.",
+          "hi": "ऐतरेय ब्राह्मण में आन्ध्र शासन का उल्लेख किया गया है।",
+          "te": "ఐతరేయ బ్రాహ్మణంలో ఆంధ్రుల ప్రస్తావన ఉంది."
+        },
+        "evidence": {
+          "en": "The Andhras are mentioned in the Aitareya Brahmana (c. 800 BCE) of the Rigveda.",
+          "hi": "ऐतरेय ब्राह्मण (ई.पू.800) और महाभारत जैसे संस्कृत महाकाव्यों में आन्ध्र शासन का उल्लेख किया गया था।",
+          "te": "సామాన్య శక పూర్వం (సా.శ.పూ.) 8 వ శతాబ్దపు ఋగ్వేద కృతి ఐతరేయ బ్రాహ్మణ లో ఆంధ్రస్ అనే వ్యక్తుల సమూహం ప్రస్తావించబడింది."
+        }
+      },
+      {
+        "topic_id": "t0108",
+        "type": "numeric",
+        "q": {
+          "en": "How many Khajuraho temples have survived?",
+          "hi": "खजुराहो के कितने मंदिर आज भी सुरक्षित हैं?",
+          "te": "ఖజురహోలో ప్రస్తుతం ఎన్ని దేవాలయాలు మిగిలి ఉన్నాయి?"
+        },
+        "a": {
+          "en": "25 temples.",
+          "hi": "25 मंदिर।",
+          "te": "25 దేవాలయాలు."
+        },
+        "evidence": {
+          "en": "Of these, only about 25 temples have survived, spread over six square kilometres (2.3 mi2).",
+          "hi": "वर्तमान में इनमें से, केवल २५ मन्दिर ही बचे हैं जो ६ वर्ग किलोमीटर में फैले हुए हैं।",
+          "te": "85దేవాలయాలలో ఇప్పుడు మిగిలింది కేవలం 25మాత్రమే."
+        }
+      },
+      {
+        "topic_id": "t0108",
+        "type": "descriptive",
+        "q": {
+          "en": "How are the Khajuraho temples religiously categorized?",
+          "hi": "खजुराहो के मंदिर किन दो धर्मों से संबंधित हैं?",
+          "te": "ఖజురహో దేవాలయాలు ఏ రెండు మతాలకు చెందినవి?"
+        },
+        "a": {
+          "en": "They are a group of Hindu and Jain temples.",
+          "hi": "वे हिन्दू और जैन धर्म से संबंधित हैं।",
+          "te": "అవి హిందూ మరియు జైన దేవాలయాలు."
+        },
+        "evidence": {
+          "en": "The Khajuraho Group of Monuments are a group of Hindu and Digambara Jain temples in Chhatarpur district, Madhya Pradesh, India.",
+          "hi": "खजुराहो स्मारक समूह हिन्दू और जैन स्मारकों का एक समूह है जिसके स्मारक भारतीय राज्य मध्य प्रदेश के छतरपुर क्षेत्र में देखने को मिलते है।",
+          "te": "ఈ దేవాలయాలు, హిందూ, జైన దేవాలయాల సమూహం."
+        }
+      },
+      {
+        "topic_id": "t0084",
+        "type": "numeric",
+        "q": {
+          "en": "How many member states does the United Nations have?",
+          "hi": "संयुक्त राष्ट्र में कितने सदस्य देश हैं?",
+          "te": "ఐక్యరాజ్య సమితిలో ఎన్ని సభ్యదేశాలు ఉన్నాయి?"
+        },
+        "a": {
+          "en": "193 member states.",
+          "hi": "193 सदस्य देश।",
+          "te": "193 సభ్యదేశాలు."
+        },
+        "evidence": {
+          "en": "With 193 member states, the UN is the largest international organization in the world.",
+          "hi": "वर्तमान में संयुक्त राष्ट्र में 193 राष्ट्र हैं, विश्व के लगभग सारे अन्तरराष्ट्रीय मान्यता प्राप्त राष्ट्र शामिल हैं।",
+          "te": "ప్రస్తుతము 193 దేశాలు ఐక్యరాజ్య సమితిలో సభ్యదేశాలుగా ఉన్నాయి."
+        }
+      },
+      {
+        "topic_id": "t0084",
+        "type": "numeric",
+        "q": {
+          "en": "How many principal organs does the United Nations have?",
+          "hi": "संयुक्त राष्ट्र के कितने प्रमुख अंग हैं?",
+          "te": "ఐక్యరాజ్య సమితికి ఎన్ని ప్రధాన అంగాలు ఉన్నాయి?"
+        },
+        "a": {
+          "en": "Six principal organs.",
+          "hi": "छह प्रमुख अंग।",
+          "te": "ఆరు ప్రధాన అంగాలు."
+        },
+        "evidence": {
+          "en": "The UN comprises six principal organizations: the General Assembly, the Security Council, the Economic and Social Council, the International Court of Justice, the Secretariat, and the Trusteeship Council, which together with several specialized agencies and related agencies, make up the UN System.",
+          "hi": "इस संस्था की संरचना में महासभा, सुरक्षा परिषद, आर्थिक व सामाजिक परिषद, सचिवालय, अन्तरराष्ट्रीय न्यायालय और संयुक्त राष्ट्र न्यास परिषद सम्मिलित है।",
+          "te": "ఐక్యరాజ్య సమితికి 6 ప్రధానాంగాలు ఉన్నాయి."
+        }
+      }
+    ]
+  }

@@ -1,0 +1,99 @@
+{
+    "items": [
+      {
+        "topic_id": "t0030",
+        "type": "factoid",
+        "q": {
+          "en": "What is the highest peak in the Himalayas?",
+          "hi": "हिमालय की सबसे ऊँची चोटी कौन-सी है?",
+          "te": "హిమాలయాలలో అత్యంత ఎత్తైన శిఖరం ఏది?"
+        },
+        "a": {
+          "en": "Mount Everest",
+          "hi": "माउंट एवरेस्ट",
+          "te": "ఎవరెస్టు పర్వతం"
+        },
+        "evidence": {
+          "en": "The range has some of the highest peaks on Earth, including the highest, Mount Everest.",
+          "hi": "विश्व का सर्वोच्च शिखर माउंट एवरेस्ट हिमालय का ही एक शिखर है।",
+          "te": "ఈ పర్వత పంక్తులు, ప్రపంచంలోనే ఎత్తైనవి. వీటిలో ఎవరెస్టు పర్వతం, కాంచనగంగ మొదలగు శిఖరాలున్నాయి."
+        }
+      },
+      {
+        "topic_id": "t0030",
+        "type": "descriptive",
+        "q": {
+          "en": "What does the name Himalaya mean in Sanskrit?",
+          "hi": "संस्कृत में हिमालय शब्द का क्या अर्थ है?",
+          "te": "సంస్కృతంలో హిమాలయాలు అనే పదానికి అర్థం ఏమిటి?"
+        },
+        "a": {
+          "en": "Abode of snow.",
+          "hi": "बर्फ का घर।",
+          "te": "మంచుకు నెలవు."
+        },
+        "evidence": {
+          "en": "The name of the range hails from the Sanskrit Himālaya (हिमालय 'abode of snow'), from hima (हिम 'frost/cold') and ālaya (आलय 'dwelling/house').",
+          "hi": "हिमालय संस्कृत के दो शब्दों - 'हिम' तथा 'आलय' से मिल कर बना है, जिसका शब्दार्थ 'बर्फ का घर' होता है।",
+          "te": "హిమాలయాలు అనగా సంస్కృతంలో \"తత్పురుష\" లేదా మంచుకు నెలవు."
+        }
+      },
+      {
+        "topic_id": "t0092",
+        "type": "factoid",
+        "q": {
+          "en": "Where was Sarojini Naidu born?",
+          "hi": "सरोजिनी नायडू का जन्म कहाँ हुआ था?",
+          "te": "సరోజినీ నాయుడు ఎక్కడ జన్మించారు?"
+        },
+        "a": {
+          "en": "Hyderabad",
+          "hi": "हैदराबाद",
+          "te": "హైదరాబాదు"
+        },
+        "evidence": {
+          "en": "Sarojini Naidu was born in Hyderabad on 13 February 1879 to Aghorenath Chattopadhyay.",
+          "hi": "सरोजिनी नायडू (१३ फरवरी १८७९ - २ मार्च १९४९) का जन्म भारत के हैदराबाद नगर में हुआ था।",
+          "te": "ఈమె సా.శ. 1879 వ సంవత్సరం ఫీబ్రవరి నెల 13 వ తేదీన హైదరాబాద్లో జన్మించారు."
+        }
+      },
+      {
+        "topic_id": "t0092",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Sarojini Naidu contribute to India's independence movement?",
+          "hi": "सरोजिनी नायडू ने भारत के स्वतंत्रता आंदोलन में किस प्रकार योगदान दिया?",
+          "te": "భారత స్వాతంత్ర్య ఉద్యమానికి సరోజినీ నాయుడు ఎలా సహకరించారు?"
+        },
+        "a": {
+          "en": "She actively participated in the independence movement and led national movements.",
+          "hi": "उन्होंने अनेक राष्ट्रीय आंदोलनों का नेतृत्व किया और स्वतंत्रता संग्राम में सक्रिय भूमिका निभाई।",
+          "te": "ఆమె స్వాతంత్ర్య సమరయోధురాలిగా భారత స్వాతంత్ర్య ఉద్యమంలో పాల్గొన్నారు."
+        },
+        "evidence": {
+          "en": "She played an important role in the Indian independence movement against the British Raj.",
+          "hi": "उन्होंने अनेक राष्ट्रीय आंदोलनों का नेतृत्व किया और जेल भी गयीं।",
+          "te": "సరోజినీ నాయుడు (ఫిబ్రవరి 13, 1879 - మార్చి 2, 1949) భారత కోకిల (నైటింగేల్ ఆఫ్ ఇండియా) గా ప్రసిద్ధి చెందిన ఈమె స్వాతంత్ర్య సమరయోధురాలు, కవయిత్రి."
+        }
+      },
+      {
+        "topic_id": "t0079",
+        "type": "descriptive",
+        "q": {
+          "en": "What is electricity?",
+          "hi": "विद्युत क्या है?",
+          "te": "విద్యుత్తు అంటే ఏమిటి?"
+        },
+        "a": {
+          "en": "Electricity is a physical phenomenon associated with the presence and movement of electric charges.",
+          "hi": "विद्युत आवेशों की उपस्थिति और प्रवाह से जुड़ी एक भौतिक घटना है।",
+          "te": "వాహకం గుండా ప్రవహించే ఎలక్ట్రాన్ల ప్రవాహమే విద్యుత్తు."
+        },
+        "evidence": {
+          "en": "Electricity is physical phenomena associated with the presence and motion of electrically charged matter.",
+          "hi": "विद्युत आवेशों के मौजूदगी और बहाव से जुड़े भौतिक परिघटनाओं के समुच्चय को विद्युत्, विद्युत, बिजली, अथवा बर्क़ (अंग्रेज़ी: Electricity) कहा जाता है।",
+          "te": "విద్యుత్తు లేదా విద్యుచ్ఛక్తి (ఆంగ్లం: Electricity) అనేది ఒక వాహక మధ్యఛ్చేదం గుండా ప్రమాణ కాలంలో ప్రవహించే ఎలక్ట్రాన్ ల ప్రవాహం."
+        }
+      }
+    ]
+  }

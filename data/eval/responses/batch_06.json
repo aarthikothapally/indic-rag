@@ -1,0 +1,99 @@
+{
+    "items": [
+      {
+        "topic_id": "t0082",
+        "type": "descriptive",
+        "q": {
+          "en": "How is mathematics useful in different fields?",
+          "hi": "गणित विभिन्न क्षेत्रों में किस प्रकार उपयोगी है?",
+          "te": "వివిధ రంగాలలో గణితం ఏ విధంగా ఉపయోగపడుతుంది?"
+        },
+        "a": {
+          "en": "Mathematics is used in science, engineering, technology, economics, and everyday life.",
+          "hi": "गणित विज्ञान, प्रौद्योगिकी और दैनिक जीवन में उपयोगी है।",
+          "te": "గణితం ప్రకృతి శాస్త్రాలు, ఇంజనీరింగ్, వైద్యం, ఆర్థిక శాస్త్రం మరియు ఇతర రంగాలలో ఉపయోగపడుతుంది."
+        },
+        "evidence": {
+          "en": "Mathematics is widely used to model and solve problems in science, engineering, technology, economics, and everyday life.",
+          "hi": "गणित, विज्ञान और प्रौद्योगिकी का एक महत्वपूर्ण उपकरण है।",
+          "te": "గణిత శాస్త్రం అనేక రంగాలలో ముఖ్యమైనది."
+        }
+      },
+      {
+        "topic_id": "t0050",
+        "type": "factoid",
+        "q": {
+          "en": "Which language family does Hindi belong to?",
+          "hi": "हिन्दी किस भाषा परिवार से संबंधित है?",
+          "te": "హిందీ ఏ భాషా కుటుంబానికి చెందినది?"
+        },
+        "a": {
+          "en": "Indo-European language family.",
+          "hi": "यूरोपीय भाषा-परिवार।",
+          "te": "ఇండో-యూరోపియన్ భాషా కుటుంబం."
+        },
+        "evidence": {
+          "en": "Modern Standard Hindi (Hindi: आधुनिक मानक हिन्दी, romanised: Ādhunik Mānak Hindī), commonly referred to as Hindi, is an Indo-Aryan language of the Indo-European language family, written in the Devanagari script.",
+          "hi": "हिन्दी, यूरोपीय भाषा-परिवार के अंदर आती है।",
+          "te": "ఇండో-ఆర్యన్ ఉప కుటుంబానికి చెందిన ఇండో-యూరోపియన్ భాష."
+        }
+      },
+      {
+        "topic_id": "t0050",
+        "type": "factoid",
+        "q": {
+          "en": "What is the official language status of Hindi in India's central government?",
+          "hi": "भारत की केंद्र सरकार में हिन्दी को क्या दर्जा प्राप्त है?",
+          "te": "భారత కేంద్ర ప్రభుత్వంలో హిందీకి ఉన్న హోదా ఏమిటి?"
+        },
+        "a": {
+          "en": "An official language.",
+          "hi": "राजभाषा।",
+          "te": "రెండు అధికార భాషల్లో ఒకటి."
+        },
+        "evidence": {
+          "en": "It is an official language of India and, alongside English, serves as a lingua franca across much of North, Central, East, Western, and Northeast India, with South India being the main exception.",
+          "hi": "आधुनिक मानक हिन्दी, जिसे सामान्यतः हिन्दी या हिंदी कहा जाता है, विश्व की एक प्रमुख भाषा और भारत की राजभाषा है।",
+          "te": "కేంద్ర ప్రభుత్వ రెండు అధికార భాషల్లో హిందీ ఒకటి."
+        }
+      },
+      {
+        "topic_id": "t0078",
+        "type": "factoid",
+        "q": {
+          "en": "What process changes liquid water into water vapor?",
+          "hi": "जल को वाष्प में बदलने की प्रक्रिया क्या कहलाती है?",
+          "te": "నీటిని నీటి ఆవిరిగా మార్చే ప్రక్రియను ఏమంటారు?"
+        },
+        "a": {
+          "en": "Evaporation.",
+          "hi": "वाष्पन।",
+          "te": "బాష్పీభవనం."
+        },
+        "evidence": {
+          "en": "The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow.",
+          "hi": "यह पृथ्वी के सम्पूर्ण पर्यावरण रुपी पारिस्थितिक तंत्र में एक भूजैवरसायन चक्र का उदाहरण है।",
+          "te": "నీరు నీటి ఆవిరిగా మారే ప్రక్రియను బాష్పీభవనమంటారు."
+        }
+      },
+      {
+        "topic_id": "t0078",
+        "type": "descriptive",
+        "q": {
+          "en": "How does water move through the water cycle?",
+          "hi": "जल चक्र में पानी किस प्रकार एक स्थान से दूसरे स्थान तक पहुँचता है?",
+          "te": "జలచక్రంలో నీరు ఏ విధంగా ఒక రూపం నుండి మరొక రూపంలోకి మారుతుంది?"
+        },
+        "a": {
+          "en": "Water evaporates into vapor, condenses into clouds, and returns to the Earth as precipitation.",
+          "hi": "पानी वाष्प बनकर वायुमण्डल में जाता है, संघनित होकर बादल बनता है और वर्षा के रूप में धरती पर लौटता है।",
+          "te": "నీరు బాష్పీభవనం చెంది ఆవిరిగా మారి, మేఘాలుగా రూపొందిన తరువాత సాంద్రీకరణం ద్వారా వర్షంగా కురుస్తుంది."
+        },
+        "evidence": {
+          "en": "The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow.",
+          "hi": "इसके मुख्य चक्र में सर्वाधिक उपयोग में लाए जाने वाला जल रूप - पानी (द्रव) है जो वाष्प बनकर वायुमण्डल में जाता है फिर संघनित होकर बादल बनता है और फिर बादल बनकर ठोस (हिमपात) या द्रव रूप में वर्षा के रूप में बरसता है।",
+          "te": "నీరు బాష్పీభవనం చెంది నీటి ఆవిరిగా మారటం, నీటి ఆవిరి మేఘాలుగా రూపొందటం, మేఘాలు తిరిగి సాంద్రీకరణం ద్వారా వర్షంగా కురవటం ఒకదాని వెంట ఒకటి జరుగుతూ ఉంటాయి."
+        }
+      }
+    ]
+  }

@@ -1,0 +1,80 @@
+{
+    "items": [
+      {
+        "topic_id": "t0093",
+        "type": "numeric",
+        "q": {
+          "en": "On what date was Rabindranath Tagore born?",
+          "hi": "रवीन्द्रनाथ ठाकुर का जन्म किस तारीख को हुआ था?",
+          "te": "రవీంద్రనాథ్ ఠాగూర్ ఏ తేదీన జన్మించారు?"
+        },
+        "a": {
+          "en": "7 May 1861",
+          "hi": "7 मई 1861",
+          "te": "1861 మే 7"
+        },
+        "evidence": {
+          "en": "Rabindranath Tagore (Bengali: [ˈrobind̪ɾonat̪ʰ ˈʈʰakuɾ] ; 7 May 1861 – 7 August 1941) was a Bengali polymath - who worked as a poet, author, playwright, musician, composer, philosopher, social reformer, painter, and was one of the foremost figures of the Bengal Renaissance.",
+          "hi": "रवीन्द्रनाथ ठाकुर (बंगाली: রবীন্দ্রনাথ ঠাকুর, शब्दानु. 'रबीन्द्रनाथ ठाकुर', अंग्रेज़ी: Rabindranath Tagore, शब्दानु. 'रबीन्द्रनाथ टैगोर'; 7 मई 1861 – 7 अगस्त 1941)  विश्वविख्यात कवि, साहित्यकार, दार्शनिक और भारतीय साहित्य के नोबेल पुरस्कार विजेता हैं।",
+          "te": "రవీంద్రనాథ్ ఠాగూర్ (1861 మే 7 – 1941 ఆగస్టు 7), ఒక బ్రిటిష్ ఇండియన్ కవి, రచయిత, నాటకకర్త, సంగీతకారుడు, స్వరకర్త, తత్వవేత్త, సామాజిక సంస్కర్త, చిత్రకారుడు, బెంగాల్ పునరుజ్జీవనంలో ప్రముఖ వ్యక్తులలో ఒకడు."
+        }
+      },
+      {
+        "topic_id": "t0093",
+        "type": "descriptive",
+        "q": {
+          "en": "How did Rabindranath Tagore contribute to the national anthems of India and Bangladesh?",
+          "hi": "भारत और बांग्लादेश के राष्ट्रगानों में रवीन्द्रनाथ ठाकुर का क्या योगदान था?",
+          "te": "భారతదేశం మరియు బంగ్లాదేశ్ జాతీయ గీతాలకు రవీంద్రనాథ్ ఠాగూర్ ఎలా సహకరించారు?"
+        },
+        "a": {
+          "en": "He wrote and composed the national anthems of both countries.",
+          "hi": "उन्होंने दोनों देशों के राष्ट्रगान लिखे और उनकी रचना की।",
+          "te": "ఆయన రెండు దేశాల జాతీయ గీతాలను రచించి స్వరపరిచారు."
+        },
+        "evidence": {
+          "en": "A significant moulder of culture within Bengal and the Indian subcontinent, he wrote and composed the national anthems of India and Bangladesh.",
+          "hi": "वे एकमात्र कवि हैं जिसकी दो रचनाएँ दो देशों का राष्ट्रगान बनीं - भारत का राष्ट्र-गान 'जन गण मन' और बाँग्लादेश का राष्ट्रीय गान 'आमार सोनार बांङ्ला' - गुरुदेव की ही रचनाएँ हैं।",
+          "te": "బెంగాల్, భారత ఉపఖండంలో సంస్కృతిని గణనీయంగా ప్రభావితం చేసిన ఆయన, భారతదేశం, బంగ్లాదేశ్ జాతీయ గీతాలను రచించి స్వరపరిచాడు."
+        }
+      },
+      {
+        "topic_id": "t0106",
+        "type": "factoid",
+        "q": {
+          "en": "In which century was the Konark Sun Temple built?",
+          "hi": "कोणार्क सूर्य मंदिर का निर्माण किस शताब्दी में हुआ था?",
+          "te": "కోణార్క సూర్య దేవాలయం ఏ శతాబ్దానికి చెందినది?"
+        },
+        "a": {
+          "en": "13th century",
+          "hi": "13वीं शताब्दी",
+          "te": "13వ శతాబ్దం"
+        },
+        "evidence": {
+          "en": "Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres (22 mi) northeast from Puri city on the coastline in Puri district, Odisha, India.",
+          "hi": "कोणार्क सूर्य मंदिर भारत के ओडिशा राज्य के पुरी जिले में समुद्र तट पर, पुरी शहर से लगभग 35 किलोमीटर (22 मील) उत्तर-पूर्व में स्थित कोणार्क कस्बे में एक 13वीं शताब्दी (लगभग 1250 ई.) का ऐतिहासिक सूर्य मंदिर है।",
+          "te": "కోణార్క సూర్యదేవాలయం, 13వ శతాబ్దానికి చెందిన సూర్య దేవాలయం, ఒడిషా ఎర్ర ఇసుకరాతితో నిర్మించారు."
+        }
+      },
+      {
+        "topic_id": "t0060",
+        "type": "numeric",
+        "q": {
+          "en": "In which year was the modern state of Kerala established?",
+          "hi": "आधुनिक केरल राज्य की स्थापना किस वर्ष हुई थी?",
+          "te": "ఆధునిక కేరళ రాష్ట్రం ఏ సంవత్సరంలో ఏర్పడింది?"
+        },
+        "a": {
+          "en": "1956",
+          "hi": "1956",
+          "te": "1956"
+        },
+        "evidence": {
+          "en": "It was formed on 1 November 1956 under the States Reorganisation Act, which unified the country's Malayalam-speaking regions into a single state.",
+          "hi": "नवंबर 1956 में तिरुकोच्चि के साथ मलाबार को भी जोड़ा गया और इस तरह वर्तमान केरल की स्थापना हुई।",
+          "te": "రాష్ట్రాల పునర్వ్యవస్థీకరణ చట్టాన్ని అనుసరించి 1956 నవంబరు 1 న కేరళ పూర్తి స్థాయి రాష్ట్రంగా అవతరించింది."
+        }
+      }
+    ]
+  }
