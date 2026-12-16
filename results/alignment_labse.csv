@@ -1,0 +1,4 @@
+model,pair,translation_match@1,similarity_gap
+labse,en-hi,1.0,0.4873482584953308
+labse,en-te,1.0,0.5033971965312958
+labse,hi-te,1.0,0.4448259174823761
