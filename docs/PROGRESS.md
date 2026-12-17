@@ -34,3 +34,14 @@
 - bge-m3 is the most consistent model: best or tied-best MRR@10 in all nine question/document language settings, cross-language Recall@5 between 0.81 and 0.92. LaBSE is clearly the weakest for retrieval (same-language Recall@5 0.72-0.84).
 - Why Phase 5 hid this: searching all languages lets English and Hindi chunks answer a Telugu question, so a weak Telugu index does not show up in end-to-end accuracy.
 - Caveats: n=79 per language (one question = 1.3 points), so differences of a few points are within noise; same-language scores may be inflated because machine-generated questions reuse words from the source passage.
+
+
+## Phase 6B: Romanized questions (done)
+- Setup: the 79 Hindi and 79 Telugu questions were rewritten in casual Latin letters (Hindi and Telugu typed in English letters) with gemini-3.1-flash-lite, then searched with the same chunk-level test (bge-m3 and e5-base; retrieval only, no generation).
+- Romanized questions break retrieval. bge-m3 Recall@5 searching the question's own language: Hindi 0.92 -> 0.43, Telugu 0.90 -> 0.33. Searching all three languages (the real app setting): Hindi 0.95 -> 0.49, Telugu 0.92 -> 0.51. Recall@1 (all languages): Hindi 0.61 -> 0.29, Telugu 0.70 -> 0.30.
+- e5-base is hit harder: Recall@5 own language Hindi 0.95 -> 0.27, Telugu 0.90 -> 0.14; all languages Hindi 0.95 -> 0.47, Telugu 0.91 -> 0.41.
+- Telugu is the weakest case when romanized and searched in its own language (bge-m3 0.33, e5-base 0.14 Recall@5).
+- Romanized queries find English documents better than native-language ones (bge-m3 Recall@5: Telugu 0.51 on English documents vs 0.33 on Telugu documents; Hindi 0.48 vs 0.43), consistent with names and Latin-script text matching English pages (hypothesis, not tested).
+- bge-m3 is the more robust model (all-language Recall@5 0.49 / 0.51 vs 0.47 / 0.41 for e5-base).
+- Takeaway: a system that looks near-perfect on native-script questions loses about half of its retrievals when users type Telugu or Hindi in English letters, which is common on phones.
+- Caveats: romanized questions were written by an LLM with consistent spelling; real typing varies more and is probably harder. n=79 per language, but drops of 40+ points are far larger than noise.
