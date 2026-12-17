@@ -24,3 +24,13 @@
 - With the gold passage accuracy was en 0.97, hi 0.91, te 0.95, slightly below the retrieved-passage numbers: the retrieved setting gives the generator five passages (often the same fact in several languages) and the gold setting only one chunk, so gold is not a strict upper bound here.
 - Caveats: scores are near the ceiling and each language has only 79 questions, so differences of a few points are noise; questions were machine-generated and not all hand-checked.
 - Failure review: <fill in after reading the 9 failures>- Failure review: I read all 9 listed failures by hand. In every case the system's answer was actually correct and the automatic grader was too strict about wording or format, so true accuracy is about 100% in all three languages (strict automatic scores: en 0.99, te 0.97, hi 0.92). The test is saturated and cannot separate the languages; the grader itself was the main source of "errors", most often for Hindi (5 of the 6 Hindi failures were "context problem" cases).
+
+
+## Phase 6A: Chunk-level retrieval (done)
+- Stricter test than Phase 5: the gold answer is the chunk(s) of the right article that contain the answer sentence (located for 79/79 questions in each language). No API calls; 79 questions per language.
+- Same-language, bge-m3: Telugu is on par with English at the top ranks (Recall@1 0.71 vs 0.66, MRR@10 0.80 vs 0.79) and slightly lower at Recall@5 (0.90 vs 0.96, about 5 questions). Hindi: 0.59 / 0.75 / 0.92.
+- The e5 models show a Telugu gap: e5-small Recall@1 0.54 vs 0.62 (English), Recall@5 0.86 vs 0.96, MRR@10 0.67 vs 0.77; e5-base Recall@5 0.90 vs 0.97, MRR@10 0.74 vs 0.79.
+- Biggest weakness: Telugu as the document language in cross-language search. bge-m3 en->te Recall@1 0.51 vs en->hi 0.65 and en->en 0.66; Recall@5 0.82 (en->te) and 0.81 (hi->te) vs 0.92 for en->hi and hi->en.
+- bge-m3 is the most consistent model: best or tied-best MRR@10 in all nine question/document language settings, cross-language Recall@5 between 0.81 and 0.92. LaBSE is clearly the weakest for retrieval (same-language Recall@5 0.72-0.84).
+- Why Phase 5 hid this: searching all languages lets English and Hindi chunks answer a Telugu question, so a weak Telugu index does not show up in end-to-end accuracy.
+- Caveats: n=79 per language (one question = 1.3 points), so differences of a few points are within noise; same-language scores may be inflated because machine-generated questions reuse words from the source passage.
