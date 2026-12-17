@@ -1,4 +1,4 @@
-"""Answer questions from retrieved passages with Gemini."""
+"""Gemini wrapper: answers and generic completions, with caching, pacing and retries."""
 import hashlib
 import os
 import time
@@ -35,19 +35,26 @@ class Generator:
         key = os.getenv("GEMINI_API_KEY")
         if not key:
             raise RuntimeError("GEMINI_API_KEY is missing. Add it to the .env file.")
-        self.client = genai.Client(api_key=key)
+        self.client = genai.Client(
+            api_key=key, http_options=types.HttpOptions(timeout=60_000)
+        )
         self.model = model or os.getenv("GEMINI_MODEL", "gemini-flash-latest")
+        self.min_interval = float(os.getenv("GEMINI_MIN_INTERVAL", "4"))
+        self._last_call = 0.0
 
-    def answer(self, question: str, passages: list[dict], lang: str) -> str:
-        prompt = build_prompt(question, passages, lang)
+    def complete(self, prompt: str, system: str, use_cache: bool = True) -> str:
         CACHE.mkdir(parents=True, exist_ok=True)
-        key = hashlib.md5(f"{self.model}\n{SYSTEM}\n{prompt}".encode("utf-8")).hexdigest()
+        key = hashlib.md5(f"{self.model}\n{system}\n{prompt}".encode("utf-8")).hexdigest()
         cache_file = CACHE / f"{key}.txt"
-        if cache_file.exists():
+        if use_cache and cache_file.exists():
             return cache_file.read_text(encoding="utf-8")
 
-        config = types.GenerateContentConfig(system_instruction=SYSTEM, temperature=0.0)
+        config = types.GenerateContentConfig(system_instruction=system, temperature=0.0)
         for attempt in range(6):
+            pause = self.min_interval - (time.time() - self._last_call)
+            if pause > 0:
+                time.sleep(pause)
+            self._last_call = time.time()
             try:
                 resp = self.client.models.generate_content(
                     model=self.model, contents=prompt, config=config
@@ -57,11 +64,16 @@ class Generator:
                     cache_file.write_text(text, encoding="utf-8")
                 return text
             except Exception as exc:
-                msg = str(exc)
-                if any(c in msg for c in ("429", "500", "503", "RESOURCE_EXHAUSTED", "UNAVAILABLE")):
+                msg = str(exc).lower()
+                retryable = ("429", "500", "503", "resource_exhausted", "unavailable",
+                             "timeout", "timed out", "deadline")
+                if any(c in msg for c in retryable):
                     wait = 5 * 2**attempt
-                    print(f"  Gemini busy or rate-limited, waiting {wait}s ...")
+                    print(f"  Gemini busy, rate-limited or timed out, waiting {wait}s ...")
                     time.sleep(wait)
                     continue
                 raise
-        raise RuntimeError("Gemini kept failing; try again later.")
+        raise RuntimeError("Gemini kept failing (quota or outage). Run the same command again later.")
+
+    def answer(self, question: str, passages: list[dict], lang: str) -> str:
+        return self.complete(build_prompt(question, passages, lang), SYSTEM)
