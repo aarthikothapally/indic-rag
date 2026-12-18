@@ -1,7 +1,7 @@
 """Compare how many tokens different tokenizers need for en / hi / te text."""
 import json
+from collections.abc import Callable
 from dataclasses import dataclass, field
-from typing import Callable
 
 import pandas as pd
 import tiktoken

@@ -31,7 +31,7 @@ with st.sidebar:
     pipe.k = st.slider("Passages used for the answer", 1, 8, 5)
     st.divider()
     st.caption(
-        "Knowledge base: about 100 Wikipedia topics, each in English, Hindi and Telugu. "
+        "Knowledge base: about 114 Wikipedia topics, each in English, Hindi and Telugu. "
         "Retrieval: bge-m3. Answers: Gemini, written only from the retrieved passages."
     )
 

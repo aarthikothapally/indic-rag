@@ -44,7 +44,7 @@ class Generator:
 
     def complete(self, prompt: str, system: str, use_cache: bool = True) -> str:
         CACHE.mkdir(parents=True, exist_ok=True)
-        key = hashlib.md5(f"{self.model}\n{system}\n{prompt}".encode("utf-8")).hexdigest()
+        key = hashlib.md5(f"{self.model}\n{system}\n{prompt}".encode()).hexdigest()
         cache_file = CACHE / f"{key}.txt"
         if use_cache and cache_file.exists():
             return cache_file.read_text(encoding="utf-8")

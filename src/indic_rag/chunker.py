@@ -1,6 +1,6 @@
 """Sentence-aware chunking measured in tokens."""
 import re
-from typing import Callable
+from collections.abc import Callable
 
 SENTENCE_END = re.compile(r"(?<=[.!?।॥])\s+|\n+")
 
