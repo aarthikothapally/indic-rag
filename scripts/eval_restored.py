@@ -101,7 +101,7 @@ def main() -> None:
                             g = gold[(qid, lang)]
                             cand = np.where(chunk_lang == lang)[0]
                         else:
-                            g = set().union(*(gold[(qid, l)] for l in LANGS))
+                            g = set().union(*(gold[(qid, lg)] for lg in LANGS))
                             cand = np.arange(len(chunks))
                         if not g:
                             continue

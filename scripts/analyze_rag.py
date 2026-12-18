@@ -51,7 +51,7 @@ def main() -> None:
     df = df[df.groupby("qid")["lang"].transform("nunique") == 3].copy()
     print(f"{len(df)} graded rows ({df['qid'].nunique()} questions x 3 languages)\n")
 
-    df["right_language"] = [right_language(a, l) for a, l in zip(df["answer_retrieved"], df["lang"])]
+    df["right_language"] = [right_language(a, lang) for a, lang in zip(df["answer_retrieved"], df["lang"])]
     df["category"] = df.apply(category, axis=1)
 
     rows = []
