@@ -45,3 +45,13 @@
 - bge-m3 is the more robust model (all-language Recall@5 0.49 / 0.51 vs 0.47 / 0.41 for e5-base).
 - Takeaway: a system that looks near-perfect on native-script questions loses about half of its retrievals when users type Telugu or Hindi in English letters, which is common on phones.
 - Caveats: romanized questions were written by an LLM with consistent spelling; real typing varies more and is probably harder. n=79 per language, but drops of 40+ points are far larger than noise.
+
+
+## Phase 6C: Query normalization fix (done)
+- Fix: before retrieval, an LLM (gemini-3.1-flash-lite) detects the query language and, if Hindi or Telugu is typed in Latin letters, rewrites it in native script; native-script and English queries are returned unchanged. It sees only the romanized text, in mixed batches with neutral ids.
+- Normalizer quality: language detected correctly for 100% of Hindi, Telugu and English queries; restored text is 0.98 similar to the original native-script question (character-level ratio); all 79 English queries were left unchanged.
+- Recall@5 searching all languages (bge-m3), original / romanized / restored: Hindi 0.95 / 0.49 / 0.94, Telugu 0.92 / 0.51 / 0.91. Searching the question's own language: Hindi 0.92 / 0.43 / 0.94, Telugu 0.90 / 0.33 / 0.90.
+- e5-base recovers just as fully (all languages): Hindi 0.95 / 0.47 / 0.94, Telugu 0.91 / 0.41 / 0.91.
+- Recall@1 and MRR@10 also return to within about 4 points of the original (bge-m3 all-language Recall@1: Hindi 0.61 -> 0.29 -> 0.57, Telugu 0.70 -> 0.30 -> 0.66). English scores are identical before and after.
+- Takeaway: a cheap normalization step removes almost the whole romanization penalty.
+- Caveats: the romanized questions and the restoration come from the same model family with consistent spelling, so the round trip is easier than real typing and the 0.98 similarity is likely optimistic. n = 79 per language. The step costs one extra LLM call per Latin-script query, so it should only run when a query contains Latin letters.
